@@ -1,0 +1,27 @@
+{
+ "slug": "dv-scanner",
+ "owner": "phdlee",
+ "created": "2026-12-05T17:13:20Z",
+ "versions": [
+  {
+   "version": "1.7",
+   "published": "2026-12-05T17:13:20Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 25824,
+   "crc": "98D6E6E2",
+   "sha256": "114cc7658b035798e8535692c035d85e48e6073a14e31e3662998307ad4c88b3",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "Beta release for the Dock firmware (2026-12-06)",
+   "date": "2026-12-05"
+  }
+ ],
+ "updated": "2026-12-05T17:13:20Z"
+}

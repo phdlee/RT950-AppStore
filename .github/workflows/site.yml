@@ -1,0 +1,32 @@
+# Build catalog.json + feed.xml and deploy the page (GitHub Pages, source: GitHub Actions).
+# Runs after every upload (called by publish.yml), on pushes to main (e.g. an app hidden by the owner) and by hand.
+name: Deploy the store page
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  workflow_call:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.dep.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 tools/build_catalog.py "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/"
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - id: dep
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RT-950 App Store</title>
+<meta name="description" content="Community apps for the RT-950 Pro radio with the CEC Dock firmware: browse, download, install with the CEC RT-950 Manager, upload your own.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/atom+xml" title="New apps" href="feed.xml">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#/">
+      <img src="assets/favicon.svg" alt="" width="30" height="30">
+      <span><b>RT-950</b> App Store</span>
+    </a>
+    <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 3a7 7 0 1 0 4.2 12.6l4.6 4.6 1.4-1.4-4.6-4.6A7 7 0 0 0 10 3zm0 2a5 5 0 1 1 0 10 5 5 0 0 1 0-10z"/></svg>
+      <input id="q" type="search" placeholder="Search apps, e.g. FT8, satellite, CW" autocomplete="off"></label>
+    <nav class="links">
+      <a href="feed.xml" class="ghost" title="New apps as a feed (RSS / Atom)">Feed</a>
+      <a href="#/upload" class="btn">Upload an app</a>
+    </nav>
+  </div>
+</header>
+<main id="view" class="wrap"></main>
+<footer class="wrap foot">
+  <span>Community apps for the RT-950 Pro with the CEC Dock firmware. Apps are checked automatically (format, size, CRC) but not reviewed: install what you trust.</span>
+  <span><a id="repo" href="#">Source of this store</a> · <a href="#/about">About</a></span>
+</footer>
+<div id="lightbox" class="lightbox" hidden><img alt=""><button aria-label="Close">×</button></div>
+<script src="assets/app.js"></script>
+</body>
+</html>

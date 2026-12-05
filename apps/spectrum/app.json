@@ -1,0 +1,23 @@
+{
+ "slug": "spectrum",
+ "owner": "OWNER",
+ "created": "2026-12-05T09:43:14Z",
+ "versions": [
+  {
+   "version": "1.4",
+   "published": "2026-12-05T09:43:14Z",
+   "issue": 0,
+   "by": "OWNER",
+   "size": 19632,
+   "crc": "B8EFAF25",
+   "sha256": "4e768151146f1f63cd4845697a04eab69376b48f765bb11f600af58a12f5c662",
+   "shots": [
+    "shot1.png",
+    "shot2.png"
+   ],
+   "notes": "First version on the store.",
+   "date": "2026-12-03"
+  }
+ ],
+ "updated": "2026-12-05T09:43:14Z"
+}

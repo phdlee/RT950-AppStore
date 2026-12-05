@@ -1,0 +1,25 @@
+{
+ "slug": "rf-hack",
+ "owner": "OWNER",
+ "created": "2026-12-05T09:43:14Z",
+ "versions": [
+  {
+   "version": "2.0",
+   "published": "2026-12-05T09:43:14Z",
+   "issue": 0,
+   "by": "OWNER",
+   "size": 38748,
+   "crc": "55C17955",
+   "sha256": "b4d32ea3639a721fa77c309c8fcef1ec6aedbfc17bc94bac116f89642811d1d2",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png"
+   ],
+   "notes": "First version on the store.",
+   "date": "2026-12-05"
+  }
+ ],
+ "updated": "2026-12-05T09:43:14Z"
+}

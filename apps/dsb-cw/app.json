@@ -1,0 +1,23 @@
+{
+ "slug": "dsb-cw",
+ "owner": "OWNER",
+ "created": "2026-12-05T09:43:14Z",
+ "versions": [
+  {
+   "version": "1.2",
+   "published": "2026-12-05T09:43:14Z",
+   "issue": 0,
+   "by": "OWNER",
+   "size": 9240,
+   "crc": "BA26FA42",
+   "sha256": "831dc229b5fee6e24731d1c0a9790d64ff97749eef153f4d70560ca1183354a5",
+   "shots": [
+    "shot1.png",
+    "shot2.png"
+   ],
+   "notes": "First version on the store.",
+   "date": "2026-12-03"
+  }
+ ],
+ "updated": "2026-12-05T09:43:14Z"
+}

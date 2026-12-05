@@ -1,0 +1,42 @@
+name: Upload an app
+description: Publish your RT-950 Dock app (.cpk) on the App Store - checked and listed automatically
+title: "[App] "
+labels: ["app-upload"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The name, version, categories, icon, permissions and description are read from your package (package.json when you built it).
+        Your app is online a minute after you submit; a comment here says so, or what to fix.
+  - type: textarea
+    id: package
+    attributes:
+      label: Package
+      description: Drag a **.zip with your .cpk** inside here (GitHub does not take .cpk files as they are). For an update, the same package name and a higher version.
+      placeholder: Drop the .zip here
+    validations:
+      required: true
+  - type: textarea
+    id: shots
+    attributes:
+      label: Screenshots
+      description: Up to 6 PNG / JPEG pictures of the app on the radio or the emulator; the first one is shown on the app's card. Empty for an update = the last version's.
+      placeholder: Drop the pictures here
+  - type: textarea
+    id: notes
+    attributes:
+      label: What's new
+      description: For an update - what changed (shown on the store).
+  - type: input
+    id: source
+    attributes:
+      label: Source code (optional)
+      description: A link to the source, if it is public.
+      placeholder: https://github.com/you/your-app
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Rules
+      options:
+        - label: I made this app or may publish it, it transmits only when the user presses a key for it, and anyone may download it.
+          required: true

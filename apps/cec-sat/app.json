@@ -1,0 +1,25 @@
+{
+ "slug": "cec-sat",
+ "owner": "OWNER",
+ "created": "2026-12-05T09:43:14Z",
+ "versions": [
+  {
+   "version": "1.3",
+   "published": "2026-12-05T09:43:14Z",
+   "issue": 0,
+   "by": "OWNER",
+   "size": 31580,
+   "crc": "2D9675DB",
+   "sha256": "d619c9e3866742ce4a9c12375d1837a01322c9a3df0339afd043200dd0cde347",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png"
+   ],
+   "notes": "First version on the store.",
+   "date": "2026-12-03"
+  }
+ ],
+ "updated": "2026-12-05T09:43:14Z"
+}

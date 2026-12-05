@@ -1,0 +1,50 @@
+# An "Upload an app" issue -> check the package, add it to apps/, rebuild the catalogue, deploy the page, answer in the issue.
+name: Publish an app
+on:
+  issues:
+    types: [opened, edited, reopened]
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: store-write
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: contains(github.event.issue.labels.*.name, 'app-upload') || startsWith(github.event.issue.title, '[App]')
+    runs-on: ubuntu-latest
+    outputs:
+      ok: ${{ steps.pub.outputs.ok }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: pub
+        name: Check and file the package
+        run: python3 tools/publish.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO_OWNER: ${{ github.repository_owner }}
+      - name: Commit
+        if: steps.pub.outputs.ok == 'true'
+        run: |
+          python3 tools/build_catalog.py "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/"
+          git config user.name "app-store-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add apps catalog.json feed.xml
+          git commit -m "${{ steps.pub.outputs.slug }} ${{ steps.pub.outputs.version }} (#${{ github.event.issue.number }} by @${{ github.event.issue.user.login }})"
+          git pull --rebase && git push
+      - name: Answer in the issue
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          [ -f result.md ] || echo "The upload could not be processed (see the Actions log)." > result.md
+          gh issue comment ${{ github.event.issue.number }} --body-file result.md
+          if [ "${{ steps.pub.outputs.ok }}" = "true" ]; then gh issue close ${{ github.event.issue.number }} --reason completed; fi
+  site:
+    needs: publish
+    if: needs.publish.outputs.ok == 'true'
+    uses: ./.github/workflows/site.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

@@ -1,0 +1,27 @@
+{
+ "slug": "rf-hack",
+ "owner": "phdlee",
+ "created": "2026-12-05T17:13:26Z",
+ "versions": [
+  {
+   "version": "2.0",
+   "published": "2026-12-05T17:13:26Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 38748,
+   "crc": "55C17955",
+   "sha256": "b4d32ea3639a721fa77c309c8fcef1ec6aedbfc17bc94bac116f89642811d1d2",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "Beta release for the Dock firmware (2026-12-06)",
+   "date": "2026-12-05"
+  }
+ ],
+ "updated": "2026-12-05T17:13:26Z"
+}

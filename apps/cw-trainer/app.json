@@ -1,13 +1,13 @@
 {
  "slug": "cw-trainer",
- "owner": "OWNER",
+ "owner": "phdlee",
  "created": "2026-12-05T09:43:14Z",
  "versions": [
   {
    "version": "1.0",
    "published": "2026-12-05T09:43:14Z",
    "issue": 0,
-   "by": "OWNER",
+   "by": "phdlee",
    "size": 50812,
    "crc": "E375627C",
    "sha256": "c81c1c0ff4517d2b718eb06b7d5df8f871155abe5c97598fa2391be4c266799d",

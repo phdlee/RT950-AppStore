@@ -1,13 +1,13 @@
 {
  "slug": "cec-digital",
- "owner": "OWNER",
+ "owner": "phdlee",
  "created": "2026-12-05T09:43:14Z",
  "versions": [
   {
    "version": "1.5",
    "published": "2026-12-05T09:43:14Z",
    "issue": 0,
-   "by": "OWNER",
+   "by": "phdlee",
    "size": 26352,
    "crc": "88B0F9C6",
    "sha256": "ca45f88f0312d2fb5cc618b0b97b9e5df6a5662e7e3f3253bd2347c694eb1188",

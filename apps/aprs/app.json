@@ -1,0 +1,27 @@
+{
+ "slug": "aprs",
+ "owner": "phdlee",
+ "created": "2026-12-05T17:13:06Z",
+ "versions": [
+  {
+   "version": "1.1",
+   "published": "2026-12-05T17:13:06Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 23056,
+   "crc": "12E7952A",
+   "sha256": "8eeaf26c217860259afcc31b8d1fcb33b33c1ebdcc88b5ae0f1d93534c4468e6",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "Beta release for the Dock firmware (2026-12-06)",
+   "date": "2026-12-03"
+  }
+ ],
+ "updated": "2026-12-05T17:13:06Z"
+}

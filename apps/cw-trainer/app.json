@@ -1,0 +1,27 @@
+{
+ "slug": "cw-trainer",
+ "owner": "phdlee",
+ "created": "2026-12-05T14:59:50Z",
+ "versions": [
+  {
+   "version": "0.1",
+   "published": "2026-12-05T14:59:50Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 50812,
+   "crc": "DD9EAF4A",
+   "sha256": "dca3a94ac1aea76fc9ee1d9d88359952d96d71abd9bcd7be7e104bee3c0645c4",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "Initial 0.1 release: CW Trainer for learning Morse on the radio.",
+   "date": "2026-12-05"
+  }
+ ],
+ "updated": "2026-12-05T14:59:50Z"
+}

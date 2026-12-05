@@ -1,0 +1,24 @@
+{
+ "slug": "qso-log",
+ "owner": "phdlee",
+ "created": "2026-12-05T17:13:23Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-05T17:13:23Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 16732,
+   "crc": "1EFB7BE3",
+   "sha256": "6e8ce52cac4ee4ff696032f222d7a0f3ceababb142d5f15d81765798886aeb2b",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png"
+   ],
+   "notes": "Beta release for the Dock firmware (2026-12-06)",
+   "date": "2026-12-02"
+  }
+ ],
+ "updated": "2026-12-05T17:13:23Z"
+}

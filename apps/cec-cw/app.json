@@ -4,6 +4,25 @@
  "created": "2026-12-05T17:13:09Z",
  "versions": [
   {
+   "version": "1.8",
+   "published": "2026-12-05T21:46:09Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 23396,
+   "crc": "FCD1AB0E",
+   "sha256": "c72dd6b6c05238c2d2cec3041b2f317992ee977221e524b92a77d0edea8305a4",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "App icon: classic Morse straight telegraph key silhouette",
+   "date": "2026-12-06"
+  },
+  {
    "version": "1.7",
    "published": "2026-12-05T17:13:09Z",
    "issue": 0,
@@ -23,5 +42,5 @@
    "date": "2026-12-05"
   }
  ],
- "updated": "2026-12-05T17:13:09Z"
+ "updated": "2026-12-05T21:46:09Z"
 }

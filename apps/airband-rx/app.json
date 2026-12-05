@@ -1,0 +1,27 @@
+{
+ "slug": "airband-rx",
+ "owner": "phdlee",
+ "created": "2026-12-05T17:13:03Z",
+ "versions": [
+  {
+   "version": "1.1",
+   "published": "2026-12-05T17:13:03Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 71024,
+   "crc": "3A9CC983",
+   "sha256": "6908cf738b8190cc4a6deab18f2385ad894bac844f902aafc3ae5282e755886f",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "Beta release for the Dock firmware (2026-12-06)",
+   "date": "2026-12-06"
+  }
+ ],
+ "updated": "2026-12-05T17:13:03Z"
+}

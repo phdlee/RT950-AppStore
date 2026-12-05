@@ -1,0 +1,25 @@
+{
+ "slug": "a2600-emulator",
+ "owner": "phdlee",
+ "created": "2026-12-05T14:59:16Z",
+ "versions": [
+  {
+   "version": "0.1",
+   "published": "2026-12-05T14:59:16Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 16648,
+   "crc": "078668FE",
+   "sha256": "b8445955f29bd8503ebbfe9663265b464aabfcc1808a6b9440ed9359f14d2213",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png"
+   ],
+   "notes": "Initial 0.1 release: Atari 2600 emulator for RT-950.",
+   "date": "2026-12-05"
+  }
+ ],
+ "updated": "2026-12-05T14:59:16Z"
+}

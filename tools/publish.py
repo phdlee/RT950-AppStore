@@ -115,7 +115,6 @@ def publish(issue, owner):
         raise Reject(f"the package is not valid: {e}")
     if not info["name"]: raise Reject("the package has no name")
     if len(info["about"]) < 40: raise Reject('the package has no long description - add "description" to package.json (40..1000 bytes) and build again')
-    if info["role"]: raise Reject("system packages (main screen / radio / recorder role) come with the Manager, not the store")
     shots = get_shots(pick(sec, "screenshot"))
     slug = slugify(info["name"])
     adir = os.path.join(ROOT, "apps", slug)

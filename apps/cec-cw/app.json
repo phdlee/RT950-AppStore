@@ -1,0 +1,27 @@
+{
+ "slug": "cec-cw",
+ "owner": "phdlee",
+ "created": "2026-12-05T17:13:09Z",
+ "versions": [
+  {
+   "version": "1.7",
+   "published": "2026-12-05T17:13:09Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 23396,
+   "crc": "7D0E7746",
+   "sha256": "0daaa845244c8b42d9177f3d7e3846f349ab71b37de9a2247ceaa12803909ac3",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "Beta release for the Dock firmware (2026-12-06)",
+   "date": "2026-12-05"
+  }
+ ],
+ "updated": "2026-12-05T17:13:09Z"
+}

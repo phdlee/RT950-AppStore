@@ -1,0 +1,27 @@
+{
+ "slug": "cec-radio",
+ "owner": "phdlee",
+ "created": "2026-12-05T22:08:52Z",
+ "versions": [
+  {
+   "version": "1.3",
+   "published": "2026-12-05T22:08:52Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 41764,
+   "crc": "826412C2",
+   "sha256": "2c0ea3c02e8d6b2e9c6e1c594ef6fa1e8e92e8c8403d2e6d3f36102ff7a6599d",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "CEC Radio role app - full Si4732 receiver screen with spectrum, waterfall, FT8/WSPR decoders.",
+   "date": "2026-12-06"
+  }
+ ],
+ "updated": "2026-12-05T22:08:52Z"
+}

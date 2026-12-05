@@ -1,0 +1,27 @@
+{
+ "slug": "cec-digital",
+ "owner": "phdlee",
+ "created": "2026-12-05T17:13:12Z",
+ "versions": [
+  {
+   "version": "1.8",
+   "published": "2026-12-05T17:13:12Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 26760,
+   "crc": "C4476D39",
+   "sha256": "eaba5b3dec79550036f2f7782ae03e6b3bedda9788000ce53e41f71793ce3cff",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "Beta release for the Dock firmware (2026-12-06)",
+   "date": "2026-12-06"
+  }
+ ],
+ "updated": "2026-12-05T17:13:12Z"
+}

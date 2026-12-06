@@ -1,0 +1,27 @@
+{
+ "slug": "block-fit",
+ "owner": "phdlee",
+ "created": "2026-12-06T05:54:17Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-06T05:54:17Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 41844,
+   "crc": "13A7D5EF",
+   "sha256": "b587e0358706a149908146a0af9b7f05fd769c4b08f36a18356d4799d70d6cd9",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "apps_all first store release",
+   "date": "2026-12-06"
+  }
+ ],
+ "updated": "2026-12-06T05:54:17Z"
+}

@@ -1,0 +1,27 @@
+{
+ "slug": "park-out",
+ "owner": "phdlee",
+ "created": "2026-12-06T02:36:39Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-06T02:36:39Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 42528,
+   "crc": "AD39C7A4",
+   "sha256": "0829f2042da22ec195e71d9616d0519732e7c84cfc64b446248d685328ef51f2",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "New build upload.",
+   "date": "2026-12-06"
+  }
+ ],
+ "updated": "2026-12-06T02:36:39Z"
+}

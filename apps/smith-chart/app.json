@@ -1,0 +1,27 @@
+{
+ "slug": "smith-chart",
+ "owner": "phdlee",
+ "created": "2026-12-06T00:47:47Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-06T00:47:47Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 50164,
+   "crc": "F1DA371F",
+   "sha256": "e2c405de7e90c8a6283b9ff019b96ac418ac434680321ad6a822f821d5c4fc40",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "apps_all first store release",
+   "date": "2026-12-06"
+  }
+ ],
+ "updated": "2026-12-06T00:47:47Z"
+}

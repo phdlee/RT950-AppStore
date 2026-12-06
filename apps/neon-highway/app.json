@@ -1,0 +1,27 @@
+{
+ "slug": "neon-highway",
+ "owner": "phdlee",
+ "created": "2026-12-06T02:38:18Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-06T02:38:18Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 44360,
+   "crc": "375B005B",
+   "sha256": "2b1e26ee8d88a30f96915a4869d1698254b5202f1beb47ea8c199775671f0025",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "New build upload.",
+   "date": "2026-12-06"
+  }
+ ],
+ "updated": "2026-12-06T02:38:18Z"
+}

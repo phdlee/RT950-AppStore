@@ -2,8 +2,112 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>RT-950 App Store</title>
 <link href=""/>
-<updated>2026-12-06T02:45:33Z</updated>
+<updated>2026-12-06T14:34:02Z</updated>
 <id>rt950-appstore</id>
+<entry>
+<title>Neon Highway 1.1</title>
+<link href="#/app/neon-highway"/>
+<id>#/app/neon-highway/1.1</id>
+<updated>2026-12-06T06:37:40Z</updated>
+<author><name>phdlee</name></author>
+<summary>A pseudo-3D road racer: hills, curves, traffic - New build upload.</summary>
+</entry>
+<entry>
+<title>Vortex Run 1.0</title>
+<link href="#/app/vortex-run"/>
+<id>#/app/vortex-run/1.0</id>
+<updated>2026-12-06T05:58:42Z</updated>
+<author><name>phdlee</name></author>
+<summary>Race down a twisting neon tunnel - apps_all first store release</summary>
+</entry>
+<entry>
+<title>Net Logger 1.0</title>
+<link href="#/app/net-logger"/>
+<id>#/app/net-logger/1.0</id>
+<updated>2026-12-06T05:58:09Z</updated>
+<author><name>phdlee</name></author>
+<summary>Net control: check-ins, flags, turns, on-air timers, script - apps_all first store release</summary>
+</entry>
+<entry>
+<title>ID Timer 1.0</title>
+<link href="#/app/id-timer"/>
+<id>#/app/id-timer/1.0</id>
+<updated>2026-12-06T05:57:36Z</updated>
+<author><name>phdlee</name></author>
+<summary>Station ID reminder, over time-out, TX timeline - apps_all first store release</summary>
+</entry>
+<entry>
+<title>Ham Flashcards 1.0</title>
+<link href="#/app/ham-flashcards"/>
+<id>#/app/ham-flashcards/1.0</id>
+<updated>2026-12-06T05:57:03Z</updated>
+<author><name>phdlee</name></author>
+<summary>Flashcards: phonetics, Q codes, CW, Morse, prefixes, radio math - apps_all first store release</summary>
+</entry>
+<entry>
+<title>GPS Nav 1.0</title>
+<link href="#/app/gps-nav"/>
+<id>#/app/gps-nav/1.0</id>
+<updated>2026-12-06T05:56:29Z</updated>
+<author><name>phdlee</name></author>
+<summary>Speed, compass, sky view, trip and waypoints - apps_all first store release</summary>
+</entry>
+<entry>
+<title>Fox Finder 1.0</title>
+<link href="#/app/fox-finder"/>
+<id>#/app/fox-finder/1.0</id>
+<updated>2026-12-06T05:55:56Z</updated>
+<author><name>phdlee</name></author>
+<summary>Find a hidden transmitter: meter, sweep, map - apps_all first store release</summary>
+</entry>
+<entry>
+<title>EmComm Kit 1.0</title>
+<link href="#/app/emcomm-kit"/>
+<id>#/app/emcomm-kit/1.0</id>
+<updated>2026-12-06T05:55:23Z</updated>
+<author><name>phdlee</name></author>
+<summary>Emergency kit: position report, calling frequencies, SOS light - apps_all first store release</summary>
+</entry>
+<entry>
+<title>Channel Watch 1.0</title>
+<link href="#/app/channel-watch"/>
+<id>#/app/channel-watch/1.0</id>
+<updated>2026-12-06T05:54:50Z</updated>
+<author><name>phdlee</name></author>
+<summary>Watch list for the main screen: 8 channels, monitor, log - apps_all first store release</summary>
+</entry>
+<entry>
+<title>Block Fit 1.0</title>
+<link href="#/app/block-fit"/>
+<id>#/app/block-fit/1.0</id>
+<updated>2026-12-06T05:54:17Z</updated>
+<author><name>phdlee</name></author>
+<summary>Fit the pieces, clear the lines - apps_all first store release</summary>
+</entry>
+<entry>
+<title>Band Plan 1.0</title>
+<link href="#/app/band-plan"/>
+<id>#/app/band-plan/1.0</id>
+<updated>2026-12-06T05:53:44Z</updated>
+<author><name>phdlee</name></author>
+<summary>IARU band plans R1/R2/R3, live band activity, key frequencies - apps_all first store release</summary>
+</entry>
+<entry>
+<title>Aurora Skin 1.0</title>
+<link href="#/app/aurora-skin"/>
+<id>#/app/aurora-skin/1.0</id>
+<updated>2026-12-06T05:53:11Z</updated>
+<author><name>phdlee</name></author>
+<summary>A skin: three VFO cards, big frequency, segment S meter, themes - apps_all first store release</summary>
+</entry>
+<entry>
+<title>Audio Scope 1.0</title>
+<link href="#/app/audio-scope"/>
+<id>#/app/audio-scope/1.0</id>
+<updated>2026-12-06T05:52:38Z</updated>
+<author><name>phdlee</name></author>
+<summary>Receiver audio scope, spectrum, CTCSS / DTMF / 1750 Hz - apps_all first store release</summary>
+</entry>
 <entry>
 <title>Orb Maze 1.1</title>
 <link href="#/app/orb-maze"/>
@@ -93,14 +197,6 @@
 <summary>LC low / high / band pass filters - apps_all first store release</summary>
 </entry>
 <entry>
-<title>Ham Clock 1.0</title>
-<link href="#/app/ham-clock"/>
-<id>#/app/ham-clock/1.0</id>
-<updated>2026-12-06T00:45:01Z</updated>
-<author><name>phdlee</name></author>
-<summary>UTC, grid, sun, moon, grey line map - apps_all first store release</summary>
-</entry>
-<entry>
 <title>Beam Heading 1.0</title>
 <link href="#/app/beam-heading"/>
 <id>#/app/beam-heading/1.0</id>
@@ -147,101 +243,5 @@
 <updated>2026-12-05T22:14:03Z</updated>
 <author><name>phdlee</name></author>
 <summary>APRS: stations heard with distance / bearing, messages, beacons - US example callsigns and regions in tests and manual; version 1.2</summary>
-</entry>
-<entry>
-<title>CEC Radio 1.3</title>
-<link href="#/app/cec-radio"/>
-<id>#/app/cec-radio/1.3</id>
-<updated>2026-12-05T22:08:52Z</updated>
-<author><name>phdlee</name></author>
-<summary>Broadcast &amp; HF receiver: meters, spectrum, waterfall, FT8 / WSP - CEC Radio role app - full Si4732 receiver screen with spectrum, waterfall, FT8/WSPR decoders.</summary>
-</entry>
-<entry>
-<title>CEC CW 1.9</title>
-<link href="#/app/cec-cw"/>
-<id>#/app/cec-cw/1.9</id>
-<updated>2026-12-05T21:54:07Z</updated>
-<author><name>phdlee</name></author>
-<summary>CW contacts: multi-signal decoding on a moving waterfall, messa - Store icon: Morse telegraph key (icon.txt).</summary>
-</entry>
-<entry>
-<title>CEC CW 1.8</title>
-<link href="#/app/cec-cw"/>
-<id>#/app/cec-cw/1.8</id>
-<updated>2026-12-05T21:46:09Z</updated>
-<author><name>phdlee</name></author>
-<summary>CW contacts: multi-signal decoding on a moving waterfall, messa - App icon: classic Morse straight telegraph key silhouette</summary>
-</entry>
-<entry>
-<title>SW Stations 1.2</title>
-<link href="#/app/sw-stations"/>
-<id>#/app/sw-stations/1.2</id>
-<updated>2026-12-05T17:13:31Z</updated>
-<author><name>phdlee</name></author>
-<summary>Shortwave list: filter, on-air, tune receiver - Beta release for the Dock firmware (2026-12-06)</summary>
-</entry>
-<entry>
-<title>Spectrum 1.4</title>
-<link href="#/app/spectrum"/>
-<id>#/app/spectrum/1.4</id>
-<updated>2026-12-05T17:13:28Z</updated>
-<author><name>phdlee</name></author>
-<summary>Fast band scope: interleaved sweeps, span / step / speed / sett - Beta release for the Dock firmware (2026-12-06)</summary>
-</entry>
-<entry>
-<title>RF Hack 2.0</title>
-<link href="#/app/rf-hack"/>
-<id>#/app/rf-hack/2.0</id>
-<updated>2026-12-05T17:13:26Z</updated>
-<author><name>phdlee</name></author>
-<summary>Catch every signal: 33 protocols - decode, detect or info - Beta release for the Dock firmware (2026-12-06)</summary>
-</entry>
-<entry>
-<title>QSO Log 1.0</title>
-<link href="#/app/qso-log"/>
-<id>#/app/qso-log/1.0</id>
-<updated>2026-12-05T17:13:23Z</updated>
-<author><name>phdlee</name></author>
-<summary>The radio's contact log: every QSO, a card per contact, filters - Beta release for the Dock firmware (2026-12-06)</summary>
-</entry>
-<entry>
-<title>DV Scanner 1.7</title>
-<link href="#/app/dv-scanner"/>
-<id>#/app/dv-scanner/1.7</id>
-<updated>2026-12-05T17:13:20Z</updated>
-<author><name>phdlee</name></author>
-<summary>DMR / D-STAR / YSF / P25 scanner: who calls whom, talker alias, - Beta release for the Dock firmware (2026-12-06)</summary>
-</entry>
-<entry>
-<title>CW Trainer 1.0</title>
-<link href="#/app/cw-trainer"/>
-<id>#/app/cw-trainer/1.0</id>
-<updated>2026-12-05T17:13:17Z</updated>
-<author><name>phdlee</name></author>
-<summary>Learn Morse code from the first letter to a real CW QSO: lesson - Beta release for the Dock firmware (2026-12-06)</summary>
-</entry>
-<entry>
-<title>CEC SAT 1.6</title>
-<link href="#/app/cec-sat"/>
-<id>#/app/cec-sat/1.6</id>
-<updated>2026-12-05T17:13:15Z</updated>
-<author><name>phdlee</name></author>
-<summary>Satellite station: map, my sky, passes, reservations, SAT QSO ( - Beta release for the Dock firmware (2026-12-06)</summary>
-</entry>
-<entry>
-<title>CEC Digital 1.8</title>
-<link href="#/app/cec-digital"/>
-<id>#/app/cec-digital/1.8</id>
-<updated>2026-12-05T17:13:12Z</updated>
-<author><name>phdlee</name></author>
-<summary>FT8 / FT4 QSOs: 160 m - 70 cm; below 30 MHz received on the Si4 - Beta release for the Dock firmware (2026-12-06)</summary>
-</entry>
-<entry>
-<title>CEC CW 1.7</title>
-<link href="#/app/cec-cw"/>
-<id>#/app/cec-cw/1.7</id>
-<updated>2026-12-05T17:13:09Z</updated>
-<author><name>phdlee</name></author>
-<summary>CW contacts: multi-signal decoding on a moving waterfall, messa - Beta release for the Dock firmware (2026-12-06)</summary>
 </entry>
 </feed>

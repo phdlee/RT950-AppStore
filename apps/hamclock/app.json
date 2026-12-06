@@ -4,6 +4,25 @@
  "created": "2026-12-06T14:34:54Z",
  "versions": [
   {
+   "version": "1.1",
+   "published": "2026-12-06T15:34:12Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 66172,
+   "crc": "8B815854",
+   "sha256": "4faaffa762b3e41623c0ac021e128ef615517e1f639e202487bfba5e66dd6365",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "Ticker scrolls off left instead of vanishing mid-screen. Trial: OEM FONT12/16/24 + dock big_digits instead of apps_all CFNT (S/M); CFNT path kept commented for restore.",
+   "date": "2026-12-07"
+  },
+  {
    "version": "1.0",
    "published": "2026-12-06T14:34:54Z",
    "issue": 0,
@@ -16,5 +35,5 @@
    "date": "2026-12-06"
   }
  ],
- "updated": "2026-12-06T14:34:54Z"
+ "updated": "2026-12-06T15:34:12Z"
 }

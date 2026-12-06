@@ -1,0 +1,25 @@
+{
+ "slug": "fusion",
+ "owner": "phdlee",
+ "created": "2026-12-06T00:43:55Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-06T00:43:55Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 39776,
+   "crc": "EF5086AE",
+   "sha256": "b6c4f4b52916b1a369b34a5c22e32dd2ab8ad0a98f25d7a6448e635e2bb980a8",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png"
+   ],
+   "notes": "apps_all first store release",
+   "date": "2026-12-06"
+  }
+ ],
+ "updated": "2026-12-06T00:43:55Z"
+}

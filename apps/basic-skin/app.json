@@ -1,0 +1,27 @@
+{
+ "slug": "basic-skin",
+ "owner": "phdlee",
+ "created": "2026-12-06T02:35:00Z",
+ "versions": [
+  {
+   "version": "1.18",
+   "published": "2026-12-06T02:35:00Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 62928,
+   "crc": "E0C64901",
+   "sha256": "ffd826fc5d21e4c5ccfc1acd614b180f994ace3a10a93f9a8f6c2f51d2d05778",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "New build upload.",
+   "date": "2026-12-05"
+  }
+ ],
+ "updated": "2026-12-06T02:35:00Z"
+}

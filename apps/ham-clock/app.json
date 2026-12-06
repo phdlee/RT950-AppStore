@@ -1,0 +1,26 @@
+{
+ "slug": "ham-clock",
+ "owner": "phdlee",
+ "created": "2026-12-06T00:45:01Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-06T00:45:01Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 46980,
+   "crc": "ADBC98B0",
+   "sha256": "e7a6a58d7e7a920a75407e3dc5493aa5ae703a5060a99f394a7d3dafddd5a0dd",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png"
+   ],
+   "notes": "apps_all first store release",
+   "date": "2026-12-06"
+  }
+ ],
+ "updated": "2026-12-06T00:45:01Z"
+}

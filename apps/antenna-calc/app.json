@@ -1,0 +1,27 @@
+{
+ "slug": "antenna-calc",
+ "owner": "phdlee",
+ "created": "2026-12-06T00:47:14Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-06T00:47:14Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 45032,
+   "crc": "21D63857",
+   "sha256": "5e2ca020cf1a39b1627a92e6d20bc8c65fb3ecbd420b806ad59780d7c636fbec",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "apps_all first store release",
+   "date": "2026-12-06"
+  }
+ ],
+ "updated": "2026-12-06T00:47:14Z"
+}

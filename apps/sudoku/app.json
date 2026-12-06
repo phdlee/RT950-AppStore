@@ -1,0 +1,27 @@
+{
+ "slug": "sudoku",
+ "owner": "phdlee",
+ "created": "2026-12-06T02:37:12Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-06T02:37:12Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 47436,
+   "crc": "2BAF420F",
+   "sha256": "14ba8e1a938b59ef22f25f4d535c27d5338d469828afaedb37c1337d01b06647",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "New build upload.",
+   "date": "2026-12-06"
+  }
+ ],
+ "updated": "2026-12-06T02:37:12Z"
+}

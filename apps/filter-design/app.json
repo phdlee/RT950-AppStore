@@ -1,0 +1,27 @@
+{
+ "slug": "filter-design",
+ "owner": "phdlee",
+ "created": "2026-12-06T00:45:34Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-06T00:45:34Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 43992,
+   "crc": "B466256A",
+   "sha256": "58e81cb58b8fd8a925ad44307ccfdb3bca5cdc03fb1f0eaa623c7f1504b17608",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "apps_all first store release",
+   "date": "2026-12-06"
+  }
+ ],
+ "updated": "2026-12-06T00:45:34Z"
+}

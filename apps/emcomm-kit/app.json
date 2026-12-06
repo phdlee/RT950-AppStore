@@ -1,0 +1,26 @@
+{
+ "slug": "emcomm-kit",
+ "owner": "phdlee",
+ "created": "2026-12-06T05:55:23Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-06T05:55:23Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 43132,
+   "crc": "7535A965",
+   "sha256": "b5b381344a8a7ede6bb7648e2b16abdd886dfa56b23f6ee4b0d4835fb23b7f4f",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png"
+   ],
+   "notes": "apps_all first store release",
+   "date": "2026-12-06"
+  }
+ ],
+ "updated": "2026-12-06T05:55:23Z"
+}

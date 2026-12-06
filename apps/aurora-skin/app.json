@@ -1,0 +1,27 @@
+{
+ "slug": "aurora-skin",
+ "owner": "phdlee",
+ "created": "2026-12-06T05:53:11Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-06T05:53:11Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 39460,
+   "crc": "5C3203DC",
+   "sha256": "a1f9ec61f636845d4eeb6d0333fe1580e704a5cdd07095c1abea7424685250cc",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "apps_all first store release",
+   "date": "2026-12-06"
+  }
+ ],
+ "updated": "2026-12-06T05:53:11Z"
+}

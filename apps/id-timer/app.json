@@ -1,0 +1,27 @@
+{
+ "slug": "id-timer",
+ "owner": "phdlee",
+ "created": "2026-12-06T05:57:36Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-06T05:57:36Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 43968,
+   "crc": "EA00BFA6",
+   "sha256": "f7900b778657acd8e5910204192c90db5045a6824911f95f83d4874145e56eab",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "apps_all first store release",
+   "date": "2026-12-06"
+  }
+ ],
+ "updated": "2026-12-06T05:57:36Z"
+}

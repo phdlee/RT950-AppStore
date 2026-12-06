@@ -1,0 +1,26 @@
+{
+ "slug": "fox-finder",
+ "owner": "phdlee",
+ "created": "2026-12-06T05:55:56Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-06T05:55:56Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 45032,
+   "crc": "0EF15461",
+   "sha256": "7ca0dfcf291d889c92b30c40b605c502068074d1c53fdc128e5b1b6b4b5de17f",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png"
+   ],
+   "notes": "apps_all first store release",
+   "date": "2026-12-06"
+  }
+ ],
+ "updated": "2026-12-06T05:55:56Z"
+}

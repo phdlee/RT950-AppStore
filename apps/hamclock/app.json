@@ -1,0 +1,20 @@
+{
+ "slug": "hamclock",
+ "owner": "phdlee",
+ "created": "2026-12-06T14:34:54Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-06T14:34:54Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 65904,
+   "crc": "86BB9945",
+   "sha256": "25db456e64ce3ff1770e90b3450cf318640115c3e0b6c6c2589e89840f878b7d",
+   "shots": [],
+   "notes": "HamClock full: relay data, DX, space weather, grey line map",
+   "date": "2026-12-06"
+  }
+ ],
+ "updated": "2026-12-06T14:34:54Z"
+}

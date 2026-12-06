@@ -1,0 +1,27 @@
+{
+ "slug": "band-plan",
+ "owner": "phdlee",
+ "created": "2026-12-06T05:53:44Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-06T05:53:44Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 49732,
+   "crc": "DA653439",
+   "sha256": "c565a1744975a7cf827599116badea642f5afbd762e68d200b91cdae7abcbcf7",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "apps_all first store release",
+   "date": "2026-12-06"
+  }
+ ],
+ "updated": "2026-12-06T05:53:44Z"
+}

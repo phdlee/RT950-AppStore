@@ -1,0 +1,26 @@
+{
+ "slug": "coax-loss",
+ "owner": "phdlee",
+ "created": "2026-12-06T00:46:40Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-06T00:46:40Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 42340,
+   "crc": "D5C055CE",
+   "sha256": "57d9aac2ac5279173a6226136c2ff311560be092832fb95ad20193f14e07572e",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png"
+   ],
+   "notes": "apps_all first store release",
+   "date": "2026-12-06"
+  }
+ ],
+ "updated": "2026-12-06T00:46:40Z"
+}

@@ -1,0 +1,27 @@
+{
+ "slug": "nova-strike",
+ "owner": "phdlee",
+ "created": "2026-12-06T02:38:52Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-06T02:38:52Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 46216,
+   "crc": "3AB0507E",
+   "sha256": "29d43665dcef0acfe2acd4441ffa1b1b2936a9cf2c271936d3d17fd17901c39d",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "New build upload.",
+   "date": "2026-12-06"
+  }
+ ],
+ "updated": "2026-12-06T02:38:52Z"
+}

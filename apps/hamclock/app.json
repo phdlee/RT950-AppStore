@@ -4,6 +4,25 @@
  "created": "2026-12-06T14:34:54Z",
  "versions": [
   {
+   "version": "1.2",
+   "published": "2026-12-06T15:58:35Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 66088,
+   "crc": "49DB3A12",
+   "sha256": "802a4d2839aa86c38d7414eb4e07c045ad2b62e84c2b6622a19014f383c99fe3",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "Restore apps_all CFNT fonts (S/M). OEM FONT12/16/24 trial removed. Ticker scroll fix kept.",
+   "date": "2026-12-07"
+  },
+  {
    "version": "1.1",
    "published": "2026-12-06T15:34:12Z",
    "issue": 0,
@@ -35,5 +54,5 @@
    "date": "2026-12-06"
   }
  ],
- "updated": "2026-12-06T15:34:12Z"
+ "updated": "2026-12-06T15:58:35Z"
 }

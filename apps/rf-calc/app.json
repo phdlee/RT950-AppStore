@@ -1,0 +1,27 @@
+{
+ "slug": "rf-calc",
+ "owner": "phdlee",
+ "created": "2026-12-06T00:46:07Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-06T00:46:07Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 45740,
+   "crc": "90E2E08B",
+   "sha256": "19e86e06ca533234704285ca1c451730dec7c87c1db707e52b00d52e98b40a21",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "apps_all first store release",
+   "date": "2026-12-06"
+  }
+ ],
+ "updated": "2026-12-06T00:46:07Z"
+}

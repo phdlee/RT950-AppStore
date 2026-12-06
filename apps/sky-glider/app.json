@@ -1,0 +1,27 @@
+{
+ "slug": "sky-glider",
+ "owner": "phdlee",
+ "created": "2026-12-06T02:37:45Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-06T02:37:45Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 42252,
+   "crc": "ED9C7225",
+   "sha256": "7aa68414fe3c16b4d6bea0e89cfc508f6e3cee47a98367dae50a327e5ab25bc6",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "New build upload.",
+   "date": "2026-12-06"
+  }
+ ],
+ "updated": "2026-12-06T02:37:45Z"
+}

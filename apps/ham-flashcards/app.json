@@ -1,0 +1,27 @@
+{
+ "slug": "ham-flashcards",
+ "owner": "phdlee",
+ "created": "2026-12-06T05:57:03Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-06T05:57:03Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 50264,
+   "crc": "B0C1B864",
+   "sha256": "3ebb6b25383368e2dcb78221565d02c0d424ad6bd3ac201f2fb0452b57b94183",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "apps_all first store release",
+   "date": "2026-12-06"
+  }
+ ],
+ "updated": "2026-12-06T05:57:03Z"
+}

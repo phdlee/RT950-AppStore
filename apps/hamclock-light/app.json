@@ -1,0 +1,20 @@
+{
+ "slug": "hamclock-light",
+ "owner": "phdlee",
+ "created": "2026-12-06T14:34:20Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-06T14:34:20Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 47084,
+   "crc": "490BB22D",
+   "sha256": "4bc1cd7c6ff9f87b43c40ba94bf480da8eb87e1c43ae70ca717258c22b5b16f8",
+   "shots": [],
+   "notes": "HamClock Light: UTC, grid, sun, moon, grey line map (no relay)",
+   "date": "2026-12-06"
+  }
+ ],
+ "updated": "2026-12-06T14:34:20Z"
+}

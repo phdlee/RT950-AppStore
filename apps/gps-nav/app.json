@@ -1,0 +1,27 @@
+{
+ "slug": "gps-nav",
+ "owner": "phdlee",
+ "created": "2026-12-06T05:56:29Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-06T05:56:29Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 44356,
+   "crc": "747A11BC",
+   "sha256": "9515df1f07851652d22058d7803c61f84d5c364842efe6f97eb609cd6584fc02",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "apps_all first store release",
+   "date": "2026-12-06"
+  }
+ ],
+ "updated": "2026-12-06T05:56:29Z"
+}

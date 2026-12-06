@@ -1,0 +1,24 @@
+{
+ "slug": "audio-scope",
+ "owner": "phdlee",
+ "created": "2026-12-06T05:52:38Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-06T05:52:38Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 43372,
+   "crc": "A9C7F68B",
+   "sha256": "38def540e8abee9d1e4d63ea0c4e17c513ae3eae44741f3db8e7dcf3fd1d7644",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png"
+   ],
+   "notes": "apps_all first store release",
+   "date": "2026-12-06"
+  }
+ ],
+ "updated": "2026-12-06T05:52:38Z"
+}

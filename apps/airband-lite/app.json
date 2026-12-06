@@ -1,0 +1,27 @@
+{
+ "slug": "airband-lite",
+ "owner": "phdlee",
+ "created": "2026-12-06T23:22:21Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-06T23:22:21Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 31800,
+   "crc": "423C323F",
+   "sha256": "de4facfb85965cf5e68a94d73e5a645329b70d6dc0d8f6de897dd6e3fea019b7",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "Airband Lite 1.0: world/nearest/airport screens for ATIS/ground/tower; uses disk0 airports.db (no built-in DB).",
+   "date": "2026-12-07"
+  }
+ ],
+ "updated": "2026-12-06T23:22:21Z"
+}

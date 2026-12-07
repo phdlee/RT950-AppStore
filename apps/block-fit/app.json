@@ -4,6 +4,25 @@
  "created": "2026-12-06T05:54:17Z",
  "versions": [
   {
+   "version": "1.1",
+   "published": "2026-12-07T22:53:39Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 16396,
+   "crc": "1A3A6828",
+   "sha256": "442d40eca77286c8ea1d0dd51d3e1ef34c1847102d4399fcd950e1c12030faec",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "Dock standard fonts (work31): apps_all CFNT via open_std; per-package font assets removed.",
+   "date": "2026-12-08"
+  },
+  {
    "version": "1.0",
    "published": "2026-12-06T05:54:17Z",
    "issue": 0,
@@ -23,5 +42,5 @@
    "date": "2026-12-06"
   }
  ],
- "updated": "2026-12-06T05:54:17Z"
+ "updated": "2026-12-07T22:53:39Z"
 }

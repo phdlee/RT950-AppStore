@@ -4,6 +4,25 @@
  "created": "2026-12-06T00:46:07Z",
  "versions": [
   {
+   "version": "1.3",
+   "published": "2026-12-08T02:04:17Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 20304,
+   "crc": "A9A1B997",
+   "sha256": "c2c61741c0ee1c998f848c901ada51721c6d328553c3d0508af8979d6e08bb96",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "Drop embedded Barlow/JetBrains standard fonts (work31). Text uses the Dock SPI standard set (font->open_std). Smaller package.",
+   "date": "2026-12-08"
+  },
+  {
    "version": "1.2",
    "published": "2026-12-08T01:05:40Z",
    "issue": 0,
@@ -61,5 +80,5 @@
    "date": "2026-12-06"
   }
  ],
- "updated": "2026-12-08T01:05:40Z"
+ "updated": "2026-12-08T02:04:17Z"
 }

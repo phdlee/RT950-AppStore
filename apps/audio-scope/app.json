@@ -4,6 +4,22 @@
  "created": "2026-12-06T05:52:38Z",
  "versions": [
   {
+   "version": "1.2",
+   "published": "2026-12-08T01:18:24Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 43372,
+   "crc": "DBFE6F54",
+   "sha256": "3a417ae905e418185821adb1329e709c04358ce940d3c4f35327d66b883063e1",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png"
+   ],
+   "notes": "Restore embedded fonts (pre Dock stdfont).",
+   "date": "2026-12-08"
+  },
+  {
    "version": "1.1",
    "published": "2026-12-07T23:17:07Z",
    "issue": 0,
@@ -36,5 +52,5 @@
    "date": "2026-12-06"
   }
  ],
- "updated": "2026-12-07T23:17:07Z"
+ "updated": "2026-12-08T01:18:24Z"
 }

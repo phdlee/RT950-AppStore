@@ -1,0 +1,20 @@
+{
+ "slug": "sstv",
+ "owner": "phdlee",
+ "created": "2026-12-09T14:24:20Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-09T14:24:20Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 16864,
+   "crc": "1C98C0CB",
+   "sha256": "f2d3c44b69ff01dcf2459ec8579039eab9139fb02bae40afb2f4897cca3a637e",
+   "shots": [],
+   "notes": "First release: receive 33 SSTV modes with AUTO detection, gallery on disk0, TX test cards and pictures with call sign overlay. Requires Dock firmware with SSTV module v2.",
+   "date": "2026-12-09"
+  }
+ ],
+ "updated": "2026-12-09T14:24:20Z"
+}

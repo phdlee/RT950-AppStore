@@ -4,6 +4,25 @@
  "created": "2026-12-05T17:13:15Z",
  "versions": [
   {
+   "version": "1.9",
+   "published": "2026-12-09T19:29:17Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 34704,
+   "crc": "D4729B0A",
+   "sha256": "cc8c590ee186ea91616153a031405587d366d8a2c8fe52e7bf41c164b262d5ea",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "CEC SAT 1.9: satellite map and my sky, pass reservations and alerts, SAT QSO with Doppler, telemetry, SSTV.",
+   "date": "2026-12-10"
+  },
+  {
    "version": "1.6",
    "published": "2026-12-05T17:13:15Z",
    "issue": 0,
@@ -23,5 +42,5 @@
    "date": "2026-12-04"
   }
  ],
- "updated": "2026-12-05T17:13:15Z"
+ "updated": "2026-12-09T19:29:17Z"
 }

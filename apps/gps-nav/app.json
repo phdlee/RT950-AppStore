@@ -4,6 +4,25 @@
  "created": "2026-12-06T05:56:29Z",
  "versions": [
   {
+   "version": "1.4",
+   "published": "2026-12-09T20:12:00Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 18824,
+   "crc": "F2F1CA4A",
+   "sha256": "e460efa7708b9299d7f3956f2104c868c722ab1b865ebe18ea9822d3026a7503",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "Dock 8 (work10): package.json radio_app true for CEC Radio menu (MENU held).",
+   "date": "2026-12-10"
+  },
+  {
    "version": "1.3",
    "published": "2026-12-08T02:03:56Z",
    "issue": 0,
@@ -80,5 +99,5 @@
    "date": "2026-12-06"
   }
  ],
- "updated": "2026-12-08T02:03:56Z"
+ "updated": "2026-12-09T20:12:00Z"
 }

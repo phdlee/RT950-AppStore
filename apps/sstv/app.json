@@ -4,6 +4,22 @@
  "created": "2026-12-09T14:24:20Z",
  "versions": [
   {
+   "version": "1.1",
+   "published": "2026-12-09T19:49:32Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 18328,
+   "crc": "C4440BED",
+   "sha256": "39238fd33d56942efc26c3184ff565d32ac613ce2f1be0f7417f9adc12a7c370",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png"
+   ],
+   "notes": "SSTV 1.1: add store screenshots (RX, gallery, TX).",
+   "date": "2026-12-10"
+  },
+  {
    "version": "1.0",
    "published": "2026-12-09T14:24:20Z",
    "issue": 0,
@@ -16,5 +32,5 @@
    "date": "2026-12-09"
   }
  ],
- "updated": "2026-12-09T14:24:20Z"
+ "updated": "2026-12-09T19:49:32Z"
 }

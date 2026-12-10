@@ -1,0 +1,20 @@
+{
+ "slug": "hf-forecast",
+ "owner": "phdlee",
+ "created": "2026-12-10T07:40:51Z",
+ "versions": [
+  {
+   "version": "1.1",
+   "published": "2026-12-10T07:40:51Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 17072,
+   "crc": "9CF0B510",
+   "sha256": "cfa32ca5b0493b4b5a7da2d57522ea0eba28998cf988c7f8c499e8e749a22bdc",
+   "shots": [],
+   "notes": "HF Forecast: 27-day NOAA-based propagation map (band x region) from CECBridge propmap.cpf on disk0.",
+   "date": "2026-12-10"
+  }
+ ],
+ "updated": "2026-12-10T07:40:51Z"
+}

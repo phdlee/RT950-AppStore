@@ -1,0 +1,20 @@
+{
+ "slug": "basic-skin",
+ "owner": "phdlee",
+ "created": "2026-12-10T21:42:23Z",
+ "versions": [
+  {
+   "version": "1.25",
+   "published": "2026-12-10T21:42:23Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 71692,
+   "crc": "A6CC34AF",
+   "sha256": "3fc6558f1c7c6a46ef40e7f76eac88c188dab5bc751e833efcc1d4f5282ce857",
+   "shots": [],
+   "notes": "Basic Skin 1.25: Main and Sunlight layouts, icon menu, setup lists.",
+   "date": "2026-12-11"
+  }
+ ],
+ "updated": "2026-12-10T21:42:23Z"
+}

@@ -4,6 +4,25 @@
  "created": "2026-12-05T22:08:52Z",
  "versions": [
   {
+   "version": "1.4",
+   "published": "2026-12-10T07:41:26Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 41960,
+   "crc": "4A4BBE26",
+   "sha256": "688e3a7e8dea93fae8bfeccfa5628970eae827223844e9a187aaafce24fb96d3",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "CEC Radio 1.4: Si4732 receiver role app — meters, spectrum, waterfall, FT8/WSPR decoders, station list and world map.",
+   "date": "2026-12-10"
+  },
+  {
    "version": "1.3",
    "published": "2026-12-05T22:08:52Z",
    "issue": 0,
@@ -23,5 +42,5 @@
    "date": "2026-12-06"
   }
  ],
- "updated": "2026-12-05T22:08:52Z"
+ "updated": "2026-12-10T07:41:26Z"
 }

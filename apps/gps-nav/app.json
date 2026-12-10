@@ -4,6 +4,25 @@
  "created": "2026-12-06T05:56:29Z",
  "versions": [
   {
+   "version": "1.6",
+   "published": "2026-12-10T03:02:36Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 26344,
+   "crc": "8920DB33",
+   "sha256": "aa3066e912688e16a608b2f3c12154611d2ead0f7f7e797528287af22fcc003c",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "radio_app unchanged (CEC Radio menu); v1.6 rebuild.",
+   "date": "2026-12-10"
+  },
+  {
    "version": "1.4",
    "published": "2026-12-09T20:12:00Z",
    "issue": 0,
@@ -99,5 +118,5 @@
    "date": "2026-12-06"
   }
  ],
- "updated": "2026-12-09T20:12:00Z"
+ "updated": "2026-12-10T03:02:36Z"
 }

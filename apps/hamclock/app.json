@@ -4,6 +4,25 @@
  "created": "2026-12-06T14:34:54Z",
  "versions": [
   {
+   "version": "1.8",
+   "published": "2026-12-10T03:02:15Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 40672,
+   "crc": "49B31CCA",
+   "sha256": "77fdfe68aa3efcf986e6d4aa8fdbd034da8f4c5b3039bcff7093fb8989f2f321",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "Dock 9: float_watch (squelch opens main screen; app restarts ~5 s after squelch closes). v1.8 rebuild.",
+   "date": "2026-12-10"
+  },
+  {
    "version": "1.5",
    "published": "2026-12-08T02:04:11Z",
    "issue": 0,
@@ -111,5 +130,5 @@
    "date": "2026-12-06"
   }
  ],
- "updated": "2026-12-08T02:04:11Z"
+ "updated": "2026-12-10T03:02:15Z"
 }

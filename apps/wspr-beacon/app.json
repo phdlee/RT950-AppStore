@@ -1,0 +1,20 @@
+{
+ "slug": "wspr-beacon",
+ "owner": "phdlee",
+ "created": "2026-12-10T13:11:01Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-10T13:11:01Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 17064,
+   "crc": "373FE356",
+   "sha256": "4623496d62f867905d3aa3b32426c6ce245ca89aa0242b43ddf7511d6f144271",
+   "shots": [],
+   "notes": "First version on the store.",
+   "date": "2026-12-10"
+  }
+ ],
+ "updated": "2026-12-10T13:11:01Z"
+}

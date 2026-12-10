@@ -4,6 +4,25 @@
  "created": "2026-12-05T17:13:12Z",
  "versions": [
   {
+   "version": "1.9",
+   "published": "2026-12-10T07:42:01Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 26792,
+   "crc": "9021A40E",
+   "sha256": "f5b3ecacbf0d76cfc42b2726b5eca2c0db8de3100d8e8f29268c11255a329433",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "CEC Digital 1.9: FT8/FT4 QSO 160m–70cm; Si4732 RX below 30 MHz, BK4829 TX on 17m and up; waterfall, map, slot clock.",
+   "date": "2026-12-10"
+  },
+  {
    "version": "1.8",
    "published": "2026-12-05T17:13:12Z",
    "issue": 0,
@@ -23,5 +42,5 @@
    "date": "2026-12-06"
   }
  ],
- "updated": "2026-12-05T17:13:12Z"
+ "updated": "2026-12-10T07:42:01Z"
 }

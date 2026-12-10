@@ -1,0 +1,20 @@
+{
+ "slug": "dv-detect",
+ "owner": "phdlee",
+ "created": "2026-12-10T13:11:36Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-10T13:11:36Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 5116,
+   "crc": "3D35C5F3",
+   "sha256": "ffd6406f48655871f07735edb6581a7cfa510a852534ccae2fd8b0de67afa9a9",
+   "shots": [],
+   "notes": "First version on the store.",
+   "date": "2026-12-10"
+  }
+ ],
+ "updated": "2026-12-10T13:11:36Z"
+}

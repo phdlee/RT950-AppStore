@@ -4,6 +4,25 @@
  "created": "2026-12-05T22:08:52Z",
  "versions": [
   {
+   "version": "1.6",
+   "published": "2026-12-11T16:00:38Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 43024,
+   "crc": "7F44E49F",
+   "sha256": "35b05996040a15baf6e8a68a7c690d9da430b4d8b8b99cbacf88689303819623",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "CEC Radio 1.6: Si4732 receiver — meters, spectrum, waterfall, FT8/WSPR, station list and world map.",
+   "date": "2026-12-12"
+  },
+  {
    "version": "1.4",
    "published": "2026-12-10T07:41:26Z",
    "issue": 0,
@@ -42,5 +61,5 @@
    "date": "2026-12-06"
   }
  ],
- "updated": "2026-12-10T07:41:26Z"
+ "updated": "2026-12-11T16:00:38Z"
 }

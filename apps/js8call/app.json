@@ -1,0 +1,27 @@
+{
+ "slug": "js8call",
+ "owner": "phdlee",
+ "created": "2026-12-11T22:59:24Z",
+ "versions": [
+  {
+   "version": "1.1",
+   "published": "2026-12-11T22:59:24Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 113772,
+   "crc": "41B625D1",
+   "sha256": "2881b94bf7c019cf19e7ae9ed74ff9b1fd6173466250cfc8711d9760e832a251",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "First version on the store.",
+   "date": "2026-12-12"
+  }
+ ],
+ "updated": "2026-12-11T22:59:24Z"
+}

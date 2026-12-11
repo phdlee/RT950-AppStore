@@ -4,6 +4,25 @@
  "created": "2026-12-06T05:56:29Z",
  "versions": [
   {
+   "version": "1.7",
+   "published": "2026-12-11T13:29:06Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 26428,
+   "crc": "D5685E11",
+   "sha256": "7a4cfb9f197aa103e4b9e0df3a6b2ada4b218c36ab7da82556dd82597d370759",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "AREA_DEBUG: pin demo GPS for callsign KD8CEC",
+   "date": "2026-12-11"
+  },
+  {
    "version": "1.6",
    "published": "2026-12-10T03:02:36Z",
    "issue": 0,
@@ -118,5 +137,5 @@
    "date": "2026-12-06"
   }
  ],
- "updated": "2026-12-10T03:02:36Z"
+ "updated": "2026-12-11T13:29:06Z"
 }

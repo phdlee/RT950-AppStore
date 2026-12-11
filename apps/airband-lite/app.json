@@ -4,6 +4,25 @@
  "created": "2026-12-06T23:22:21Z",
  "versions": [
   {
+   "version": "1.1",
+   "published": "2026-12-11T13:52:09Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 31800,
+   "crc": "1D6C4CF3",
+   "sha256": "e36e38d1293cecc2f8ea4bd77a5ec4262b94f3235f0268ae49d6d923cfa65f64",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "Map max zoom 4096x (gpsnav parity) where a user map covers the cursor",
+   "date": "2026-12-11"
+  },
+  {
    "version": "1.0",
    "published": "2026-12-06T23:22:21Z",
    "issue": 0,
@@ -23,5 +42,5 @@
    "date": "2026-12-07"
   }
  ],
- "updated": "2026-12-06T23:22:21Z"
+ "updated": "2026-12-11T13:52:09Z"
 }

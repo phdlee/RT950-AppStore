@@ -1,0 +1,27 @@
+{
+ "slug": "js8call-kbd",
+ "owner": "phdlee",
+ "created": "2026-12-11T22:59:59Z",
+ "versions": [
+  {
+   "version": "1.1",
+   "published": "2026-12-11T22:59:59Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 126724,
+   "crc": "B3E6BC1A",
+   "sha256": "b466d43c6cd3d54e844eb653d7fd007c6b3f379b3cc3e8d39cf454a313aa85c0",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "First version on the store (keyboard build).",
+   "date": "2026-12-12"
+  }
+ ],
+ "updated": "2026-12-11T22:59:59Z"
+}

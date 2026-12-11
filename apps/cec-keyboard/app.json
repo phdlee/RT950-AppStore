@@ -1,0 +1,27 @@
+{
+ "slug": "cec-keyboard",
+ "owner": "phdlee",
+ "created": "2026-12-11T23:00:34Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-11T23:00:34Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 21476,
+   "crc": "7AC4A429",
+   "sha256": "00213b39aad00bd2084b6c0aa60519637490abbad78d8b227006788d1b4b2655",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "First version on the store.",
+   "date": "2026-12-12"
+  }
+ ],
+ "updated": "2026-12-11T23:00:34Z"
+}

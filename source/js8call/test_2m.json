@@ -1,0 +1,301 @@
+[
+ {
+  "disk0": {
+   "file": "data/js8call.jsc",
+   "name": "js8call.jsc",
+   "type": 2
+  }
+ },
+ {
+  "disk0": {
+   "file": "../engkbd/data/kbdwords.bin",
+   "name": "kbdwords.bin",
+   "type": 2
+  }
+ },
+ {
+  "install": "build/js8call.cpk"
+ },
+ {
+  "install": "../engkbd/build/engkbd.cpk"
+ },
+ {
+  "activate": "CEC Keyboard",
+  "seconds": 1
+ },
+ {
+  "tool": "set_gps",
+  "args": {
+   "fix": false,
+   "time": false
+  }
+ },
+ {
+  "run": "JS8CALL",
+  "seconds": 10
+ },
+ {
+  "expect_log": "js8: word list js8call.jsc"
+ },
+ {
+  "press": "STAR",
+  "times": 3,
+  "gap": 0.3
+ },
+ {
+  "wait": 0.5
+ },
+ {
+  "press": "DOWN",
+  "times": 5,
+  "gap": 0.15
+ },
+ {
+  "press": "RIGHT"
+ },
+ {
+  "wait": 0.5
+ },
+ {
+  "press": "DOWN"
+ },
+ {
+  "wait": 0.5
+ },
+ {
+  "screenshot": "build/shots/setup.png"
+ },
+ {
+  "press": "MENU",
+  "times": 1,
+  "gap": 0.3
+ },
+ {
+  "wait": 0.5
+ },
+ {
+  "expect_log": "kbd begin ABC"
+ },
+ {
+  "press": "4",
+  "times": 1,
+  "gap": 0.15
+ },
+ {
+  "press": "4",
+  "times": 1,
+  "gap": 0.15
+ },
+ {
+  "wait": 1.2
+ },
+ {
+  "press": "5",
+  "times": 1,
+  "gap": 0.15
+ },
+ {
+  "press": "5",
+  "times": 1,
+  "gap": 0.15
+ },
+ {
+  "press": "5",
+  "times": 1,
+  "gap": 0.15
+ },
+ {
+  "wait": 1.2
+ },
+ {
+  "hold": "1",
+  "seconds": 1.6
+ },
+ {
+  "wait": 0.3
+ },
+ {
+  "press": "2",
+  "times": 1,
+  "gap": 0.15
+ },
+ {
+  "wait": 1.2
+ },
+ {
+  "press": "2",
+  "times": 1,
+  "gap": 0.15
+ },
+ {
+  "press": "2",
+  "times": 1,
+  "gap": 0.15
+ },
+ {
+  "wait": 1.2
+ },
+ {
+  "press": "2",
+  "times": 1,
+  "gap": 0.15
+ },
+ {
+  "press": "2",
+  "times": 1,
+  "gap": 0.15
+ },
+ {
+  "press": "2",
+  "times": 1,
+  "gap": 0.15
+ },
+ {
+  "wait": 1.2
+ },
+ {
+  "screenshot": "build/shots/call.png"
+ },
+ {
+  "press": "MENU",
+  "times": 1,
+  "gap": 0.3
+ },
+ {
+  "wait": 1
+ },
+ {
+  "expect_log": "kbd done HL1ABC"
+ },
+ {
+  "hold": "AB",
+  "seconds": 1.6
+ },
+ {
+  "wait": 1
+ },
+ {
+  "expect_log": "js8: rx 30m NORMAL"
+ },
+ {
+  "press": "AB",
+  "times": 6,
+  "gap": 1.2
+ },
+ {
+  "wait_log": "js8: rx 6m",
+  "timeout": 3
+ },
+ {
+  "press": "AB",
+  "times": 1,
+  "gap": 0.3
+ },
+ {
+  "wait": 1
+ },
+ {
+  "expect_log": "js8: rx 2m NORMAL dial 14417800 BK4829"
+ },
+ {
+  "press": "STAR",
+  "times": 1,
+  "gap": 0.3
+ },
+ {
+  "tool": "audio_set_rx",
+  "args": {
+   "wav": "build/ask.wav",
+   "loop": false
+  }
+ },
+ {
+  "tool": "set_rf_signal",
+  "args": {
+   "on": true,
+   "dbm": -85
+  }
+ },
+ {
+  "wait_log": "js8: clock from a signal",
+  "timeout": 20
+ },
+ {
+  "wait_log": "js8: partner W1AW",
+  "timeout": 2
+ },
+ {
+  "press": "MENU",
+  "times": 1,
+  "gap": 0.3
+ },
+ {
+  "wait": 0.4
+ },
+ {
+  "press": "3",
+  "times": 1,
+  "gap": 0.3
+ },
+ {
+  "wait_log": "js8: tx 1/",
+  "timeout": 16
+ },
+ {
+  "wait": 45
+ },
+ {
+  "wait_log": "js8: sent",
+  "timeout": 20
+ },
+ {
+  "tool": "tx_air_audio",
+  "args": {
+   "listen_mhz": 144.178,
+   "seconds": 39,
+   "path": "build/air3.wav",
+   "clear": true
+  }
+ },
+ {
+  "wait_log": "W1AW>HL1ABC GRID",
+  "timeout": 80
+ },
+ {
+  "off": "input"
+ },
+ {
+  "press": "MENU"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "press": "MENU"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "screenshot": "build/shots/dockkbd.png"
+ },
+ {
+  "press": "EXIT",
+  "times": 1,
+  "gap": 0.3
+ },
+ {
+  "wait": 1
+ },
+ {
+  "press": "EXIT",
+  "times": 4,
+  "gap": 0.3
+ },
+ {
+  "wait": 1
+ },
+ {
+  "expect_log": "js8: exit"
+ }
+]

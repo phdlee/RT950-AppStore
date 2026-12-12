@@ -1,0 +1,481 @@
+[
+ {
+  "disk0": {
+   "file": "data/js8call.jsc",
+   "name": "js8call.jsc",
+   "type": 2
+  }
+ },
+ {
+  "disk0": {
+   "file": "../engkbd/data/kbdwords.bin",
+   "name": "kbdwords.bin",
+   "type": 2
+  }
+ },
+ {
+  "install": "build/js8call.cpk"
+ },
+ {
+  "install": "../engkbd/build/engkbd.cpk"
+ },
+ {
+  "activate": "CEC Keyboard",
+  "seconds": 1
+ },
+ {
+  "tool": "set_gps",
+  "args": {
+   "fix": true,
+   "time": true
+  }
+ },
+ {
+  "tool": "audio_set_rx",
+  "args": {
+   "wav": "build/band.wav",
+   "loop": false
+  }
+ },
+ {
+  "run": "JS8CALL",
+  "seconds": 10
+ },
+ {
+  "expect_log": "js8: word list js8call.jsc"
+ },
+ {
+  "wait_log": "js8: clock GPS",
+  "timeout": 10
+ },
+ {
+  "press": "STAR",
+  "times": 3,
+  "gap": 0.3
+ },
+ {
+  "wait": 0.5
+ },
+ {
+  "press": "DOWN",
+  "times": 5,
+  "gap": 0.15
+ },
+ {
+  "press": "RIGHT"
+ },
+ {
+  "wait": 0.5
+ },
+ {
+  "press": "DOWN"
+ },
+ {
+  "wait": 0.5
+ },
+ {
+  "screenshot": "build/shots/setup.png"
+ },
+ {
+  "press": "MENU",
+  "times": 1,
+  "gap": 0.3
+ },
+ {
+  "wait": 0.5
+ },
+ {
+  "expect_log": "kbd begin ABC"
+ },
+ {
+  "press": "4",
+  "times": 1,
+  "gap": 0.15
+ },
+ {
+  "press": "4",
+  "times": 1,
+  "gap": 0.15
+ },
+ {
+  "wait": 1.2
+ },
+ {
+  "press": "5",
+  "times": 1,
+  "gap": 0.15
+ },
+ {
+  "press": "5",
+  "times": 1,
+  "gap": 0.15
+ },
+ {
+  "press": "5",
+  "times": 1,
+  "gap": 0.15
+ },
+ {
+  "wait": 1.2
+ },
+ {
+  "hold": "1",
+  "seconds": 1.6
+ },
+ {
+  "wait": 0.3
+ },
+ {
+  "press": "2",
+  "times": 1,
+  "gap": 0.15
+ },
+ {
+  "wait": 1.2
+ },
+ {
+  "press": "2",
+  "times": 1,
+  "gap": 0.15
+ },
+ {
+  "press": "2",
+  "times": 1,
+  "gap": 0.15
+ },
+ {
+  "wait": 1.2
+ },
+ {
+  "press": "2",
+  "times": 1,
+  "gap": 0.15
+ },
+ {
+  "press": "2",
+  "times": 1,
+  "gap": 0.15
+ },
+ {
+  "press": "2",
+  "times": 1,
+  "gap": 0.15
+ },
+ {
+  "wait": 1.2
+ },
+ {
+  "screenshot": "build/shots/call.png"
+ },
+ {
+  "press": "MENU",
+  "times": 1,
+  "gap": 0.3
+ },
+ {
+  "wait": 1
+ },
+ {
+  "expect_log": "kbd done HL1ABC"
+ },
+ {
+  "press": "AB",
+  "times": 1,
+  "gap": 0.3
+ },
+ {
+  "wait": 1
+ },
+ {
+  "expect_log": "js8: rx 17m NORMAL"
+ },
+ {
+  "press": "STAR",
+  "times": 2,
+  "gap": 0.3
+ },
+ {
+  "tool": "set_rf_signal",
+  "args": {
+   "on": true,
+   "dbm": -85
+  }
+ },
+ {
+  "wait_log": "KD8CEC>HL1ABC SNR -07",
+  "timeout": 45
+ },
+ {
+  "wait": 1
+ },
+ {
+  "screenshot": "build/shots/called.png"
+ },
+ {
+  "expect_log": "js8: partner KD8CEC at 14[78]"
+ },
+ {
+  "wait_log": "HOW COPY",
+  "timeout": 80
+ },
+ {
+  "wait": 3
+ },
+ {
+  "screenshot": "build/shots/chat.png"
+ },
+ {
+  "press": "MENU",
+  "times": 1,
+  "gap": 0.3
+ },
+ {
+  "wait": 0.6
+ },
+ {
+  "screenshot": "build/shots/sheet.png"
+ },
+ {
+  "press": "1",
+  "times": 1,
+  "gap": 0.3
+ },
+ {
+  "wait_log": "js8: tx 1/1",
+  "timeout": 45
+ },
+ {
+  "wait": 6
+ },
+ {
+  "screenshot": "build/shots/tx.png"
+ },
+ {
+  "wait": 12
+ },
+ {
+  "wait_log": "js8: sent",
+  "timeout": 10
+ },
+ {
+  "wait": 1
+ },
+ {
+  "screenshot": "build/shots/sent.png"
+ },
+ {
+  "tool": "tx_air_audio",
+  "args": {
+   "listen_mhz": 18.104,
+   "seconds": 30,
+   "path": "build/air1.wav",
+   "clear": true
+  }
+ },
+ {
+  "press": "STAR",
+  "times": 1,
+  "gap": 0.3
+ },
+ {
+  "wait": 0.8
+ },
+ {
+  "screenshot": "build/shots/band.png"
+ },
+ {
+  "press": "STAR",
+  "times": 1,
+  "gap": 0.3
+ },
+ {
+  "wait": 0.8
+ },
+ {
+  "screenshot": "build/shots/heard.png"
+ },
+ {
+  "press": "STAR",
+  "times": 2,
+  "gap": 0.3
+ },
+ {
+  "wait": 0.5
+ },
+ {
+  "press": "MENU",
+  "times": 1,
+  "gap": 0.3
+ },
+ {
+  "wait": 0.5
+ },
+ {
+  "press": "MENU",
+  "times": 1,
+  "gap": 0.3
+ },
+ {
+  "wait": 1
+ },
+ {
+  "expect_log": "kbd begin WORD"
+ },
+ {
+  "press": "8",
+  "times": 1,
+  "gap": 0.12
+ },
+ {
+  "press": "4",
+  "times": 1,
+  "gap": 0.12
+ },
+ {
+  "press": "2",
+  "times": 1,
+  "gap": 0.12
+ },
+ {
+  "press": "6",
+  "times": 1,
+  "gap": 0.12
+ },
+ {
+  "press": "5",
+  "times": 1,
+  "gap": 0.12
+ },
+ {
+  "press": "7",
+  "times": 1,
+  "gap": 0.12
+ },
+ {
+  "press": "0",
+  "times": 1,
+  "gap": 0.3
+ },
+ {
+  "press": "3",
+  "times": 1,
+  "gap": 0.12
+ },
+ {
+  "press": "6",
+  "times": 1,
+  "gap": 0.12
+ },
+ {
+  "press": "7",
+  "times": 1,
+  "gap": 0.12
+ },
+ {
+  "press": "0",
+  "times": 1,
+  "gap": 0.3
+ },
+ {
+  "press": "8",
+  "times": 1,
+  "gap": 0.12
+ },
+ {
+  "press": "4",
+  "times": 1,
+  "gap": 0.12
+ },
+ {
+  "press": "3",
+  "times": 1,
+  "gap": 0.12
+ },
+ {
+  "press": "0",
+  "times": 1,
+  "gap": 0.3
+ },
+ {
+  "press": "2",
+  "times": 1,
+  "gap": 0.12
+ },
+ {
+  "press": "2",
+  "times": 1,
+  "gap": 0.12
+ },
+ {
+  "press": "5",
+  "times": 1,
+  "gap": 0.12
+ },
+ {
+  "press": "5",
+  "times": 1,
+  "gap": 0.12
+ },
+ {
+  "wait": 0.4
+ },
+ {
+  "screenshot": "build/shots/kbd.png"
+ },
+ {
+  "press": "MENU",
+  "times": 1,
+  "gap": 0.3
+ },
+ {
+  "wait": 0.8
+ },
+ {
+  "wait_log": "js8: send 'THANKS FOR THE CALL' to 'KD8CEC'",
+  "timeout": 3
+ },
+ {
+  "wait_log": "js8: tx 1/",
+  "timeout": 45
+ },
+ {
+  "wait": 6
+ },
+ {
+  "screenshot": "build/shots/tx2.png"
+ },
+ {
+  "wait": 38
+ },
+ {
+  "wait_log": "js8: sent",
+  "timeout": 30
+ },
+ {
+  "tool": "tx_air_audio",
+  "args": {
+   "listen_mhz": 18.104,
+   "seconds": 39,
+   "path": "build/air2.wav",
+   "clear": true
+  }
+ },
+ {
+  "expect_stack_free_min": 500
+ },
+ {
+  "hold": "EXIT",
+  "seconds": 0.1
+ },
+ {
+  "press": "EXIT",
+  "times": 3,
+  "gap": 0.3
+ },
+ {
+  "wait": 1
+ },
+ {
+  "expect_log": "js8: exit"
+ }
+]

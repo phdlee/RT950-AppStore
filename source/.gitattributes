@@ -1,0 +1,2 @@
+# Publish these trees byte-for-byte. The repo-wide eol=lf rule must not rewrite them.
+js8call/** -text

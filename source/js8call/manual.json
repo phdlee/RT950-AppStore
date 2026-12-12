@@ -1,0 +1,166 @@
+{
+ "summary": "Text contacts by JS8, the weak signal mode of the JS8Call program: your radio decodes every JS8 signal of the band, shows the contact like a chat and sends ready phrases or free text.",
+ "requires": [
+  "The word list js8call.jsc in disk0 (Manager > Disk0, root folder); JS8CALL+KBD also kbdwords.bin for its WORD mode",
+  "Your call sign: the radio's own call, or SETUP > My call",
+  "The time (GPS, or the Manager sets it). Without it the app takes the slot clock from the first signal it decodes, or press 0 when a slot starts (second 0, 15, 30, 45)",
+  "Below 30 MHz: the SSB patch of the Manager (it receives with the Si4732)",
+  "An antenna for the band and, to transmit, an amateur radio licence"
+ ],
+ "screens": [
+  {
+   "name": "Top",
+   "what": "dial frequency, band, speed, AUTO, where the clock comes from, signal meter. The thin line is the time in the slot (red: transmitting)"
+  },
+  {
+   "name": "Waterfall",
+   "what": "audio 400 - 2640 Hz from left to right; a bright line runs down and draws over the oldest line. Red marks: where you transmit; amber: the station you work"
+  },
+  {
+   "name": "QSO",
+   "what": "the contact as a chat. Top: the station, its locator, distance, bearing and signal. Left: received (dB, age, 'checked' = the checksum is right, 'incomplete' = a frame is missing); right: yours"
+  },
+  {
+   "name": "BAND",
+   "what": "all messages of the band, the newest first: amber = for you, green = CQ, blue = yours"
+  },
+  {
+   "name": "HEARD",
+   "what": "the stations heard: locator, distance, 'me -07' = how that station receives you, signal, age"
+  },
+  {
+   "name": "SETUP",
+   "what": "TX audio, AUTO, heartbeat, TX correction, CPU clock, your call, locator and info text (version +KBD: also which keyboard)"
+  },
+  {
+   "name": "SEND TO ...",
+   "what": "opened by MENU: write a message, ten phrases, log or end the contact; without a partner CQ, heartbeat, 'Who hears me?'"
+  }
+ ],
+ "keys": [
+  {
+   "key": "MENU or PTT",
+   "action": "QSO: open the send list. BAND / HEARD: work the picked station. Send list: send the picked line"
+  },
+  {
+   "key": "1-9",
+   "action": "BAND / HEARD: work the station with this number"
+  },
+  {
+   "key": "1-9, 0 in the send list",
+   "action": "send phrase 1 - 10 at once"
+  },
+  {
+   "key": "0",
+   "action": "no clock: press it when a slot starts"
+  },
+  {
+   "key": "UP / DOWN, encoder",
+   "action": "pick a line, scroll the chat"
+  },
+  {
+   "key": "LEFT / RIGHT",
+   "action": "SETUP: change the value"
+  },
+  {
+   "key": "*",
+   "action": "next page (held: QSO)"
+  },
+  {
+   "key": "A/B",
+   "action": "next band (held: the one before)"
+  },
+  {
+   "key": "#",
+   "action": "speed NORMAL - FAST - TURBO. In the send list: edit the picked phrase (held: its first text again)"
+  },
+  {
+   "key": "V/M",
+   "action": "AUTO on / off: SNR?, GRID?, INFO?, STATUS?, HEARING?, HW CPY?, AGN? and MSG are answered for one hour"
+  },
+  {
+   "key": "EXIT",
+   "action": "stop sending; close the list; back to QSO; end the contact; leave the app"
+  }
+ ],
+ "how_to": [
+  {
+   "task": "Call CQ",
+   "steps": [
+    "A/B to a band that can send (17 m and up)",
+    "MENU, Call CQ, MENU: it goes out in the next slot",
+    "a station that answers opens the QSO page by itself"
+   ]
+  },
+  {
+   "task": "Answer a station",
+   "steps": [
+    "* to BAND",
+    "press the number of its line: the station is your partner, your TX goes to its frequency and the send list opens",
+    "1 sends your report (SNR), 2 a greeting, or MENU on 'Write a message'"
+   ]
+  },
+  {
+   "task": "Write a message",
+   "steps": [
+    "MENU, 'Write a message', MENU",
+    "type with the radio's keyboard, or a better one that you installed (CEC Keyboard: one press per letter, 0 = space, LEFT / RIGHT = another word)",
+    "MENU sends it; the frames left and the time are shown below. JS8CALL: receiving rests while the keyboard is open, so write after the other station has ended. JS8CALL+KBD: receiving goes on"
+   ]
+  },
+  {
+   "task": "Make your own phrases",
+   "steps": [
+    "MENU, pick a phrase, #",
+    "write it; #C becomes the other call, #S its signal, #G your locator, #M your call, #I your info text",
+    "MENU saves it"
+   ]
+  },
+  {
+   "task": "See who hears you",
+   "steps": [
+    "MENU without a partner, 'Who hears me?' or 'Send a heartbeat'",
+    "* to HEARD: 'me -12' appears at the stations that answered"
+   ]
+  },
+  {
+   "task": "Log the contact",
+   "steps": [
+    "MENU, 'Log this contact': it goes to the radio's QSO log, which the Manager saves as ADIF"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "JS8CALL or JS8CALL+KBD?",
+   "a": "JS8CALL is smaller (44 KB) and uses the keyboard that you like, the radio's own or an installed one; it does not receive while that is open, and a text has to be finished before the next one is sent. JS8CALL+KBD (56 KB) has the CEC Keyboard inside and goes on receiving and sending while you type. The settings and phrases of the two are separate."
+  },
+  {
+   "q": "Why can't I send on 20 m or 40 m?",
+   "a": "The radio transmits these digital signals on 17 m (18.104 MHz) and up only: 17, 15, 12, 10, 6 and 2 m. The lower bands are receive only."
+  },
+  {
+   "q": "Nothing is sent",
+   "a": "Set your call (SETUP), pick 17 m or higher, and look at the clock: it must be GPS, UTC, MARK or RX CLOCK. While your partner is still sending, your message waits for the end."
+  },
+  {
+   "q": "Others hear me, but a little off frequency",
+   "a": "SETUP > TX correction: ask for the audio frequency they see and enter the difference (per band)."
+  },
+  {
+   "q": "What does ~ in a text mean?",
+   "a": "JS8 sends words as numbers of a list of 262144 words. The radio holds the common ones and the ham words; a very rare word appears as ~. If almost every word shows ~, the word list js8call.jsc is missing in disk0: put it there with the Manager."
+  },
+  {
+   "q": "Which speeds are there?",
+   "a": "Receive: NORMAL, FAST, TURBO, one at a time. Send: NORMAL. SLOW is not supported: it needs twice the memory."
+  }
+ ],
+ "limits": [
+  "Sends NORMAL only, 17 m and up",
+  "One speed is decoded at a time; no SLOW",
+  "The last 14 messages and 20 stations are kept until the band changes or the app ends",
+  "No relay (>) and no inbox for others: messages to other stations are shown, not passed on",
+  "Messages to send: up to 82 characters (64 with the radio's own keyboard)"
+ ]
+}

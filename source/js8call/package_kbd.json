@@ -1,0 +1,39 @@
+{
+  "name": "JS8CALL+KBD",
+  "version": "1.2",
+  "author": "KD8CEC",
+  "desc": "JS8CALL with keyboard: goes on receiving while you type",
+  "categories": [
+    "digital",
+    "radio"
+  ],
+  "description": "JS8CALL with its own keyboard: bigger, but it goes on receiving (and sending) while you type. Keyboard to keyboard contacts with JS8, compatible with the JS8Call program: every signal of the band is decoded at once, messages, stations heard and your contact are shown like a chat. Ready phrases with the other station's call, signal and your locator, free text, CQ, heartbeat, automatic answers. Receives Normal, Fast and Turbo (160 m - 2 m), sends Normal on 17 m and up. Free software under the GPL 3.0. The word list is a separate data file, js8call.jsc: put it in disk0 with the Manager.",
+  "kind": "app",
+  "perms": [
+    "radio",
+    "tx",
+    "gps",
+    "audio",
+    "bcast"
+  ],
+  "data_kb": 8,
+  "icon": "icon.png",
+  "icon_bg": "#0B2A4A",
+  "components": [
+    {
+      "kind": "app",
+      "bin": "build_kbd/main.bin"
+    }
+  ],
+  "entries": [
+    {
+      "name": "JS8CALL+KBD",
+      "comp": 0,
+      "id": 0,
+      "menu": true,
+      "size": "standard"
+    }
+  ],
+  "icon_style": "glyph",
+  "icon_fg": "#FFC83C"
+}

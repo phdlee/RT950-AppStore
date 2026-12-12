@@ -5,12 +5,12 @@
  "versions": [
   {
    "version": "1.3",
-   "published": "2026-12-12T01:10:31Z",
+   "published": "2026-12-12T05:05:01Z",
    "issue": 0,
    "by": "phdlee",
-   "size": 46160,
-   "crc": "9897D6FD",
-   "sha256": "7a84f31c35d269abd60bc3cf7e78476d646890f1e8fd9568ffa34951dba1a4f5",
+   "size": 46192,
+   "crc": "7749E114",
+   "sha256": "a49df8d6907eb85f7f0c37a97195c871ff76653ecceaa798e43b34732a535673",
    "shots": [
     "shot1.png",
     "shot2.png",
@@ -19,7 +19,7 @@
     "shot5.png",
     "shot6.png"
    ],
-   "notes": "Store description: required js8call.jsc word list on disk0, with download link.",
+   "notes": "Re-publish js8call-kbd 1.3",
    "date": "2026-12-12"
   },
   {
@@ -61,5 +61,5 @@
    "date": "2026-12-12"
   }
  ],
- "updated": "2026-12-12T01:10:31Z"
+ "updated": "2026-12-12T05:05:01Z"
 }

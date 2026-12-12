@@ -4,6 +4,25 @@
  "created": "2026-12-11T22:59:59Z",
  "versions": [
   {
+   "version": "1.2",
+   "published": "2026-12-12T00:25:25Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 46028,
+   "crc": "EC0A6E5C",
+   "sha256": "d49d86dee323eb60ea3a82b5ca34260a5c00cb7f7ed514a1519ab596cb10456c",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "Version 1.2 (keyboard build).",
+   "date": "2026-12-12"
+  },
+  {
    "version": "1.1",
    "published": "2026-12-11T22:59:59Z",
    "issue": 0,
@@ -23,5 +42,5 @@
    "date": "2026-12-12"
   }
  ],
- "updated": "2026-12-11T22:59:59Z"
+ "updated": "2026-12-12T00:25:25Z"
 }

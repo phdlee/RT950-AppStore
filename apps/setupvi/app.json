@@ -1,0 +1,27 @@
+{
+ "slug": "setupvi",
+ "owner": "phdlee",
+ "created": "2026-12-19T21:02:01Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-19T21:02:01Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 36660,
+   "crc": "7C38EBD3",
+   "sha256": "b89b6f0207344bcdb1c3b7119056f912532ee16356eacb44556a9495c30cc669",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "Setup menu in VI (Basic Skin 1.29 strings).",
+   "date": "2026-12-20"
+  }
+ ],
+ "updated": "2026-12-19T21:02:01Z"
+}

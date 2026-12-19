@@ -1,0 +1,27 @@
+{
+ "slug": "setuppl",
+ "owner": "phdlee",
+ "created": "2026-12-19T20:59:21Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-19T20:59:21Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 30568,
+   "crc": "471D822F",
+   "sha256": "a9916e3212dbf1778ad1b5425a1140535d1aed2c9b2fb3f36083cf8c88e3daac",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "Setup menu in PL (Basic Skin 1.29 strings).",
+   "date": "2026-12-20"
+  }
+ ],
+ "updated": "2026-12-19T20:59:21Z"
+}

@@ -1,0 +1,27 @@
+{
+ "slug": "setupuk",
+ "owner": "phdlee",
+ "created": "2026-12-19T20:57:58Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-19T20:57:58Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 38872,
+   "crc": "805433CC",
+   "sha256": "e6f67ae4d603b92f604ee1ae55ef0f5bc65700939b93fa54f379b3bf5928c6f2",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "Setup menu in UK (Basic Skin 1.29 strings).",
+   "date": "2026-12-20"
+  }
+ ],
+ "updated": "2026-12-19T20:57:58Z"
+}

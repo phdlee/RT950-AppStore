@@ -1,0 +1,27 @@
+{
+ "slug": "setupru",
+ "owner": "phdlee",
+ "created": "2026-12-19T20:57:10Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-19T20:57:10Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 39432,
+   "crc": "20AA3915",
+   "sha256": "39c08ed862478e8538f24e1410626b31d2237051fb044f827ea975c5d4826351",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "Setup menu in RU (Basic Skin 1.29 strings).",
+   "date": "2026-12-20"
+  }
+ ],
+ "updated": "2026-12-19T20:57:10Z"
+}

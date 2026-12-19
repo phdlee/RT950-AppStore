@@ -1,0 +1,27 @@
+{
+ "slug": "setuptr",
+ "owner": "phdlee",
+ "created": "2026-12-19T20:58:48Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-19T20:58:48Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 30576,
+   "crc": "F01DE96C",
+   "sha256": "325f5fd6a9eda84214c51e0b3d927e069ddd13121a302b383d5d70743565ab6f",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "Setup menu in TR (Basic Skin 1.29 strings).",
+   "date": "2026-12-20"
+  }
+ ],
+ "updated": "2026-12-19T20:58:48Z"
+}

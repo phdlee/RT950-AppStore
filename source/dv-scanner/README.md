@@ -16,6 +16,8 @@ mbelib (`ambe/`). Because of the radio's audio path, the voice is not played in 
 on the air (a few seconds) and played back after it ends. Longer recordings and, possibly, real-time playback with a hardware
 modification may come later.
 
+**License: [GNU GPL v3.0](LICENSE).**
+
 The signalling decoder itself (symbol clock, frame syncs, DMR and D-STAR decoding) is part of the Dock firmware (module `dv`);
 the app tunes the receiver, lends the decoder its memory and displays the results.
 
@@ -58,6 +60,10 @@ sources. The generated file is included, so a normal build does not need mbelib.
 
 - mbelib (AMBE decoder), ISC licence; the notice is kept in `ambe/dv_ambe.c`. The D-STAR voice bit order is from DSD-FME (ISC).
 - Barlow Semi Condensed and JetBrains Mono fonts, SIL Open Font License 1.1 (`fonts/`).
+
+## License
+
+DV Scanner is licensed under the **GNU General Public License v3.0** ([LICENSE](LICENSE)).
 
 ## Notice
 

@@ -1,0 +1,27 @@
+{
+ "slug": "setupen",
+ "owner": "phdlee",
+ "created": "2026-12-19T20:50:55Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-19T20:50:55Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 21820,
+   "crc": "ED56FBAD",
+   "sha256": "21eb9e1f2d90f797424e71985d8e74882911471390db248c2d8ca26b7107fd65",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "Setup menu in EN (Basic Skin 1.29 strings).",
+   "date": "2026-12-20"
+  }
+ ],
+ "updated": "2026-12-19T20:50:55Z"
+}

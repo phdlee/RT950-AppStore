@@ -1,0 +1,27 @@
+{
+ "slug": "setuppt",
+ "owner": "phdlee",
+ "created": "2026-12-19T21:00:09Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-19T21:00:09Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 30544,
+   "crc": "BD106CC0",
+   "sha256": "a8c182601f9ca69cf8a915b6649933ddc185e0c7eacebdce880ed64f4c6e251b",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "Setup menu in PT (Basic Skin 1.29 strings).",
+   "date": "2026-12-20"
+  }
+ ],
+ "updated": "2026-12-19T21:00:09Z"
+}

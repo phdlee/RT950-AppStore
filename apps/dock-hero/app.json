@@ -1,0 +1,27 @@
+{
+ "slug": "dock-hero",
+ "owner": "BG4JQQ",
+ "created": "2026-12-19T11:22:47Z",
+ "versions": [
+  {
+   "version": "1.2",
+   "published": "2026-12-19T11:22:47Z",
+   "issue": 85,
+   "by": "BG4JQQ",
+   "size": 9660,
+   "crc": "21D70993",
+   "sha256": "1e2920bdd56cfb83f999be9b75a6527b4db6a6d38d2e4acf19db4153f831afa1",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "Dock Hero 1.2 — a Mario-style side-scrolling platform game for the Dock. Six levels: walk left and right, jump on top of the walkers to squash them, collect coins, hit the question blocks from below, and reach the flag at the end of each level.\n\nControls: LEFT/RIGHT walk, UP or MENU jumps (hold the key for a higher jump), DOWN drops faster, V/M pauses, EXIT goes back to the title screen (press 1..6 on the title screen to start a level directly).",
+   "date": "2026-12-19"
+  }
+ ],
+ "updated": "2026-12-19T11:22:47Z"
+}

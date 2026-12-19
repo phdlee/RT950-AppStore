@@ -1,0 +1,27 @@
+{
+ "slug": "setupes",
+ "owner": "phdlee",
+ "created": "2026-12-19T20:52:17Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-19T20:52:17Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 30440,
+   "crc": "FEEA1B8F",
+   "sha256": "a5c3c43dbda9a49e8bfa5c1226a664346d5984ee6a903157a9afaf8f7e5af938",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "Setup menu in ES (Basic Skin 1.29 strings).",
+   "date": "2026-12-20"
+  }
+ ],
+ "updated": "2026-12-19T20:52:17Z"
+}

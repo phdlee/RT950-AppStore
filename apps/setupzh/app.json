@@ -4,6 +4,25 @@
  "created": "2026-12-19T20:56:03Z",
  "versions": [
   {
+   "version": "1.1",
+   "published": "2026-12-19T21:11:02Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 60524,
+   "crc": "64CB3F14",
+   "sha256": "ae73e28b76ebbc652fe86dec7cdf4454d0f15a2aeaeca3d0757fd0c317dc6ab0",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "Updated translations (Setup menu).",
+   "date": "2026-12-20"
+  },
+  {
    "version": "1.0",
    "published": "2026-12-19T20:56:03Z",
    "issue": 0,
@@ -23,5 +42,5 @@
    "date": "2026-12-20"
   }
  ],
- "updated": "2026-12-19T20:56:03Z"
+ "updated": "2026-12-19T21:11:02Z"
 }

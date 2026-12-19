@@ -1,0 +1,27 @@
+{
+ "slug": "setupkr",
+ "owner": "phdlee",
+ "created": "2026-12-19T20:55:30Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-19T20:55:30Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 93096,
+   "crc": "26860267",
+   "sha256": "aa3f613e244a98b5293aea3bd0e57e31172acfdfba3943bbf93982e62d657953",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "Setup menu in KR (Basic Skin 1.29 strings).",
+   "date": "2026-12-20"
+  }
+ ],
+ "updated": "2026-12-19T20:55:30Z"
+}

@@ -1,0 +1,26 @@
+{
+ "slug": "niu-ge-niu",
+ "owner": "BG4JQQ",
+ "created": "2026-12-19T10:30:15Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-19T10:30:15Z",
+   "issue": 84,
+   "by": "BG4JQQ",
+   "size": 8840,
+   "crc": "963832F7",
+   "sha256": "4a871280e6c2b525edbc9f69d0c4fa22de415cf0d886aa5552be93c78eadc2b3",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png"
+   ],
+   "notes": "First release of Niu Ge Niu: a stacked tile matching game for the Dock. Arrows choose a tile, MENU takes it; three of a kind clear; 3 levels with a celebration sign on every clear.",
+   "date": "2026-12-19"
+  }
+ ],
+ "updated": "2026-12-19T10:30:15Z"
+}

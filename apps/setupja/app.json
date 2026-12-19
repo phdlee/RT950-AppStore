@@ -1,0 +1,27 @@
+{
+ "slug": "setupja",
+ "owner": "phdlee",
+ "created": "2026-12-19T20:56:36Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-19T20:56:36Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 96192,
+   "crc": "FA820A1F",
+   "sha256": "8020eec97262cbb85144b371c64e0699f83f7cf46cef15492ae66a3dc4232ef2",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "Setup menu in JA (Basic Skin 1.29 strings).",
+   "date": "2026-12-20"
+  }
+ ],
+ "updated": "2026-12-19T20:56:36Z"
+}

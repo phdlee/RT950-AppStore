@@ -1,0 +1,27 @@
+{
+ "slug": "setupzh",
+ "owner": "phdlee",
+ "created": "2026-12-19T20:56:03Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-19T20:56:03Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 110252,
+   "crc": "957099BF",
+   "sha256": "ae4f442573fb9ab7b841485c01c69963b8a65b16ddab6f3041b453a0d50f315b",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "Setup menu in ZH (Basic Skin 1.29 strings).",
+   "date": "2026-12-20"
+  }
+ ],
+ "updated": "2026-12-19T20:56:03Z"
+}

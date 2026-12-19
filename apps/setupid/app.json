@@ -1,0 +1,27 @@
+{
+ "slug": "setupid",
+ "owner": "phdlee",
+ "created": "2026-12-19T21:01:13Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-19T21:01:13Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 28916,
+   "crc": "B62EDFF5",
+   "sha256": "d0c37990b910d70bc95e809055f6b985364cf9de09fa71ced07b9d797293bfa7",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "Setup menu in ID (Basic Skin 1.29 strings).",
+   "date": "2026-12-20"
+  }
+ ],
+ "updated": "2026-12-19T21:01:13Z"
+}

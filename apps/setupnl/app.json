@@ -1,0 +1,27 @@
+{
+ "slug": "setupnl",
+ "owner": "phdlee",
+ "created": "2026-12-19T20:54:42Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-19T20:54:42Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 29516,
+   "crc": "D648FB38",
+   "sha256": "3f4e5f0ce7bd80bee2083245b19e610189f71599254c0cca10b4624642ba8fc4",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "Setup menu in NL (Basic Skin 1.29 strings).",
+   "date": "2026-12-20"
+  }
+ ],
+ "updated": "2026-12-19T20:54:42Z"
+}

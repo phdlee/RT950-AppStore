@@ -1,0 +1,36 @@
+[
+ {
+  "install": "build/dvscan.cpk",
+  "keep": false
+ },
+ {
+  "run": "DV Scanner",
+  "entry": 0,
+  "seconds": 3
+ },
+ {
+  "tool": "set_rf_signal",
+  "args": {
+   "chip": -1,
+   "on": true,
+   "dbm": -70
+  }
+ },
+ {
+  "tool": "audio_set_rx",
+  "args": {
+   "wav": "dv_test.wav",
+   "loop": false
+  }
+ },
+ {
+  "tool": "emulator_run",
+  "args": {
+   "seconds": 1
+  }
+ },
+ {
+  "wait_log": "dvscan: ev D-STAR 4",
+  "timeout": 15
+ }
+]

@@ -1,0 +1,36 @@
+{
+  "name": "DV Scanner",
+  "version": "1.10",
+  "author": "KD8CEC",
+  "desc": "DMR / D-STAR / YSF / P25 scanner: who calls whom, talker alias, messages, colour code, symbol scope",
+  "categories": [
+    "digital",
+    "radio"
+  ],
+  "description": "Digital voice signalling on the BK4829 (VHF / UHF): the Dock's DV module reads the FM demodulator's output and shows what the voice codecs carry besides the voice. DMR (repeater and simplex): the caller's radio ID and talker alias, the talk group or the called ID, time slot, colour code, data headers, short messages (SMS text), control blocks. D-STAR: MY / YOUR / RPT1 / RPT2 calls and the 20 character slow data message. System Fusion (C4FM) and P25 Phase 1 (NAC) by their frame sync. D-STAR voice: speaker VOICE (#) decodes AMBE in the app (mbelib ISC) and plays each call after it ends. The screen: frequency, S meter, signal quality, the call now, a live symbol scope, the stations heard, the event log, a scan list of 8 frequencies and the ANALYZE view (D-STAR header / sync / slow data lines, GPS text, raw blocks). Keys: digits = frequency (MHz, 6 digits), encoder / UP DOWN = 12.5 kHz, A/B next scan frequency, # scan on / off, * view, MENU speaker (FREQ view: store), EXIT leave.",
+  "kind": "app",
+  "perms": [
+    "radio",
+    "audio"
+  ],
+  "data_kb": 1,
+  "icon": "icon.png",
+  "icon_fg": "#C79BFF",
+  "icon_bg": "#26113F",
+  "assets": "build/assets.bin",
+  "components": [
+    {
+      "kind": "app",
+      "bin": "build/main.bin"
+    }
+  ],
+  "entries": [
+    {
+      "name": "DV Scanner",
+      "comp": 0,
+      "id": 0,
+      "menu": true
+    }
+  ],
+  "icon_style": "glyph"
+}

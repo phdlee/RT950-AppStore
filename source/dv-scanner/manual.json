@@ -1,0 +1,65 @@
+{
+ "summary": "DV Scanner: DMR / D-STAR / YSF / P25 signalling on the BK4829 - who calls whom, talker alias, D-STAR headers and messages, a symbol scope.",
+ "requires": [
+  "permission: radio"
+ ],
+ "screens": [
+  {
+   "name": "Main",
+   "what": "Protocol, frequency, S-meter, colour code / slot | the call now; the symbol scope; views HEARD, LOG, FREQ, ANALYZE (the decoder's analysis lines: header sync / CRC and the calls read, late entry, superframes, message parts, GPS / D-PRS text, raw blocks)."
+  }
+ ],
+ "keys": [
+  {
+   "key": "digits",
+   "action": "frequency (6 digits: 438500 = 438.500 MHz)"
+  },
+  {
+   "key": "encoder / UP DOWN",
+   "action": "12.5 kHz (FREQ view: pick; ANALYZE: scroll)"
+  },
+  {
+   "key": "LEFT / RIGHT",
+   "action": "6.25 kHz"
+  },
+  {
+   "key": "A/B",
+   "action": "next scan frequency"
+  },
+  {
+   "key": "VM",
+   "action": "scan"
+  },
+  {
+   "key": "*",
+   "action": "view"
+  },
+  {
+   "key": "# / MENU",
+   "action": "# speaker: VOICE (D-STAR voice decoded, experiment) / RAW (the receiver) / OFF; MENU in the FREQ view: store the frequency, in ANALYZE: clear"
+  },
+  {
+   "key": "EXIT",
+   "action": "cancel / leave"
+  }
+ ],
+ "how_to": [
+  {
+   "task": "Watch a DMR repeater",
+   "steps": [
+    "Type its output frequency",
+    "Watch HEARD for calls"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "DMR is heard but not decoded",
+   "a": "Real-radio tests (2026-11) showed the RT-950 receive audio distorts DMR's 4FSK; decoding works on generated signals. D-STAR (GMSK) is still to be tested."
+  }
+ ],
+ "limits": [
+  "No voice (no AMBE)",
+  "DMR decoding on the real radio is limited by its audio path"
+ ]
+}

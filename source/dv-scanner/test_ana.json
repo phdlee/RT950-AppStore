@@ -1,0 +1,101 @@
+[
+ {
+  "install": "build/dvscan.cpk",
+  "keep": false
+ },
+ {
+  "run": "DV Scanner",
+  "entry": 0,
+  "seconds": 3
+ },
+ {
+  "expect_log": "dvscan: analysis 0"
+ },
+ {
+  "press": "STAR",
+  "gap": 0.6
+ },
+ {
+  "expect_log": "dvscan: view"
+ },
+ {
+  "press": "STAR",
+  "gap": 0.6
+ },
+ {
+  "expect_log": "dvscan: view"
+ },
+ {
+  "press": "STAR",
+  "gap": 0.6
+ },
+ {
+  "expect_log": "dvscan: view ANALYZE"
+ },
+ {
+  "tool": "set_rf_signal",
+  "args": {
+   "chip": -1,
+   "on": true,
+   "dbm": -70
+  }
+ },
+ {
+  "tool": "audio_set_rx",
+  "args": {
+   "wav": "dv_dstar_test.wav",
+   "loop": false
+  }
+ },
+ {
+  "tool": "emulator_run",
+  "args": {
+   "seconds": 1
+  }
+ },
+ {
+  "wait_log": "dvscan: an HDR ok",
+  "timeout": 15
+ },
+ {
+  "wait_log": "dvscan: an GPS",
+  "timeout": 15
+ },
+ {
+  "wait_log": "dvscan: an END",
+  "timeout": 15
+ },
+ {
+  "screenshot": "build/shots/ana.png"
+ },
+ {
+  "hold": "UP",
+  "seconds": 0.4
+ },
+ {
+  "hold": "UP",
+  "seconds": 0.4
+ },
+ {
+  "hold": "UP",
+  "seconds": 0.4
+ },
+ {
+  "hold": "UP",
+  "seconds": 0.4
+ },
+ {
+  "hold": "UP",
+  "seconds": 0.4
+ },
+ {
+  "hold": "UP",
+  "seconds": 0.4
+ },
+ {
+  "wait": 0.5
+ },
+ {
+  "screenshot": "build/shots/ana_up.png"
+ }
+]

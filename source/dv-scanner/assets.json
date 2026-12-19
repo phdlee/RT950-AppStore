@@ -1,0 +1,66 @@
+{
+ "assets": [
+  {
+   "name": "T10",
+   "type": "font",
+   "ttf": "fonts/BarlowSemiCondensed-SemiBold.ttf",
+   "height": 10,
+   "range": [
+    "0x20-0x7E"
+   ],
+   "chars": "°·µ±"
+  },
+  {
+   "name": "U12",
+   "type": "font",
+   "ttf": "fonts/BarlowSemiCondensed-SemiBold.ttf",
+   "height": 12,
+   "range": [
+    "0x20-0x7E"
+   ],
+   "chars": "°·µ"
+  },
+  {
+   "name": "U15",
+   "type": "font",
+   "ttf": "fonts/BarlowSemiCondensed-SemiBold.ttf",
+   "height": 15,
+   "range": [
+    "0x20-0x7E"
+   ],
+   "chars": "°·"
+  },
+  {
+   "name": "M10",
+   "type": "font",
+   "ttf": "fonts/JetBrainsMono-Bold.ttf",
+   "height": 10,
+   "range": [
+    "0x20-0x7E"
+   ],
+   "tabular": true
+  },
+  {
+   "name": "F44",
+   "type": "font",
+   "ttf": "fonts/JetBrainsMono-Bold.ttf",
+   "height": 44,
+   "range": [
+    "0x20-0x20",
+    "0x2D-0x3A"
+   ],
+   "tabular": true
+  },
+  {
+   "name": "F22",
+   "type": "font",
+   "ttf": "fonts/JetBrainsMono-Bold.ttf",
+   "height": 22,
+   "range": [
+    "0x20-0x20",
+    "0x2D-0x3A"
+   ],
+   "tabular": true
+  }
+ ]
+}

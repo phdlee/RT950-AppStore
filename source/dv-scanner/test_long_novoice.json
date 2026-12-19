@@ -1,0 +1,140 @@
+[
+ {
+  "install": "build/dvscan.cpk",
+  "keep": false
+ },
+ {
+  "run": "DV Scanner",
+  "entry": 0,
+  "seconds": 3
+ },
+ {
+  "expect_log": "dvscan: analysis 0"
+ },
+ {
+  "press": "STAR",
+  "gap": 0.6
+ },
+ {
+  "expect_log": "dvscan: view"
+ },
+ {
+  "press": "STAR",
+  "gap": 0.6
+ },
+ {
+  "expect_log": "dvscan: view"
+ },
+ {
+  "press": "STAR",
+  "gap": 0.6
+ },
+ {
+  "expect_log": "dvscan: view ANALYZE"
+ },
+ {
+  "tool": "set_rf_signal",
+  "args": {
+   "chip": -1,
+   "on": true,
+   "dbm": -70
+  }
+ },
+ {
+  "tool": "audio_set_rx",
+  "args": {
+   "wav": "dv_dstar_real.wav",
+   "loop": true
+  }
+ },
+ {
+  "tool": "emulator_run",
+  "args": {
+   "seconds": 1
+  }
+ },
+ {
+  "wait": 0.5
+ },
+ {
+  "tool": "emulator_run",
+  "args": {
+   "seconds": 30
+  }
+ },
+ {
+  "wait_log": "dvscan: an HDR ok",
+  "timeout": 15
+ },
+ {
+  "expect_no_log": "zzzz"
+ },
+ {
+  "tool": "emulator_run",
+  "args": {
+   "seconds": 30
+  }
+ },
+ {
+  "wait_log": "dvscan: an HDR ok",
+  "timeout": 15
+ },
+ {
+  "expect_no_log": "zzzz"
+ },
+ {
+  "tool": "emulator_run",
+  "args": {
+   "seconds": 30
+  }
+ },
+ {
+  "wait_log": "dvscan: an HDR ok",
+  "timeout": 15
+ },
+ {
+  "expect_no_log": "zzzz"
+ },
+ {
+  "tool": "emulator_run",
+  "args": {
+   "seconds": 30
+  }
+ },
+ {
+  "wait_log": "dvscan: an HDR ok",
+  "timeout": 15
+ },
+ {
+  "expect_no_log": "zzzz"
+ },
+ {
+  "tool": "emulator_run",
+  "args": {
+   "seconds": 30
+  }
+ },
+ {
+  "wait_log": "dvscan: an HDR ok",
+  "timeout": 15
+ },
+ {
+  "expect_no_log": "zzzz"
+ },
+ {
+  "tool": "emulator_run",
+  "args": {
+   "seconds": 30
+  }
+ },
+ {
+  "wait_log": "dvscan: an HDR ok",
+  "timeout": 15
+ },
+ {
+  "expect_no_log": "zzzz"
+ },
+ {
+  "screenshot": "build/shots/long.png"
+ }
+]

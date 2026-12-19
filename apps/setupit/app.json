@@ -1,0 +1,27 @@
+{
+ "slug": "setupit",
+ "owner": "phdlee",
+ "created": "2026-12-19T20:53:54Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-19T20:53:54Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 29572,
+   "crc": "8C6DEBBC",
+   "sha256": "fe6659754c9b9720b75b18aad2facbccd0093f1f4ae3dee184af2787c6392442",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "Setup menu in IT (Basic Skin 1.29 strings).",
+   "date": "2026-12-20"
+  }
+ ],
+ "updated": "2026-12-19T20:53:54Z"
+}

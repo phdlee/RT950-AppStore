@@ -1,0 +1,27 @@
+{
+ "slug": "setupde",
+ "owner": "phdlee",
+ "created": "2026-12-19T20:51:29Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-19T20:51:29Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 30020,
+   "crc": "49EA2592",
+   "sha256": "22df3d6fbd196d8ea7bdd64da77adcccd4ca3965a8cad6d71bfd919eb5484157",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "Setup menu in DE (Basic Skin 1.29 strings).",
+   "date": "2026-12-20"
+  }
+ ],
+ "updated": "2026-12-19T20:51:29Z"
+}

@@ -4,6 +4,25 @@
  "created": "2026-12-05T17:13:26Z",
  "versions": [
   {
+   "version": "2.4",
+   "published": "2026-12-19T11:19:51Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 42628,
+   "crc": "05CA9729",
+   "sha256": "9fbd9a6fb5f857f013e23c273f7f88d40d5e1e1866c70634a43c017d726ec513",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "Fixed DMR/D-STAR/YSF/P25 startup bug from 2.3, added Weather Fax slant adjustment and station list, and enlarged bottom key legend.",
+   "date": "2026-12-19"
+  },
+  {
    "version": "2.3",
    "published": "2026-12-17T17:52:07Z",
    "issue": 0,
@@ -80,5 +99,5 @@
    "date": "2026-12-05"
   }
  ],
- "updated": "2026-12-17T17:52:07Z"
+ "updated": "2026-12-19T11:19:51Z"
 }

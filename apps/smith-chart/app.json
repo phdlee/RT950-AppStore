@@ -4,6 +4,25 @@
  "created": "2026-12-06T00:47:47Z",
  "versions": [
   {
+   "version": "1.5",
+   "published": "2026-12-19T11:19:51Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 31156,
+   "crc": "B1E457E1",
+   "sha256": "cd6f8da20ecb1ba6af09d28d7e0b3eb070f53b31e044a48211319893b1ae8964",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "Added intro note clarifying it is a calculator and pointing to Ant Analyzer for SWR measurement.",
+   "date": "2026-12-19"
+  },
+  {
    "version": "1.4",
    "published": "2026-12-17T12:55:51Z",
    "issue": 0,
@@ -99,5 +118,5 @@
    "date": "2026-12-06"
   }
  ],
- "updated": "2026-12-17T12:55:51Z"
+ "updated": "2026-12-19T11:19:51Z"
 }

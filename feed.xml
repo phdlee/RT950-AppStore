@@ -1,37 +1,181 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>RT-950 App Store</title>
-<link href="https://phdlee.github.io/RT950-AppStore/"/>
-<updated>2026-12-19T10:30:15Z</updated>
-<id>https://phdlee.github.io/RT950-AppStore/</id>
+<link href=""/>
+<updated>2026-12-19T11:19:52Z</updated>
+<id>rt950-appstore</id>
+<entry>
+<title>Airband Lite 1.3</title>
+<link href="#/app/airband-lite"/>
+<id>#/app/airband-lite/1.3</id>
+<updated>2026-12-19T11:19:51Z</updated>
+<author><name>phdlee</name></author>
+<summary>World airports on a map, the nearest to you, one key to hear AT - Added direct frequency entry.</summary>
+</entry>
+<entry>
+<title>Airband RX 1.5</title>
+<link href="#/app/airband-rx"/>
+<id>#/app/airband-rx/1.5</id>
+<updated>2026-12-19T11:19:51Z</updated>
+<author><name>phdlee</name></author>
+<summary>World airports on a map, the nearest to you, one key to hear AT - Added direct frequency entry.</summary>
+</entry>
+<entry>
+<title>App Manager 1.4</title>
+<link href="#/app/app-manager"/>
+<id>#/app/app-manager/1.4</id>
+<updated>2026-12-19T11:19:51Z</updated>
+<author><name>phdlee</name></author>
+<summary>Apps in the radio: delete, empty data, defragment; share files - Brightened bottom key legend for readability.</summary>
+</entry>
+<entry>
+<title>APRS 1.4</title>
+<link href="#/app/aprs"/>
+<id>#/app/aprs/1.4</id>
+<updated>2026-12-19T11:19:51Z</updated>
+<author><name>phdlee</name></author>
+<summary>APRS: stations heard with distance / bearing, messages, beacons - Brightened bottom key legend for readability.</summary>
+</entry>
+<entry>
+<title>Basic Skin 1.29</title>
+<link href="#/app/basic-skin"/>
+<id>#/app/basic-skin/1.29</id>
+<updated>2026-12-19T11:19:51Z</updated>
+<author><name>phdlee</name></author>
+<summary>The Dock default look: Main and Sunlight screens; icon menu, li - Updated for CEC Dock 1.9 menu layout and repeater shift handling.</summary>
+</entry>
+<entry>
+<title>CEC Digital 2.5</title>
+<link href="#/app/cec-digital"/>
+<id>#/app/cec-digital/2.5</id>
+<updated>2026-12-19T11:19:51Z</updated>
+<author><name>phdlee</name></author>
+<summary>FT8 / FT4 QSOs: 160 m - 70 cm; below 30 MHz received on the Si4 - Added CQ suffix words (POTA, SOTA, etc.), CQ/my-call filters, and worked-station markers.</summary>
+</entry>
+<entry>
+<title>CEC Radio 1.9</title>
+<link href="#/app/cec-radio"/>
+<id>#/app/cec-radio/1.9</id>
+<updated>2026-12-19T11:19:51Z</updated>
+<author><name>phdlee</name></author>
+<summary>Broadcast &amp; HF receiver: meters, spectrum, waterfall, FT8 / WSP - Rebuilt for CEC Dock 1.9.</summary>
+</entry>
+<entry>
+<title>CEC Remote 2.4</title>
+<link href="#/app/cec-remote"/>
+<id>#/app/cec-remote/2.4</id>
+<updated>2026-12-19T11:19:51Z</updated>
+<author><name>phdlee</name></author>
+<summary>Remote transceiver: the Manager's web server, a browser on a PC - Brightened bottom key legend for readability.</summary>
+</entry>
+<entry>
+<title>CEC SAT 1.12</title>
+<link href="#/app/cec-sat"/>
+<id>#/app/cec-sat/1.12</id>
+<updated>2026-12-19T11:19:51Z</updated>
+<author><name>phdlee</name></author>
+<summary>Satellite station: map, my sky, passes, reservations, SAT QSO ( - Brightened bottom key legend for readability.</summary>
+</entry>
+<entry>
+<title>HamClock 1.9</title>
+<link href="#/app/hamclock"/>
+<id>#/app/hamclock/1.9</id>
+<updated>2026-12-19T11:19:51Z</updated>
+<author><name>phdlee</name></author>
+<summary>The HamClock look: call, UTC, DE / DX, grey line map, space wea - Added optional exit-on-squelch-open setting (off by default).</summary>
+</entry>
+<entry>
+<title>HF Forecast 1.2</title>
+<link href="#/app/hf-forecast"/>
+<id>#/app/hf-forecast/1.2</id>
+<updated>2026-12-19T11:19:51Z</updated>
+<author><name>phdlee</name></author>
+<summary>27-day HF propagation forecast from your home: band x region, s - Enlarged bottom key legend for readability.</summary>
+</entry>
+<entry>
+<title>NAVTEX RTTY 1.0</title>
+<link href="#/app/navtex-rtty"/>
+<id>#/app/navtex-rtty/1.0</id>
+<updated>2026-12-19T11:19:51Z</updated>
+<author><name>phdlee</name></author>
+<summary>NAVTEX and weather RTTY on short wave, with the stations - First release: NAVTEX (518 kHz, etc.) and German Weather Service (DWD) RTTY decoder.</summary>
+</entry>
+<entry>
+<title>PC Monitor 1.6</title>
+<link href="#/app/pc-monitor"/>
+<id>#/app/pc-monitor/1.6</id>
+<updated>2026-12-19T11:19:51Z</updated>
+<author><name>phdlee</name></author>
+<summary>The radio as a small monitor of the PC (a virtual monitor, over - Enlarged bottom key legend and added mouse cursor display.</summary>
+</entry>
+<entry>
+<title>QSO Log 1.2</title>
+<link href="#/app/qso-log"/>
+<id>#/app/qso-log/1.2</id>
+<updated>2026-12-19T11:19:51Z</updated>
+<author><name>phdlee</name></author>
+<summary>The radio's contact log: every QSO, a card per contact, filters - Enlarged bottom key legend for readability.</summary>
+</entry>
+<entry>
+<title>RF Hack 2.4</title>
+<link href="#/app/rf-hack"/>
+<id>#/app/rf-hack/2.4</id>
+<updated>2026-12-19T11:19:51Z</updated>
+<author><name>phdlee</name></author>
+<summary>Catch every signal: 33 protocols - decode, detect or info - Fixed DMR/D-STAR/YSF/P25 startup bug from 2.3, added Weather Fax slant adjustment and station list, and enlarged bottom key legend.</summary>
+</entry>
+<entry>
+<title>Smith Chart 1.5</title>
+<link href="#/app/smith-chart"/>
+<id>#/app/smith-chart/1.5</id>
+<updated>2026-12-19T11:19:51Z</updated>
+<author><name>phdlee</name></author>
+<summary>Smith chart: walk a measured impedance to 50 ohm part by part - Added intro note clarifying it is a calculator and pointing to Ant Analyzer for SWR measurement.</summary>
+</entry>
+<entry>
+<title>SW Stations 1.5</title>
+<link href="#/app/sw-stations"/>
+<id>#/app/sw-stations/1.5</id>
+<updated>2026-12-19T11:19:51Z</updated>
+<author><name>phdlee</name></author>
+<summary>Shortwave list: filter, on-air, tune receiver - Brightened bottom key legend for readability.</summary>
+</entry>
+<entry>
+<title>Voice Recorder 2.4</title>
+<link href="#/app/voice-recorder"/>
+<id>#/app/voice-recorder/2.4</id>
+<updated>2026-12-19T11:19:51Z</updated>
+<author><name>phdlee</name></author>
+<summary>Record receiver audio (G.726) to disk0 - Brightened bottom key legend for readability.</summary>
+</entry>
 <entry>
 <title>Niu Ge Niu 1.0</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/niu-ge-niu"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/niu-ge-niu/1.0</id>
+<link href="#/app/niu-ge-niu"/>
+<id>#/app/niu-ge-niu/1.0</id>
 <updated>2026-12-19T10:30:15Z</updated>
 <author><name>BG4JQQ</name></author>
 <summary>stacked tile matching - First release of Niu Ge Niu: a stacked tile matching game for the Dock. Arrows choose a tile, MENU takes it; three of a kind clear; 3 levels with a celebration sign on every clear.</summary>
 </entry>
 <entry>
 <title>ManVs100Floors 1.1</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/manvs100floors"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/manvs100floors/1.1</id>
+<link href="#/app/manvs100floors"/>
+<id>#/app/manvs100floors/1.1</id>
 <updated>2026-12-19T09:14:40Z</updated>
 <author><name>BG4JQQ</name></author>
 <summary>Man vs. 100 Floors - falling arcade game - v1.1 harder challenge: faster auto-scroll and conveyors, quicker crumbling floors, narrower floors that tighten with depth, more spike plates, and reduced healing. Simulator verification: reaches floor 100 in about 78 seconds, TIME 01:17 / SCORE 2500 with 3 hearts remaining.</summary>
 </entry>
 <entry>
 <title>ZoneFlash 1.3</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/zoneflash"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/zoneflash/1.3</id>
+<link href="#/app/zoneflash"/>
+<id>#/app/zoneflash/1.3</id>
 <updated>2026-12-19T05:16:20Z</updated>
 <author><name>sandrexx</name></author>
 <summary>Pick a zone, see its channels, jump to one - First release</summary>
 </entry>
 <entry>
 <title>EBook 1.1</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/ebook"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/ebook/1.1</id>
+<link href="#/app/ebook"/>
+<id>#/app/ebook/1.1</id>
 <updated>2026-12-19T05:14:07Z</updated>
 <author><name>BG4QL</name></author>
 <summary>Chinese e-book reader: .ebk books in disk0/books - First release. A Chinese e-book reader for the RT-950 Pro: convert a TXT
@@ -46,210 +190,66 @@
 </entry>
 <entry>
 <title>RF Hack 2.3</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/rf-hack"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/rf-hack/2.3</id>
+<link href="#/app/rf-hack"/>
+<id>#/app/rf-hack/2.3</id>
 <updated>2026-12-17T17:52:07Z</updated>
 <author><name>phdlee</name></author>
 <summary>Catch every signal: 33 protocols - decode, detect or info - Update.</summary>
 </entry>
 <entry>
 <title>JS8CALL 1.9</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/js8call"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/js8call/1.9</id>
+<link href="#/app/js8call"/>
+<id>#/app/js8call/1.9</id>
 <updated>2026-12-17T17:51:34Z</updated>
 <author><name>phdlee</name></author>
 <summary>JS8 weak signal text contacts, compatible with JS8Call - Update.</summary>
 </entry>
 <entry>
-<title>CEC Radio 1.9</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/cec-radio"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/cec-radio/1.9</id>
-<updated>2026-12-17T17:51:01Z</updated>
-<author><name>phdlee</name></author>
-<summary>Broadcast &amp; HF receiver: meters, spectrum, waterfall, FT8 / WSP - Update.</summary>
-</entry>
-<entry>
 <title>CEC Digital 2.4</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/cec-digital"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/cec-digital/2.4</id>
+<link href="#/app/cec-digital"/>
+<id>#/app/cec-digital/2.4</id>
 <updated>2026-12-17T17:50:27Z</updated>
 <author><name>phdlee</name></author>
 <summary>FT8 / FT4 QSOs: 160 m - 70 cm; below 30 MHz received on the Si4 - Update.</summary>
 </entry>
 <entry>
 <title>CEC CW 1.12</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/cec-cw"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/cec-cw/1.12</id>
+<link href="#/app/cec-cw"/>
+<id>#/app/cec-cw/1.12</id>
 <updated>2026-12-17T17:49:11Z</updated>
 <author><name>phdlee</name></author>
 <summary>CW contacts: multi-signal decoding on a moving waterfall, messa - Update.</summary>
 </entry>
 <entry>
 <title>Smith Chart 1.4</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/smith-chart"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/smith-chart/1.4</id>
+<link href="#/app/smith-chart"/>
+<id>#/app/smith-chart/1.4</id>
 <updated>2026-12-17T12:55:51Z</updated>
 <author><name>phdlee</name></author>
 <summary>Smith chart: walk a measured impedance to 50 ohm part by part - TUNE walk-to-50-ohm mode (v1.4).</summary>
 </entry>
 <entry>
 <title>CW Trainer Pro 1.0</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/cw-trainer-pro"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/cw-trainer-pro/1.0</id>
+<link href="#/app/cw-trainer-pro"/>
+<id>#/app/cw-trainer-pro/1.0</id>
 <updated>2026-12-17T12:54:47Z</updated>
 <author><name>phdlee</name></author>
 <summary>Learn Morse code from the first letter to a real CW QSO: lesson - Full CW curriculum app (LEARN/COPY/SEND/PILEUP/QSO). New slug distinct from cw-trainer (cwtrain).</summary>
 </entry>
 <entry>
 <title>CEC FM ZH 1.5</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/cec-fm-zh"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/cec-fm-zh/1.5</id>
+<link href="#/app/cec-fm-zh"/>
+<id>#/app/cec-fm-zh/1.5</id>
 <updated>2026-12-15T18:14:59Z</updated>
 <author><name>phdlee</name></author>
 <summary>Chinese FM radio: RDS, on-air guide, presets, auto store - Store screenshots 2026-12-16.</summary>
 </entry>
 <entry>
 <title>CEC FM ZH 1.4</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/cec-fm-zh"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/cec-fm-zh/1.4</id>
+<link href="#/app/cec-fm-zh"/>
+<id>#/app/cec-fm-zh/1.4</id>
 <updated>2026-12-15T18:13:48Z</updated>
 <author><name>phdlee</name></author>
 <summary>Chinese FM radio: RDS, on-air guide, presets, auto store - Store screenshots (2026-12-16). Version bump for shot-only update.</summary>
-</entry>
-<entry>
-<title>Vortex Run 1.3</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/vortex-run"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/vortex-run/1.3</id>
-<updated>2026-12-15T18:08:40Z</updated>
-<author><name>phdlee</name></author>
-<summary>Race down a twisting neon tunnel - Store screenshots (2026-12-16). replace=true for store cpk match.</summary>
-</entry>
-<entry>
-<title>Smith Chart 1.3</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/smith-chart"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/smith-chart/1.3</id>
-<updated>2026-12-15T18:07:43Z</updated>
-<author><name>phdlee</name></author>
-<summary>Smith chart: walk a measured impedance to 50 ohm part by part - Store screenshots (2026-12-16). replace=true for store cpk match.</summary>
-</entry>
-<entry>
-<title>Sky Glider 1.3</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/sky-glider"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/sky-glider/1.3</id>
-<updated>2026-12-15T18:06:37Z</updated>
-<author><name>phdlee</name></author>
-<summary>Fly over voxel islands, through the rings - Store screenshots (2026-12-16). replace=true for store cpk match.</summary>
-</entry>
-<entry>
-<title>RF Calc 1.3</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/rf-calc"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/rf-calc/1.3</id>
-<updated>2026-12-15T18:05:14Z</updated>
-<author><name>phdlee</name></author>
-<summary>dBm/W/V, SWR, attenuators, LC, coils - Store screenshots (2026-12-16). replace=true for store cpk match.</summary>
-</entry>
-<entry>
-<title>Pipe Link 1.3</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/pipe-link"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/pipe-link/1.3</id>
-<updated>2026-12-15T18:04:26Z</updated>
-<author><name>phdlee</name></author>
-<summary>Turn the pipes, light every lamp - Store screenshots (2026-12-16). replace=true for store cpk match.</summary>
-</entry>
-<entry>
-<title>Park Out 1.3</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/park-out"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/park-out/1.3</id>
-<updated>2026-12-15T18:03:42Z</updated>
-<author><name>phdlee</name></author>
-<summary>Slide the cars, let the red car out - Store screenshots (2026-12-16). replace=true for store cpk match.</summary>
-</entry>
-<entry>
-<title>Orb Maze 1.4</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/orb-maze"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/orb-maze/1.4</id>
-<updated>2026-12-15T18:02:56Z</updated>
-<author><name>phdlee</name></author>
-<summary>A textured 3D maze: collect orbs, find the portal - Store screenshots (2026-12-16). replace=true for store cpk match.</summary>
-</entry>
-<entry>
-<title>Nova Strike 1.3</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/nova-strike"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/nova-strike/1.3</id>
-<updated>2026-12-15T18:01:53Z</updated>
-<author><name>phdlee</name></author>
-<summary>A space shooter: particles, power-ups, bosses - Store screenshots (2026-12-16). replace=true for store cpk match.</summary>
-</entry>
-<entry>
-<title>Neon Highway 1.4</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/neon-highway"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/neon-highway/1.4</id>
-<updated>2026-12-15T17:56:10Z</updated>
-<author><name>phdlee</name></author>
-<summary>A pseudo-3D road racer: hills, curves, traffic - Store screenshots (2026-12-16). replace=true for store cpk match.</summary>
-</entry>
-<entry>
-<title>HamClock Light 1.3</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/hamclock-light"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/hamclock-light/1.3</id>
-<updated>2026-12-15T17:50:10Z</updated>
-<author><name>phdlee</name></author>
-<summary>UTC, grid, sun, moon, grey line map (no data link) - Store screenshots (2026-12-16). replace=true for store cpk match.</summary>
-</entry>
-<entry>
-<title>HamClock 1.8</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/hamclock"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/hamclock/1.8</id>
-<updated>2026-12-15T17:49:21Z</updated>
-<author><name>phdlee</name></author>
-<summary>The HamClock look: call, UTC, DE / DX, grey line map, space wea - Store screenshots (2026-12-16). replace=true for store cpk match.</summary>
-</entry>
-<entry>
-<title>Ham Flashcards 1.3</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/ham-flashcards"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/ham-flashcards/1.3</id>
-<updated>2026-12-15T17:47:56Z</updated>
-<author><name>phdlee</name></author>
-<summary>Flashcards: phonetics, Q codes, CW, Morse, prefixes, radio math - Store screenshots (2026-12-16). replace=true for store cpk match.</summary>
-</entry>
-<entry>
-<title>Fusion 1.3</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/fusion"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/fusion/1.3</id>
-<updated>2026-12-15T17:46:43Z</updated>
-<author><name>phdlee</name></author>
-<summary>Slide and fuse tiles - Store screenshots (2026-12-16). replace=true for store cpk match.</summary>
-</entry>
-<entry>
-<title>Fox Finder 1.3</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/fox-finder"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/fox-finder/1.3</id>
-<updated>2026-12-15T17:45:55Z</updated>
-<author><name>phdlee</name></author>
-<summary>Find a hidden transmitter: meter, sweep, map - Store screenshots (2026-12-16). replace=true for store cpk match.</summary>
-</entry>
-<entry>
-<title>Filter Design 1.3</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/filter-design"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/filter-design/1.3</id>
-<updated>2026-12-15T17:44:57Z</updated>
-<author><name>phdlee</name></author>
-<summary>LC low / high / band pass filters - Store screenshots (2026-12-16). replace=true for store cpk match.</summary>
-</entry>
-<entry>
-<title>EmComm Kit 1.3</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/emcomm-kit"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/emcomm-kit/1.3</id>
-<updated>2026-12-15T17:44:10Z</updated>
-<author><name>phdlee</name></author>
-<summary>Emergency kit: position report, calling frequencies, SOS light - Store screenshots (2026-12-16). replace=true for store cpk match.</summary>
-</entry>
-<entry>
-<title>Coax Loss 1.3</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/coax-loss"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/coax-loss/1.3</id>
-<updated>2026-12-15T17:43:19Z</updated>
-<author><name>phdlee</name></author>
-<summary>Feed line loss, power at the antenna - Store screenshots (2026-12-16). replace=true for store cpk match.</summary>
 </entry>
 </feed>

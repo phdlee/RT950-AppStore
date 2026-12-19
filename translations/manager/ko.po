@@ -1,0 +1,6980 @@
+# Translation of the CEC RT-950 Manager. Edit it with Poedit (free) or any text editor: docs/TRANSLATING.md
+msgid ""
+msgstr ""
+"Project-Id-Version: CEC RT-950 Manager\n"
+"Last-Translator: KD8CEC (sample)\n"
+"Language: ko\n"
+"X-Language-Name: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: AboutView
+msgid "by KD8CEC - for the CECRT950ProNew firmware"
+msgstr "KD8CEC 제작 - CECRT950ProNew 펌웨어용"
+
+#: AboutView
+msgid "How much fits in the radio"
+msgstr "무전기에 들어가는 양"
+
+#: AirbandView
+msgid "Airband Receiver data"
+msgstr "Airband Receiver 데이터"
+
+#: AirbandView
+msgid "Every airport of the world with its radio frequencies (ATIS, delivery, ground, tower, approach, departure, center ...) from OurAirports, updated daily. Download it, pick a region with the filters, and upload it to the radio: the Airband Receiver app shows the airports on its world map, the ones nearest to you, and listens to a frequency with one key. Without an upload the app uses its 160 built-in large airports."
+msgstr "OurAirports(매일 갱신)의 전 세계 공항과 무선 주파수(ATIS, 허가, 지상, 관제탑, 접근, 출발, 관제소 ...)입니다. 내려받아 필터로 지역을 고른 뒤 무전기에 올리세요. Airband Receiver 앱이 세계 지도에 공항을 표시하고, 가까운 공항을 보여 주며, 키 하나로 주파수를 들을 수 있습니다. 올리지 않으면 앱에 내장된 주요 공항 160곳을 씁니다."
+
+#: AirbandView
+msgid "Download the latest airport data"
+msgstr "최신 공항 데이터 내려받기"
+
+#: AirbandView MapsView
+msgid "Data folder"
+msgstr "데이터 폴더"
+
+#: AirbandView
+msgid "Which airports"
+msgstr "공항 선택"
+
+#: AirbandView
+msgid "Quick:"
+msgstr "빠른 선택:"
+
+#: AirbandView
+msgid "Major airports (scheduled, large)"
+msgstr "주요 공항 (대형, 정기편)"
+
+#: AirbandView
+msgid "Large + medium"
+msgstr "대형 + 중형"
+
+#: AirbandView
+msgid "Everything (incl. small, UNICOM)"
+msgstr "전체 (소형, UNICOM 포함)"
+
+#: AirbandView
+msgid "Continents"
+msgstr "대륙"
+
+#: AirbandView AppsView
+msgid "All"
+msgstr "모두"
+
+#: AirbandView BackupView
+msgid "None"
+msgstr "없음"
+
+#: AirbandView
+msgid "Countries (none ticked = every country of the ticked continents)"
+msgstr "국가 (선택 없음 = 선택한 대륙의 모든 국가)"
+
+#: AirbandView
+msgid "find a country"
+msgstr "국가 찾기"
+
+#: AirbandView
+msgid "Clear ticks"
+msgstr "선택 해제"
+
+#: AirbandView
+msgid "Airport size"
+msgstr "공항 크기"
+
+#: AirbandView Airband
+msgid "Large"
+msgstr "대형"
+
+#: AirbandView Airband
+msgid "Medium"
+msgstr "중형"
+
+#: AirbandView
+msgid "Small (many, mostly UNICOM)"
+msgstr "소형 (많음, 대부분 UNICOM)"
+
+#: AirbandView
+msgid "Only airports with scheduled airline service"
+msgstr "정기 여객편이 있는 공항만"
+
+#: AirbandView
+msgid "Only my own airports"
+msgstr "내 공항만"
+
+#: AirbandView
+msgid "Frequencies"
+msgstr "주파수"
+
+#: AirbandView
+msgid "VHF 118-137 MHz (civil, AM)"
+msgstr "VHF 118-137 MHz (민간, AM)"
+
+#: AirbandView
+msgid "UHF 225-400 MHz (military)"
+msgstr "UHF 225-400 MHz (군용)"
+
+#: AirbandView
+msgid "Around a place (optional)"
+msgstr "특정 지점 주변 (선택)"
+
+#: AirbandView
+msgid "latitude  37.46"
+msgstr "위도  37.46"
+
+#: AirbandView
+msgid "longitude  126.44"
+msgstr "경도  126.44"
+
+#: AirbandView
+msgid "within km"
+msgstr "반경 km"
+
+#: AirbandView
+msgid "Search"
+msgstr "검색"
+
+#: AirbandView
+msgid "ICAO / IATA code, name or city"
+msgstr "ICAO / IATA 코드, 이름, 도시"
+
+#: AirbandView
+msgid "To the radio"
+msgstr "무전기로 보내기"
+
+#: AirbandView
+msgid "ICAO"
+msgstr "ICAO"
+
+#: AirbandView
+msgid "IATA"
+msgstr "IATA"
+
+#: AirbandView ChannelsView FmStationsView MapsView RecordingsView RepeatersView TleView
+msgid "Name"
+msgstr "이름"
+
+#: AirbandView
+msgid "City"
+msgstr "도시"
+
+#: AirbandView SharedDataView TleView
+msgid "Size"
+msgstr "크기"
+
+#: AirbandView
+msgid "The list shows the first 400; all of them are uploaded. Click an airport to correct its frequencies."
+msgstr "목록에는 처음 400개만 보이고, 올릴 때는 전부 올라갑니다. 공항을 누르면 주파수를 고칠 수 있습니다."
+
+#: AirbandView Airband
+msgid "My own airports"
+msgstr "내 공항"
+
+#: AirbandView
+msgid "Code, e.g. EGGD"
+msgstr "코드, 예: EGGD"
+
+#: AirbandView
+msgid "Edit or add"
+msgstr "수정 또는 추가"
+
+#: AirbandView ChannelsView RepeatersView
+msgid "Import CSV…"
+msgstr "CSV 가져오기…"
+
+#: AirbandView ChannelsView QsoView RepeatersView
+msgid "Export CSV…"
+msgstr "CSV 내보내기…"
+
+#: AirbandView
+msgid "Your own airports; without any, the airports of the list above"
+msgstr "내가 넣은 공항입니다. 없으면 위 목록의 공항을 씁니다"
+
+#: AirbandView
+msgid "Country, 2 letters"
+msgstr "국가, 두 글자"
+
+#: AirbandView CwMessagesView RepeatersView
+msgid "Save"
+msgstr "저장"
+
+#: AirbandView
+msgid "Close"
+msgstr "닫기"
+
+#: AirbandView
+msgid "Drop my version"
+msgstr "내 수정본 버리기"
+
+#: AirbandView
+msgid "One frequency per line: ATIS, DEL, GND, TWR, APP, DEP, CTR, INFO or UNICOM, then MHz, then a note"
+msgstr "한 줄에 주파수 하나: ATIS, DEL, GND, TWR, APP, DEP, CTR, INFO, UNICOM 중 하나, 그다음 MHz, 그다음 메모"
+
+#: AirbandView
+msgid "Map of the area"
+msgstr "지역 지도"
+
+#: AirbandView
+msgid "at most"
+msgstr "최대"
+
+#: AirbandView Airband
+msgid "Upload to the radio"
+msgstr "무전기에 업로드"
+
+#: AirbandView
+msgid "Save files…"
+msgstr "파일로 저장…"
+
+#: AirbandView TleView
+msgid "On the radio (disk0)"
+msgstr "무전기 안의 파일 (disk0)"
+
+#: AirbandView DashboardView FirmwareView MonitorView PcAudioView SharedDataView SwListView TleView
+msgid "Refresh"
+msgstr "새로 고침"
+
+#: AirbandView
+msgid "Delete the Airband files"
+msgstr "Airband 파일 삭제"
+
+#: AppsView
+msgid "BasicApp"
+msgstr "BasicApp"
+
+#: AppsView
+msgid "The apps and data that belong to the radio itself: the main screen and the radio receiver of the compact firmware (Main Classic, CEC Radio), the voice recorder (service + Recordings screen) and the Si4732 SSB patch. Install them once with one button; a new app with the same role replaces the old one. Without the SSB patch the receiver works in FM / AM only."
+msgstr "무전기 자체에 필요한 앱과 데이터입니다: 컴팩트 펌웨어의 메인 화면과 라디오 수신기(Main Classic, CEC Radio), 음성 녹음기(서비스 + Recordings 화면), Si4732 SSB 패치. 버튼 한 번으로 설치합니다. 같은 역할의 새 앱은 이전 앱을 대체합니다. SSB 패치가 없으면 수신기는 FM / AM만 됩니다."
+
+#: AppsView Apps
+msgid "Install BasicApp"
+msgstr "BasicApp 설치"
+
+#: AppsView
+msgid "Install SSB patch"
+msgstr "SSB 패치 설치"
+
+#: AppsView
+msgid "Choose SSB patch file…"
+msgstr "SSB 패치 파일 선택…"
+
+#: AppsView
+msgid "Check standard fonts"
+msgstr "기본 글꼴 확인"
+
+#: AppsView
+msgid "Reads the 28 KB of fonts at SPI 0x038000 back from the radio, compares them with the Manager's set and shows the Dock's own font log line; writes them if they are missing or wrong"
+msgstr "무전기 SPI 0x038000의 글꼴 28 KB를 다시 읽어 매니저의 글꼴과 비교하고 Dock의 글꼴 로그를 보여 줍니다. 없거나 다르면 다시 씁니다"
+
+#: AppsView
+msgid "Restore default main screen"
+msgstr "기본 메인 화면 복원"
+
+#: AppsView
+msgid "Restore default radio"
+msgstr "기본 라디오 복원"
+
+#: AppsView
+msgid "Catalogue"
+msgstr "카탈로그"
+
+#: AppsView
+msgid "This PC"
+msgstr "이 PC"
+
+#: AppsView
+msgid "Apps in the Manager's apps folder and the files you added"
+msgstr "매니저 앱 폴더의 앱과 직접 추가한 파일"
+
+#: AppsView Apps
+msgid "App Store"
+msgstr "앱 스토어"
+
+#: AppsView
+msgid "The online App Store (internet): apps shared by hams"
+msgstr "온라인 앱 스토어(인터넷): 햄들이 공유한 앱"
+
+#: AppsView
+msgid "Reload the catalogue from disk"
+msgstr "디스크에서 카탈로그 다시 읽기"
+
+#: AppsView
+msgid "Load the App Store again"
+msgstr "앱 스토어 다시 불러오기"
+
+#: AppsView
+msgid "Add files…"
+msgstr "파일 추가…"
+
+#: AppsView
+msgid "Web page"
+msgstr "웹 페이지"
+
+#: AppsView FreqDbView SharedDataView
+msgid "Category"
+msgstr "분류"
+
+#: AppsView
+msgid "Time"
+msgstr "시간"
+
+#: AppsView
+msgid "Find name…"
+msgstr "이름 찾기…"
+
+#: AppsView
+msgid "Install on the radio"
+msgstr "무전기에 설치"
+
+#: AppsView
+msgid "Uses: {0}"
+msgstr "사용 기능: {0}"
+
+#: AppsView
+msgid "Install on the radio  →"
+msgstr "무전기에 설치  →"
+
+#: AppsView SwListView
+msgid "On the radio"
+msgstr "무전기에 설치된 앱"
+
+#: AppsView
+msgid "Read again"
+msgstr "다시 읽기"
+
+#: AppsView
+msgid "SVC"
+msgstr "SVC"
+
+#: AppsView
+msgid "Run / activate"
+msgstr "실행 / 활성화"
+
+#: AppsView AssistantView PcAudioView RemoteView
+msgid "Stop"
+msgstr "정지"
+
+#: AppsView
+msgid "Menu shortcut on/off"
+msgstr "메뉴 바로가기 켜기/끄기"
+
+#: AppsView RecordingsView TleView
+msgid "Delete selected"
+msgstr "선택 항목 삭제"
+
+#: AppsView
+msgid "Main screen and audio"
+msgstr "메인 화면과 오디오"
+
+#: AppsView
+msgid "A skin changes how the main screen looks, an audio app filters the received sound. Select one on the radio and press Run / activate. These go back to the radio's own:"
+msgstr "스킨은 메인 화면의 모양을 바꾸고, 오디오 앱은 수신음을 필터링합니다. 무전기 목록에서 고른 뒤 실행 / 활성화를 누르세요. 아래 버튼은 무전기 기본값으로 되돌립니다:"
+
+#: AppsView
+msgid "Main screen: built-in Classic"
+msgstr "메인 화면: 내장 Classic"
+
+#: AppsView
+msgid "Audio app: off"
+msgstr "오디오 앱: 끄기"
+
+#: AppsView
+msgid "Show the app log"
+msgstr "앱 로그 보기"
+
+#: AppsView
+msgid "MENU key layout"
+msgstr "MENU 키 배치"
+
+#: AppsView
+msgid "The tiles of the radio's MENU screen: its own items and the installed apps. The main grid is what the MENU key shows first (6 per page, in this order); 'Advanced' is a last tile that opens the tiles of the Advanced list; 'Not shown' tiles stay out of the MENU (apps can still be started from the app list). Read the radio, move the tiles, then send."
+msgstr "무전기 MENU 화면의 타일(내장 항목과 설치한 앱)입니다. 메인 그리드는 MENU 키를 누르면 처음 보이는 화면(페이지당 6개, 이 순서)이고, '고급'은 고급 목록을 여는 마지막 타일이며, '숨김' 타일은 MENU에 나오지 않습니다(앱 목록에서는 실행 가능). 무전기를 읽고 타일을 옮긴 뒤 보내세요."
+
+#: AppsView
+msgid "Main grid"
+msgstr "메인 그리드"
+
+#: AppsView
+msgid "→ Advanced"
+msgstr "→ 고급"
+
+#: AppsView
+msgid "Hide"
+msgstr "숨기기"
+
+#: AppsView
+msgid "Advanced"
+msgstr "고급"
+
+#: AppsView
+msgid "← Main"
+msgstr "← 메인"
+
+#: AppsView
+msgid "Not shown"
+msgstr "숨김"
+
+#: AppsView
+msgid "→ Main"
+msgstr "→ 메인"
+
+#: AppsView CwMessagesView FmStationsView FreqDbView RecordingsView UserInfoView
+msgid "Read from the radio"
+msgstr "무전기에서 읽기"
+
+#: AppsView
+msgid "Send to the radio"
+msgstr "무전기로 보내기"
+
+#: AppsView
+msgid "Back to default"
+msgstr "기본값으로"
+
+#: AssistantView PrefsView
+msgid "AI assistant"
+msgstr "AI 어시스턴트"
+
+#: AssistantView
+msgid "Ask in your own words, in your language: find and install apps, FM lists and other shared data, change settings and channels, update satellites, make a backup, get help. Provider and API key are on the Settings page."
+msgstr "평소 쓰는 말로 부탁하세요. 앱과 FM 목록 등 공유 데이터를 찾아 설치하고, 설정과 채널을 바꾸고, 위성을 갱신하고, 백업하고, 사용법을 알려 줍니다. 제공자와 API 키는 설정 페이지에 있습니다."
+
+#: AssistantView
+msgid "Settings…"
+msgstr "설정…"
+
+#: AssistantView
+msgid "Send"
+msgstr "보내기"
+
+#: AssistantView ChannelsView Channels FmStations
+msgid "Clear"
+msgstr "지우기"
+
+#: AssistantView
+msgid "Ask the assistant…"
+msgstr "어시스턴트에게 물어보기…"
+
+#: BackupView
+msgid "SPI tool: initialize the Dock areas"
+msgstr "SPI 도구: Dock 영역 초기화"
+
+#: BackupView
+msgid "For a radio that ran another (third-party) firmware: its data in the Dock's places (fonts, packages ...) makes the Dock believe they are installed. Back up first, initialize, then write the Dock firmware."
+msgstr "다른(서드파티) 펌웨어를 쓰던 무전기용입니다. Dock이 쓰는 자리(글꼴, 패키지 ...)에 남은 데이터 때문에 Dock이 이미 설치된 것으로 착각할 수 있습니다. 먼저 백업하고, 초기화한 뒤 Dock 펌웨어를 쓰세요."
+
+#: BackupView
+msgid "CEC basic install (recommended)"
+msgstr "CEC 기본 설치 (권장)"
+
+#: BackupView
+msgid "Erase, then the standard fonts and the SSB patch."
+msgstr "지운 뒤 기본 글꼴과 SSB 패치를 씁니다."
+
+#: BackupView
+msgid "Erase only"
+msgstr "지우기만"
+
+#: BackupView
+msgid "The areas stay empty."
+msgstr "영역을 비워 둡니다."
+
+#: BackupView
+msgid "Both take the repeater shift out of the radio's VFOs (direction none, offset 0)."
+msgstr "두 방법 모두 무전기 VFO의 중계기 시프트를 해제합니다(방향 없음, 오프셋 0)."
+
+#: BackupView Backup
+msgid "Initialize"
+msgstr "초기화"
+
+#: BackupView
+msgid "SPI tool: repair the factory data"
+msgstr "SPI 도구: 공장 데이터 복구"
+
+#: BackupView
+msgid "Bars or garbage instead of letters (repeater page, frequency digits, Chinese text): another firmware, for example Ferrite, wrote its data over the factory fonts and the voice. This compares them with the factory image and writes back only what is different."
+msgstr "글자 대신 막대나 깨진 모양이 보일 때(중계기 화면, 주파수 숫자, 한자): Ferrite 같은 다른 펌웨어가 공장 글꼴과 음성 자리에 자기 데이터를 쓴 것입니다. 공장 이미지와 비교해서 다른 곳만 다시 씁니다."
+
+#: BackupView
+msgid "Also the voice (an own voice pack is replaced)"
+msgstr "음성도 포함 (직접 넣은 음성팩은 공장 음성으로 바뀝니다)"
+
+#: BackupView
+msgid "Check and repair"
+msgstr "검사하고 복구"
+
+#: BackupView
+msgid "Factory calibration (TX power, squelch, battery): only if it is lost or damaged, and only from a backup of this very radio. Open that backup below first."
+msgstr "공장 교정값(송신 출력, 스켈치, 배터리): 없어졌거나 손상됐을 때만, 그리고 바로 이 무전기의 백업으로만 복원하세요. 먼저 아래에서 그 백업을 여세요."
+
+#: BackupView
+msgid "Restore the calibration…"
+msgstr "교정값 복원…"
+
+#: BackupView
+msgid "My data"
+msgstr "내 데이터"
+
+#: BackupView
+msgid "Everything you put into the radio, with one button each way. Save it before a firmware update; afterwards Restore compares and writes back only what is different."
+msgstr "내가 무전기에 넣은 모든 것을 버튼 하나로 저장하고 되돌립니다. 펌웨어 업데이트 전에 저장하세요. 나중에 복원을 누르면 비교해서 다른 것만 다시 씁니다."
+
+#: BackupView
+msgid "Not in it, because the Manager or the factory provides it: standard fonts, vector map, SSB patch, voice and the factory calibration."
+msgstr "Manager나 공장에서 제공하는 것은 들어 있지 않습니다: 표준 글꼴, 벡터 지도, SSB 패치, 음성, 공장 교정값."
+
+#: BackupView
+msgid "Save my data"
+msgstr "내 데이터 저장"
+
+#: BackupView Backup
+msgid "Restore my data"
+msgstr "내 데이터 복원"
+
+#: BackupView DashboardView
+msgid "Back up the radio"
+msgstr "무전기 백업"
+
+#: BackupView
+msgid "Quick backup"
+msgstr "빠른 백업"
+
+#: BackupView
+msgid "Everything you changed. Recommended."
+msgstr "사용자가 바꾼 모든 것. 권장."
+
+#: BackupView
+msgid "Complete 4 MB"
+msgstr "전체 4 MB"
+
+#: BackupView
+msgid "The whole chip incl. fonts and voice."
+msgstr "글꼴과 음성을 포함한 칩 전체."
+
+#: BackupView
+msgid "A note for this backup (optional)"
+msgstr "이 백업에 대한 메모 (선택)"
+
+#: BackupView
+msgid "Start backup"
+msgstr "백업 시작"
+
+#: BackupView
+msgid "Saved in {0}"
+msgstr "저장 위치: {0}"
+
+#: BackupView
+msgid "Restore a backup"
+msgstr "백업 복원"
+
+#: BackupView
+msgid "Choose one of your backups, or open a file."
+msgstr "백업을 고르거나 파일을 여세요."
+
+#: BackupView ChannelsView
+msgid "Open file…"
+msgstr "파일 열기…"
+
+#: BackupView
+msgid "Show the backup folder"
+msgstr "백업 폴더 보기"
+
+#: BackupView
+msgid "Open"
+msgstr "열기"
+
+#: BackupView
+msgid "Delete this backup"
+msgstr "이 백업 삭제"
+
+#: BackupView
+msgid "Choose what to restore"
+msgstr "복원할 항목 선택"
+
+#: BackupView
+msgid "Select all"
+msgstr "모두 선택"
+
+#: BackupView
+msgid "Only what differs"
+msgstr "다른 것만"
+
+#: BackupView
+msgid "Read back and verify"
+msgstr "다시 읽어 확인"
+
+#: BackupView
+msgid "Compare with the radio"
+msgstr "무전기와 비교"
+
+#: BackupView
+msgid "Export raw .bin"
+msgstr "원본 .bin 내보내기"
+
+#: BackupView
+msgid "Restore to the radio"
+msgstr "무전기에 복원"
+
+#: BackupView
+msgid "The factory calibration (TX power, squelch, battery) is never overwritten, even if it is in the backup. Do not switch the radio off or unplug the cable while a restore is running."
+msgstr "공장 보정값(송신 출력, 스켈치, 배터리)은 백업에 들어 있어도 절대 덮어쓰지 않습니다. 복원 중에는 무전기를 끄거나 케이블을 뽑지 마세요."
+
+#: BootImageView BootImage
+msgid "Choose a picture"
+msgstr "그림 선택"
+
+#: BootImageView
+msgid "Open a picture…"
+msgstr "그림 열기…"
+
+#: BootImageView
+msgid "Read the one in the radio"
+msgstr "무전기의 그림 읽기"
+
+#: BootImageView BootImage
+msgid "Black"
+msgstr "검은색"
+
+#: BootImageView
+msgid "Save as PNG…"
+msgstr "PNG로 저장…"
+
+#: BootImageView
+msgid "Adjust"
+msgstr "조정"
+
+#: BootImageView
+msgid "Zoom"
+msgstr "확대"
+
+#: BootImageView
+msgid "Left / right"
+msgstr "좌 / 우"
+
+#: BootImageView
+msgid "Up / down"
+msgstr "위 / 아래"
+
+#: BootImageView
+msgid "Rotate"
+msgstr "회전"
+
+#: BootImageView
+msgid "Mirror"
+msgstr "좌우 반전"
+
+#: BootImageView
+msgid "Smooth colours (dither)"
+msgstr "부드러운 색 (디더)"
+
+#: BootImageView
+msgid "White bars"
+msgstr "흰 여백"
+
+#: BootImageView
+msgid "Reset"
+msgstr "초기화"
+
+#: BootImageView
+msgid "Text on the picture"
+msgstr "그림 위의 글자"
+
+#: BootImageView
+msgid "Use my callsign"
+msgstr "내 호출부호 사용"
+
+#: BootImageView
+msgid "Line 1, e.g. your callsign"
+msgstr "1행, 예: 호출부호"
+
+#: BootImageView
+msgid "Line 2 (optional)"
+msgstr "2행 (선택)"
+
+#: BootImageView
+msgid "Dark band"
+msgstr "어두운 띠"
+
+#: BootImageView
+msgid "Text size"
+msgstr "글자 크기"
+
+#: BootImageView MapsView
+msgid "Write to the radio"
+msgstr "무전기에 쓰기"
+
+#: BootImageView
+msgid "This firmware cannot replace the start-up picture yet. Update the CECRT950ProNew firmware to the newest version first."
+msgstr "이 펌웨어는 아직 시작 그림을 바꿀 수 없습니다. 먼저 CECRT950ProNew 펌웨어를 최신 버전으로 업데이트하세요."
+
+#: BootImageView
+msgid "The picture is 240 × 320 pixels. The radio's screen shows 65 536 colours - the preview on the left is exactly what it will show. If the radio is set to show the battery voltage at power on instead of the picture, change that in the radio's own menu."
+msgstr "그림은 240 × 320 픽셀입니다. 무전기 화면은 65,536색이며, 왼쪽 미리보기가 실제로 보이는 모습입니다. 무전기가 전원을 켤 때 그림 대신 배터리 전압을 보이도록 설정되어 있으면 무전기 메뉴에서 바꾸세요."
+
+#: ChannelsView Channels
+msgid "Read from radio"
+msgstr "무전기에서 읽기"
+
+#: ChannelsView
+msgid "Write to radio"
+msgstr "무전기에 쓰기"
+
+#: ChannelsView RecordingsView
+msgid "Save file…"
+msgstr "파일 저장…"
+
+#: ChannelsView
+msgid "Zone name"
+msgstr "존 이름"
+
+#: ChannelsView
+msgid "The name of this zone on the radio, up to 12 characters"
+msgstr "무전기에 표시되는 이 존의 이름, 최대 12자"
+
+#: ChannelsView
+msgid "Search name or frequency"
+msgstr "이름 또는 주파수 검색"
+
+#: ChannelsView
+msgid "Duplicates only"
+msgstr "중복만"
+
+#: ChannelsView
+msgid "Channels with the same frequencies, tones and mode"
+msgstr "주파수, 톤, 모드가 같은 채널"
+
+#: ChannelsView
+msgid "Hide empty"
+msgstr "빈 채널 숨기기"
+
+#: ChannelsView
+msgid "New channel"
+msgstr "새 채널"
+
+#: ChannelsView
+msgid "Copy"
+msgstr "복사"
+
+#: ChannelsView
+msgid "Ctrl+C: the selected channels, also for a spreadsheet"
+msgstr "Ctrl+C: 선택한 채널을 복사합니다. 스프레드시트에도 붙여 넣을 수 있습니다"
+
+#: ChannelsView
+msgid "Cut"
+msgstr "잘라내기"
+
+#: ChannelsView
+msgid "Paste"
+msgstr "붙여넣기"
+
+#: ChannelsView
+msgid "Ctrl+V: channels or spreadsheet lines, from the selected place on"
+msgstr "Ctrl+V: 채널이나 스프레드시트 줄을 선택한 자리부터 붙여 넣습니다"
+
+#: ChannelsView
+msgid "Duplicate"
+msgstr "복제"
+
+#: ChannelsView
+msgid "Copy the selected channels to the next empty places"
+msgstr "선택한 채널을 다음 빈자리에 복제합니다"
+
+#: ChannelsView SettingsView
+msgid "Undo"
+msgstr "실행 취소"
+
+#: ChannelsView
+msgid "Redo"
+msgstr "다시 실행"
+
+#: ChannelsView
+msgid "Insert"
+msgstr "삽입"
+
+#: ChannelsView
+msgid "An empty place here: the channels below move down to the next gap"
+msgstr "여기에 빈자리를 만듭니다. 아래 채널은 다음 빈자리까지 내려갑니다"
+
+#: ChannelsView
+msgid "Move up"
+msgstr "위로"
+
+#: ChannelsView
+msgid "Move down"
+msgstr "아래로"
+
+#: ChannelsView
+msgid "Move to zone"
+msgstr "존으로 이동"
+
+#: ChannelsView
+msgid "Sort"
+msgstr "정렬"
+
+#: ChannelsView
+msgid "Each zone in itself; the empty places go to its end"
+msgstr "존마다 따로 정렬하고, 빈자리는 존 끝으로 보냅니다"
+
+#: ChannelsView
+msgid "By name"
+msgstr "이름순"
+
+#: ChannelsView
+msgid "By frequency"
+msgstr "주파수순"
+
+#: ChannelsView
+msgid "Only close the gaps"
+msgstr "빈자리만 당기기"
+
+#: ChannelsView
+msgid "Del: the selected channels"
+msgstr "Del: 선택한 채널"
+
+#: ChannelsView
+msgid "Clear all…"
+msgstr "모두 지우기…"
+
+#: ChannelsView
+msgid "Every channel of the zone in the list"
+msgstr "목록에 보이는 존의 모든 채널"
+
+#: ChannelsView
+msgid "Pos"
+msgstr "위치"
+
+#: ChannelsView RepeatersView
+msgid "RX MHz"
+msgstr "수신 MHz"
+
+#: ChannelsView RepeatersView
+msgid "TX MHz"
+msgstr "송신 MHz"
+
+#: ChannelsView RepeatersView Channels
+msgid "RX tone"
+msgstr "수신 톤"
+
+#: ChannelsView RepeatersView Channels
+msgid "TX tone"
+msgstr "송신 톤"
+
+#: ChannelsView RepeatersView
+msgid "Power"
+msgstr "출력"
+
+#: ChannelsView
+msgid "Mod"
+msgstr "변조"
+
+#: ChannelsView
+msgid "Filter"
+msgstr "필터"
+
+#: ChannelsView
+msgid "Narrow"
+msgstr "내로우"
+
+#: ChannelsView
+msgid "Busy"
+msgstr "비지 록"
+
+#: ChannelsView
+msgid "Scan"
+msgstr "스캔"
+
+#: ChannelsView Channels
+msgid "RX only"
+msgstr "수신 전용"
+
+#: ChannelsView
+msgid "The radio never transmits on this channel"
+msgstr "이 채널에서는 절대 송신하지 않습니다"
+
+#: ChannelsView
+msgid "No channels loaded yet"
+msgstr "불러온 채널이 없습니다"
+
+#: ChannelsView
+msgid "Read them from the radio, or open a saved channel file or a CSV."
+msgstr "무전기에서 읽거나, 저장한 채널 파일 또는 CSV를 여세요."
+
+#: CwMessagesView About CwMessages
+msgid "CW messages"
+msgstr "CW 메시지"
+
+#: CwMessagesView
+msgid "Messages for the Dock's CW mode (Setting > Mode & CW > Main Mode = CW). The radio lists them under the VFO (key + title); holding the digit sends the text, holding a digit again stops it. Up to 10 messages on the keys 1..9 and 0. Title: up to 10 characters. Text: up to 63 characters, letters, digits and / ? . , = (sent in upper case)."
+msgstr "Dock의 CW 모드용 메시지입니다(Setting > Mode & CW > Main Mode = CW). 무전기는 VFO 아래에 키와 제목을 표시합니다. 숫자 키를 길게 누르면 보내고, 다시 길게 누르면 멈춥니다. 키 1..9와 0에 최대 10개. 제목: 최대 10자. 내용: 최대 63자, 영문, 숫자와 / ? . , = (대문자로 송신)."
+
+#: CwMessagesView FmStationsView FreqDbView RepeatersView SettingsView
+msgid "Add"
+msgstr "추가"
+
+#: CwMessagesView FmStationsView FreqDbView MapsView RepeatersView Airband Apps Backup Maps Recordings Tle
+msgid "Delete"
+msgstr "삭제"
+
+#: CwMessagesView FmStationsView FreqDbView
+msgid "Import…"
+msgstr "가져오기…"
+
+#: CwMessagesView FmStationsView FreqDbView
+msgid "Export…"
+msgstr "내보내기…"
+
+#: CwMessagesView
+msgid "Key"
+msgstr "키"
+
+#: CwMessagesView SharedDataView
+msgid "Title"
+msgstr "제목"
+
+#: CwMessagesView
+msgid "Text"
+msgstr "내용"
+
+#: CwMessagesView
+msgid "File name on the radio"
+msgstr "무전기에서의 파일 이름"
+
+#: CwMessagesView FmStationsView FreqDbView
+msgid "Upload to the radio (disk0)"
+msgstr "무전기에 업로드 (disk0)"
+
+#: DashboardView
+msgid "Radio connection"
+msgstr "무전기 연결"
+
+#: DashboardView
+msgid "Serial port"
+msgstr "시리얼 포트"
+
+#: DashboardView
+msgid "Look for ports again"
+msgstr "포트 다시 찾기"
+
+#: DashboardView Dashboard
+msgid "Connect"
+msgstr "연결"
+
+#: DashboardView
+msgid "Emulator (headless)"
+msgstr "에뮬레이터 (창 없음)"
+
+#: DashboardView
+msgid "Spawn Rt950Cli --mcp (no window). Same as the old Try the emulator."
+msgstr "Rt950Cli --mcp를 창 없이 실행합니다. 이전의 '에뮬레이터 사용'과 같습니다."
+
+#: DashboardView
+msgid "Emulator + GUI"
+msgstr "에뮬레이터 + GUI"
+
+#: DashboardView
+msgid "Spawn Rt950Cli --mcp --gui: interactive WinForms emulator while Manager uses the MCP pipe."
+msgstr "Rt950Cli --mcp --gui를 실행합니다: 매니저가 MCP 파이프를 쓰는 동안 WinForms 에뮬레이터를 직접 조작할 수 있습니다."
+
+#: DashboardView Dashboard
+msgid "Disconnect"
+msgstr "연결 끊기"
+
+#: DashboardView
+msgid "No serial port found. Plug in the programming cable (or pair the radio's Bluetooth) and press the refresh button."
+msgstr "시리얼 포트를 찾지 못했습니다. 프로그래밍 케이블을 꽂거나 무전기의 블루투스를 페어링한 뒤 새로 고침 버튼을 누르세요."
+
+#: DashboardView
+msgid "LIVE"
+msgstr "실시간"
+
+#: DashboardView
+msgid "App space"
+msgstr "앱 공간"
+
+#: DashboardView
+msgid "This firmware can"
+msgstr "이 펌웨어로 할 수 있는 일"
+
+#: DashboardView
+msgid "read and write the whole flash (backup / restore)"
+msgstr "플래시 전체 읽기와 쓰기 (백업 / 복원)"
+
+#: DashboardView
+msgid "install apps, skins and audio filters"
+msgstr "앱, 스킨, 오디오 필터 설치"
+
+#: DashboardView
+msgid "replace the start-up picture"
+msgstr "시작 그림 교체"
+
+#: DashboardView
+msgid "What do you want to do?"
+msgstr "무엇을 할까요?"
+
+#: DashboardView
+msgid "Save everything in one file, or restore it."
+msgstr "모든 것을 파일 하나로 저장하거나 복원합니다."
+
+#: DashboardView About Channels
+msgid "Memory channels"
+msgstr "메모리 채널"
+
+#: DashboardView
+msgid "Edit, import and export the 990 channels."
+msgstr "990개 채널을 편집하고 가져오거나 내보냅니다."
+
+#: DashboardView Apps
+msgid "Apps"
+msgstr "앱"
+
+#: DashboardView
+msgid "Install and remove apps and skins."
+msgstr "앱과 스킨을 설치하고 제거합니다."
+
+#: DashboardView UserInfo
+msgid "My information"
+msgstr "내 정보"
+
+#: DashboardView
+msgid "Callsign and locator for FT8."
+msgstr "FT8용 호출부호와 로케이터."
+
+#: DashboardView Backup BootImage
+msgid "Start-up picture"
+msgstr "시작 그림"
+
+#: DashboardView
+msgid "Show your own picture at power on."
+msgstr "전원을 켤 때 내 그림을 보여 줍니다."
+
+#: DashboardView FlashMap
+msgid "Flash map"
+msgstr "플래시 지도"
+
+#: DashboardView
+msgid "See what is stored where."
+msgstr "무엇이 어디에 저장되어 있는지 봅니다."
+
+#: FirmwareView Firmware
+msgid "Firmware"
+msgstr "펌웨어"
+
+#: FirmwareView
+msgid "Writes a firmware (.BTF) to the radio with the radio's own bootloader, over the programming cable - the same protocol as the OEM updater. The bootloader is never changed, so a failed update can always be repeated. When it is done the Manager connects again by itself and offers to install the BasicApp (main screen, radio, voice recorder, SSB patch) if the radio lacks them."
+msgstr "프로그래밍 케이블로, 무전기 자체 부트로더를 써서 펌웨어(.BTF)를 기록합니다. 제조사 업데이터와 같은 프로토콜입니다. 부트로더는 바뀌지 않으므로 업데이트가 실패해도 언제든 다시 할 수 있습니다. 끝나면 매니저가 스스로 다시 연결하고, BasicApp(메인 화면, 라디오, 음성 녹음기, SSB 패치)이 없으면 설치를 권합니다."
+
+#: FirmwareView
+msgid "Choose another .BTF file…"
+msgstr "다른 .BTF 파일 선택…"
+
+#: FirmwareView
+msgid "Connection"
+msgstr "연결"
+
+#: FirmwareView
+msgid "Port"
+msgstr "포트"
+
+#: FirmwareView
+msgid "The radio is connected on the Radio page: the same port is used and opened again after the update."
+msgstr "무전기는 라디오 페이지에서 연결되어 있습니다. 같은 포트를 쓰고 업데이트 뒤 다시 엽니다."
+
+#: FirmwareView
+msgid "The radio is in the Update screen (flashing mode: switched on with the side keys PF1 + PF2 held; also for the first install and to recover a radio that does not start)"
+msgstr "무전기가 업데이트 화면입니다 (플래시 모드: 측면 키 PF1 + PF2를 누른 채 켬. 처음 설치할 때와 켜지지 않는 무전기를 살릴 때도 사용)"
+
+#: FirmwareView Firmware
+msgid "Update the firmware"
+msgstr "펌웨어 업데이트"
+
+#: FlashMapView
+msgid "4 MB flash, sector by sector"
+msgstr "4 MB 플래시, 섹터별"
+
+#: FlashMapView
+msgid "each square = 4 KB, each row = 256 KB"
+msgstr "네모 하나 = 4 KB, 한 줄 = 256 KB"
+
+#: FlashMapView
+msgid "channels"
+msgstr "채널"
+
+#: FlashMapView
+msgid "radio settings"
+msgstr "무전기 설정"
+
+#: FlashMapView
+msgid "my information"
+msgstr "내 정보"
+
+#: FlashMapView
+msgid "SW stations"
+msgstr "단파 방송국"
+
+#: FlashMapView
+msgid "CEC settings"
+msgstr "CEC 설정"
+
+#: FlashMapView Qso
+msgid "QSO log"
+msgstr "QSO 로그"
+
+#: FlashMapView
+msgid "app space"
+msgstr "앱 공간"
+
+#: FlashMapView
+msgid "start-up picture"
+msgstr "시작 그림"
+
+#: FlashMapView
+msgid "calibration"
+msgstr "보정값"
+
+#: FlashMapView
+msgid "fonts and voice"
+msgstr "글꼴과 음성"
+
+#: FlashMapView
+msgid "reserved"
+msgstr "예약됨"
+
+#: FlashMapView
+msgid "Areas"
+msgstr "영역"
+
+#: FmStationsView About FmStations SharedData
+msgid "FM stations"
+msgstr "FM 방송국"
+
+#: FmStationsView
+msgid "The FM stations and their programme guide for the radio apps (CEC Radio: STATIONS in FM mode; CEC FM: station names, LIST, the programme on air). Make them with an AI, Import a shared file, a preset or Wikidata; Export saves stations and programmes in one file to share; Upload writes both to the radio."
+msgstr "라디오 앱이 쓰는 FM 방송국과 프로그램 편성표입니다(CEC Radio: FM 모드의 STATIONS, CEC FM: 방송국 이름, LIST, 방송 중인 프로그램). AI로 만들거나, 공유 파일, 프리셋, Wikidata에서 가져오세요. 내보내기는 방송국과 프로그램을 한 파일로 저장하고, 업로드는 둘 다 무전기에 씁니다."
+
+#: FmStationsView
+msgid "Generate stations + programme guide with AI"
+msgstr "AI로 방송국 + 편성표 만들기"
+
+#: FmStationsView
+msgid "1. Where do you listen? Country and city or region (any language), and the language of the names and titles (English for the standard apps)"
+msgstr "1. 어디에서 듣나요? 국가와 도시 또는 지역(어떤 언어든 가능), 그리고 이름과 제목의 언어(기본 앱은 영어)"
+
+#: FmStationsView
+msgid "e.g. London, UK / Tokyo, Japan / Bavaria, Germany"
+msgstr "예: London, UK / Tokyo, Japan / Bavaria, Germany"
+
+#: FmStationsView
+msgid "The language of the station names and programme titles. English = ASCII for the standard apps; others are UTF-8 for a language version of the radio app (it needs that language's font)."
+msgstr "방송국 이름과 프로그램 제목의 언어입니다. 영어 = 기본 앱용 ASCII. 다른 언어는 해당 언어판 라디오 앱용 UTF-8입니다(그 언어의 글꼴이 필요)."
+
+#: FmStationsView
+msgid "Make the prompt"
+msgstr "프롬프트 만들기"
+
+#: FmStationsView
+msgid "2. Copy the prompt, paste it into Gemini, ChatGPT, Claude ... and run it"
+msgstr "2. 프롬프트를 복사해 Gemini, ChatGPT, Claude 등에 붙여 넣고 실행하세요"
+
+#: FmStationsView
+msgid "The prompt appears here"
+msgstr "여기에 프롬프트가 나옵니다"
+
+#: FmStationsView
+msgid "Copy prompt"
+msgstr "프롬프트 복사"
+
+#: FmStationsView
+msgid "3. Copy the AI's whole answer and paste it here"
+msgstr "3. AI의 답 전체를 복사해 여기에 붙여 넣으세요"
+
+#: FmStationsView
+msgid "Paste the AI's answer here"
+msgstr "AI의 답을 여기에 붙여 넣기"
+
+#: FmStationsView
+msgid "Apply to FM stations"
+msgstr "FM 방송국에 적용"
+
+#: FmStationsView
+msgid "4. Check the list below, then Upload to the radio. Export saves it to share with others (they Import it)."
+msgstr "4. 아래 목록을 확인한 뒤 무전기에 업로드하세요. 내보내기로 저장하면 다른 사람이 가져오기로 쓸 수 있습니다."
+
+#: FmStationsView
+msgid "Built-in preset (offline)"
+msgstr "내장 프리셋 (오프라인)"
+
+#: FmStationsView SwListView UserInfoView
+msgid "Country"
+msgstr "국가"
+
+#: FmStationsView FmStations
+msgid "Load preset"
+msgstr "프리셋 불러오기"
+
+#: FmStationsView
+msgid "Wikidata (SPARQL)"
+msgstr "Wikidata (SPARQL)"
+
+#: FmStationsView PrefsView SwListView VoiceView
+msgid "Language"
+msgstr "언어"
+
+#: FmStationsView
+msgid "Download from Wikidata"
+msgstr "Wikidata에서 내려받기"
+
+#: FmStationsView SharedDataView
+msgid "Share on the App Store…"
+msgstr "앱 스토어에 공유…"
+
+#: FmStationsView
+msgid "Stations and programme guide together, for other RT-950 users"
+msgstr "방송국과 편성표를 함께 다른 RT-950 사용자와 공유합니다"
+
+#: FmStationsView FmStations
+msgid "Clear list"
+msgstr "목록 비우기"
+
+#: FmStationsView FreqDbView
+msgid "Save / sort"
+msgstr "저장 / 정렬"
+
+#: FmStationsView
+msgid "Info"
+msgstr "정보"
+
+#: FreqDbView About FreqDb
+msgid "Frequency DB"
+msgstr "주파수 DB"
+
+#: FreqDbView
+msgid "What a frequency is used for: band plan segments (CW, phone, digital), FT8 / FT4 / JT65 / WSPR dial frequencies, time signals, weather fax and more. The Basic Skin shows the category and mode of the frequency a VFO is on (for example FT8 USB). Start / End in MHz, kHz resolution; leave End empty for a spot (a dial frequency, it matches 1 kHz below to 3 kHz above). Category: up to 11 characters, at most 255 different ones. The list starts with a built-in set (IARU Region 3 band plan, simplified) - edit it to your needs."
+msgstr "주파수의 용도입니다: 밴드 플랜 구간(CW, 음성, 디지털), FT8 / FT4 / JT65 / WSPR 다이얼 주파수, 표준 시각 방송, 기상 팩스 등. Basic Skin은 VFO가 있는 주파수의 분류와 모드를 보여 줍니다(예: FT8 USB). 시작 / 끝은 MHz, kHz 단위까지. 한 점(다이얼 주파수, 1 kHz 아래부터 3 kHz 위까지 일치)이면 끝을 비워 두세요. 분류: 최대 11자, 서로 다른 분류는 최대 255개. 내장 목록(IARU 3지역 밴드 플랜, 단순화)으로 시작하니 필요에 맞게 고치세요."
+
+#: FreqDbView FreqDb
+msgid "Built-in list"
+msgstr "내장 목록"
+
+#: FreqDbView
+msgid "Start (MHz)"
+msgstr "시작 (MHz)"
+
+#: FreqDbView
+msgid "End (MHz)"
+msgstr "끝 (MHz)"
+
+#: FreqDbView
+msgid "Mode (AM FM LSB USB CW Any)"
+msgstr "모드 (AM FM LSB USB CW Any)"
+
+#: HamClockView
+msgid "HamClock on the radio shows space weather, DX cluster and POTA spots, contests and news. The radio has no Internet: while the relay runs, the Manager fetches the data and answers HamClock's requests over the programming cable. Start it, then leave HamClock running on the radio."
+msgstr "무전기의 HamClock은 우주 날씨, DX 클러스터와 POTA 스팟, 콘테스트, 뉴스를 보여 줍니다. 무전기에는 인터넷이 없으므로, 중계를 켜 두면 매니저가 데이터를 받아 프로그래밍 케이블로 HamClock의 요청에 답합니다. 시작한 뒤 무전기에서 HamClock을 켜 두세요."
+
+#: HamClockView
+msgid "Start relay"
+msgstr "중계 시작"
+
+#: HamClockView
+msgid "Stop relay"
+msgstr "중계 중지"
+
+#: HamClockView
+msgid "Fetch the data now"
+msgstr "지금 데이터 가져오기"
+
+#: HamClockView
+msgid "Space weather"
+msgstr "우주 날씨"
+
+#: HamClockView
+msgid "Bands"
+msgstr "밴드"
+
+#: HamClockView
+msgid "Lists"
+msgstr "목록"
+
+#: HamClockView
+msgid "Prefixes"
+msgstr "프리픽스"
+
+#: HamClockView RemoteView
+msgid "Log"
+msgstr "로그"
+
+#: HamClockView
+msgid "How it works"
+msgstr "사용 방법"
+
+#: HamClockView
+msgid "1  Install HamClock (hamclock.cpk) on the radio (page Apps) and connect the programming cable here.\n2  Start relay: the Manager starts HamClock on the radio with its relay link open. The cable carries the relay while it runs (no CAT: the Radio page's live frequency pauses).\n3  Stop relay: HamClock keeps running and keeps the data; the cable is CAT again.\nWithout a connection: start HamClock on the radio, press V/M there (the cable becomes HamClock's), then Start relay here - it opens the port chosen on the Radio page."
+msgstr "1  무전기에 HamClock(hamclock.cpk)을 설치하고(앱 페이지) 프로그래밍 케이블로 여기에서 연결합니다.\n2  중계 시작: 매니저가 무전기에서 HamClock을 중계 연결 상태로 실행합니다. 중계하는 동안 케이블은 중계에 쓰입니다(CAT 중단: 라디오 페이지의 실시간 주파수가 멈춥니다).\n3  중계 중지: HamClock은 데이터를 가진 채 계속 실행되고 케이블은 다시 CAT이 됩니다.\n연결하지 않았을 때: 무전기에서 HamClock을 켜고 V/M을 누른 뒤(케이블이 HamClock용이 됩니다) 여기에서 중계 시작을 누르면 라디오 페이지에서 고른 포트를 엽니다."
+
+#: HamClockView
+msgid "Sources"
+msgstr "출처"
+
+#: MainView
+msgid "CEC RT-950"
+msgstr "CEC RT-950"
+
+#: MainView
+msgid "MANAGER"
+msgstr "매니저"
+
+#: MainView
+msgid "© KD8CEC  ·  for CECRT950ProNew"
+msgstr "© KD8CEC  ·  CECRT950ProNew용"
+
+#: MainView
+msgid "SPI tool firmware"
+msgstr "SPI 도구 펌웨어"
+
+#: MainView
+msgid "The radio runs the SPI tool: only Backup & Restore (back up, restore, initialize the Dock areas), the flash map and the Firmware page work. Write the Dock firmware afterwards."
+msgstr "무전기가 SPI 도구로 동작 중입니다. 백업 & 복원(백업, 복원, Dock 영역 초기화), 플래시 지도, 펌웨어 페이지만 쓸 수 있습니다. 끝나면 Dock 펌웨어를 쓰세요."
+
+#: MainView
+msgid "Go to Radio"
+msgstr "라디오 페이지로"
+
+#: MainView
+msgid "Keep the cable connected and do not switch the radio off."
+msgstr "케이블을 연결한 채로 두고 무전기를 끄지 마세요."
+
+#: MainView Session Backup Channels
+msgid "Cancel"
+msgstr "취소"
+
+#: MainView
+msgid "Continue in the background"
+msgstr "백그라운드에서 계속"
+
+#: MainView
+msgid "Type {0} to continue"
+msgstr "계속하려면 {0} 입력"
+
+#: MapsView
+msgid "Your own maps"
+msgstr "나만의 지도"
+
+#: MapsView
+msgid "The apps show the Dock's world map up to 32x. Zoom in further only where you put a map of your own: select an area, pick the detail and the layers, look at the preview and the size, and write it to the radio (disk0, folder maps). Land, lakes and borders come from Natural Earth; roads, rivers, railways and place names of small areas from OpenStreetMap (© OpenStreetMap contributors, ODbL)."
+msgstr "앱은 Dock의 세계 지도를 32배까지 보여 줍니다. 더 확대하려면 그 지역의 지도를 직접 넣으세요. 지역을 선택하고 정밀도와 레이어를 고른 뒤, 미리보기와 크기를 확인하고 무전기(disk0, maps 폴더)에 씁니다. 육지, 호수, 국경은 Natural Earth, 좁은 지역의 도로, 강, 철도, 지명은 OpenStreetMap(© OpenStreetMap contributors, ODbL)에서 가져옵니다."
+
+#: MapsView
+msgid "Whole world"
+msgstr "전 세계"
+
+#: MapsView
+msgid "Zoom to the selection"
+msgstr "선택 영역으로 확대"
+
+#: MapsView
+msgid "Clear the selection"
+msgstr "선택 해제"
+
+#: MapsView
+msgid "Detail"
+msgstr "정밀도"
+
+#: MapsView
+msgid "Layers"
+msgstr "레이어"
+
+#: MapsView
+msgid "Preview (download and build)"
+msgstr "미리보기 (내려받아 만들기)"
+
+#: MapsView
+msgid "Estimated size"
+msgstr "예상 크기"
+
+#: MapsView
+msgid "Save as a file"
+msgstr "파일로 저장"
+
+#: MapsView
+msgid "Maps on the radio"
+msgstr "무전기의 지도"
+
+#: MapsView SharedDataView
+msgid "Read disk0"
+msgstr "disk0 읽기"
+
+#: MapsView
+msgid "Show"
+msgstr "보기"
+
+#: MonitorView
+msgid "The radio becomes a small screen of the PC: a virtual monitor of Windows (an extra screen, not a mirror) is sent to the app PC Monitor on the radio over the programming cable."
+msgstr "무전기가 PC의 작은 화면이 됩니다. Windows의 가상 모니터(복제가 아닌 추가 화면)를 프로그래밍 케이블로 무전기의 PC Monitor 앱에 보냅니다."
+
+#: MonitorView
+msgid "Screen capture needs Windows."
+msgstr "화면 캡처는 Windows에서만 됩니다."
+
+#: MonitorView
+msgid "Monitor"
+msgstr "모니터"
+
+#: MonitorView PcAudioView RemoteView
+msgid "Link"
+msgstr "연결 속도"
+
+#: MonitorView PcAudioView RemoteView
+msgid "Fast link: 921600 baud after the handshake (else 460800 / 230400 / 115200)"
+msgstr "고속 연결: 연결 후 921600 baud (아니면 460800 / 230400 / 115200)"
+
+#: MonitorView
+msgid "Picture"
+msgstr "화질"
+
+#: MonitorView
+msgid "Half resolution (about 4x faster, softer)"
+msgstr "절반 해상도 (약 4배 빠름, 흐림)"
+
+#: MonitorView
+msgid "12-bit colour (smaller)"
+msgstr "12비트 색 (더 작음)"
+
+#: MonitorView
+msgid "Max fps"
+msgstr "최대 fps"
+
+#: MonitorView
+msgid "Connect as a monitor"
+msgstr "모니터로 연결"
+
+#: MonitorView
+msgid "Stop transfer"
+msgstr "전송 중지"
+
+#: MonitorView
+msgid "Setup (once)"
+msgstr "설정 (한 번만)"
+
+#: PcAudioView
+msgid "The radio becomes a sound card of the PC: a Windows sound device is sent to the app PC Audio on the radio over the programming cable (the radio plays it, or sends it ON AIR), and the radio's receiver audio comes back to a playback device of the PC."
+msgstr "무전기가 PC의 사운드 카드가 됩니다. Windows 사운드 장치의 소리를 프로그래밍 케이블로 무전기의 PC Audio 앱에 보내고(무전기가 재생하거나 ON AIR로 송신), 무전기의 수신음은 PC의 재생 장치로 돌아옵니다."
+
+#: PcAudioView
+msgid "Sound devices need Windows."
+msgstr "사운드 장치는 Windows에서만 됩니다."
+
+#: PcAudioView
+msgid "Source"
+msgstr "입력"
+
+#: PcAudioView
+msgid "Quality"
+msgstr "품질"
+
+#: PcAudioView
+msgid "Radio audio to"
+msgstr "무전기 소리 출력"
+
+#: PcAudioView
+msgid "Gain"
+msgstr "음량"
+
+#: PcAudioView RemoteView
+msgid "The radio's CAT (FT-817) on TCP port"
+msgstr "무전기 CAT(FT-817)을 TCP 포트로"
+
+#: PcAudioView
+msgid "while live (remote transceiver programs, hamlib 127.0.0.1:port)"
+msgstr "연결 중 사용 (원격 무전기 프로그램, hamlib 127.0.0.1:포트)"
+
+#: PcAudioView
+msgid "Connect as a sound card"
+msgstr "사운드 카드로 연결"
+
+#: PcAudioView
+msgid "ON AIR"
+msgstr "ON AIR"
+
+#: PcAudioView
+msgid "FM on the radio's selected VFO (the radio must allow it: App Settings > PC Audio > PC may key ON AIR)"
+msgstr "무전기에서 선택한 VFO의 FM 송신 (무전기에서 허용해야 함: App Settings > PC Audio > PC may key ON AIR)"
+
+#: PcAudioView
+msgid "PC → radio"
+msgstr "PC → 무전기"
+
+#: PcAudioView
+msgid "Radio → PC"
+msgstr "무전기 → PC"
+
+#: PcAudioView
+msgid "Radio buffer"
+msgstr "무전기 버퍼"
+
+#: PcAudioView RemoteView
+msgid "Setup"
+msgstr "설정"
+
+#: PrefsView
+msgid "Restart the Manager"
+msgstr "매니저 다시 시작"
+
+#: PrefsView
+msgid "Reload the language files"
+msgstr "언어 파일 다시 읽기"
+
+#: PrefsView
+msgid "For translators: closes and opens the Manager, so a changed .po file is read again."
+msgstr "번역자용: 매니저를 닫았다가 열어 바뀐 .po 파일을 다시 읽습니다."
+
+#: PrefsView
+msgid "Open the language folder"
+msgstr "언어 폴더 열기"
+
+#: PrefsView
+msgid "Developer"
+msgstr "개발자"
+
+#: PrefsView
+msgid "Developer Mode"
+msgstr "개발자 모드"
+
+#: PrefsView
+msgid "Show emulator path settings and Radio emulator connect buttons. Stored in manager.json."
+msgstr "에뮬레이터 경로 설정과 에뮬레이터 연결 버튼을 보여 줍니다. manager.json에 저장됩니다."
+
+#: PrefsView
+msgid "Off by default. Turn on only when you need the RT-950 emulator from this PC."
+msgstr "기본은 꺼짐. 이 PC의 RT-950 에뮬레이터가 필요할 때만 켜세요."
+
+#: PrefsView
+msgid "SWPC 27-day HF forecast"
+msgstr "SWPC 27일 단파 예보"
+
+#: PrefsView
+msgid "While the Manager runs it downloads the NOAA SWPC 27-day outlook in the background and builds the HF forecast for your locator (User information). On connecting (Dock 10 or later) it is sent when the radio's copy is this many days old or more - connecting never downloads. The radio shows it in the status bar (a small Yagi for the active VFO; Setting > SWPC Scroll, default every 3 min) and in the HF Forecast app."
+msgstr "매니저가 실행되는 동안 NOAA SWPC의 27일 전망을 백그라운드로 내려받아 내 로케이터(내 정보) 기준 단파 예보를 만듭니다. 연결할 때(Dock 10 이상) 무전기의 예보가 여기 정한 일수보다 오래되었으면 보냅니다. 연결 때문에 내려받지는 않습니다. 무전기는 상태 표시줄(활성 VFO의 작은 야기 안테나, Setting > SWPC Scroll, 기본 3분마다)과 HF Forecast 앱에서 보여 줍니다."
+
+#: PrefsView
+msgid "Send every (days)"
+msgstr "보내는 간격 (일)"
+
+#: PrefsView
+msgid "Rebuild now"
+msgstr "지금 다시 만들기"
+
+#: PrefsView
+msgid "Provider, API key and model for the Assistant tab. The key stays on this PC only (assistant.cfg in the Manager folder of your user profile)."
+msgstr "어시스턴트 탭의 제공자, API 키, 모델입니다. 키는 이 PC에만 저장됩니다(사용자 프로필의 매니저 폴더에 있는 assistant.cfg)."
+
+#: PrefsView
+msgid "API key"
+msgstr "API 키"
+
+#: PrefsView
+msgid "Load models"
+msgstr "모델 불러오기"
+
+#: PrefsView
+msgid "Forget key"
+msgstr "키 지우기"
+
+#: PrefsView
+msgid "Emulator"
+msgstr "에뮬레이터"
+
+#: PrefsView
+msgid "Paths used when you press Emulator on the Radio tab. Stored in manager.json."
+msgstr "라디오 탭에서 에뮬레이터를 누를 때 쓰는 경로입니다. manager.json에 저장됩니다."
+
+#: PrefsView
+msgid "Choose..."
+msgstr "선택..."
+
+#: PrefsView
+msgid "Pick the .BTF the emulator starts with"
+msgstr "에뮬레이터가 시작할 .BTF를 고릅니다"
+
+#: PrefsView
+msgid "Newest Dock"
+msgstr "최신 Dock"
+
+#: PrefsView
+msgid "Always use the newest Dock firmware build"
+msgstr "항상 최신 Dock 펌웨어 빌드를 사용"
+
+#: PrefsView
+msgid "CLI..."
+msgstr "CLI..."
+
+#: PrefsView
+msgid "Pick Rt950Cli.exe (headless MCP)"
+msgstr "Rt950Cli.exe 선택 (창 없는 MCP)"
+
+#: PrefsView
+msgid "Auto"
+msgstr "자동"
+
+#: PrefsView
+msgid "Auto-discover under EmulatorCS"
+msgstr "EmulatorCS 아래에서 자동으로 찾기"
+
+#: PrefsView
+msgid "GUI..."
+msgstr "GUI..."
+
+#: PrefsView
+msgid "Pick Rt950Emu.exe (Emulator + GUI)"
+msgstr "Rt950Emu.exe 선택 (에뮬레이터 + GUI)"
+
+#: PrefsView
+msgid "Auto-discover under EmulatorCS\\Rt950Emu"
+msgstr "EmulatorCS\\Rt950Emu 아래에서 자동으로 찾기"
+
+#: PrefsView
+msgid "Apps catalogue"
+msgstr "앱 카탈로그"
+
+#: PrefsView
+msgid "Folder scanned for the Apps tab (.cpk under build/, and flat .cap/.cpk)."
+msgstr "앱 탭이 찾는 폴더입니다 (build/ 아래의 .cpk와 폴더의 .cap/.cpk)."
+
+#: PrefsView
+msgid "Apps..."
+msgstr "앱 폴더..."
+
+#: PrefsView
+msgid "Use the manager exe directory (default)"
+msgstr "매니저 실행 파일 폴더 사용 (기본)"
+
+#: QsoView
+msgid "Save the log and clear the radio…"
+msgstr "로그를 저장하고 무전기에서 지우기…"
+
+#: QsoView
+msgid "Read the log"
+msgstr "로그 읽기"
+
+#: QsoView
+msgid "Export ADIF…"
+msgstr "ADIF 내보내기…"
+
+#: QsoView
+msgid "Date"
+msgstr "날짜"
+
+#: QsoView RepeatersView
+msgid "Mode"
+msgstr "모드"
+
+#: QsoView UserInfoView
+msgid "Callsign"
+msgstr "호출부호"
+
+#: QsoView
+msgid "Grid"
+msgstr "그리드"
+
+#: QsoView
+msgid "Sent"
+msgstr "보냄"
+
+#: QsoView
+msgid "Rcvd"
+msgstr "받음"
+
+#: RecordingsView Maps
+msgid "disk0"
+msgstr "disk0"
+
+#: RecordingsView
+msgid "400 KB of flash for files (548 KB with Dock 9 or later): recordings, music, Game Boy ROMs for PeanutGB, Sat Track TLE (*.tle / *.txt — or use the Satellites page), data of your own apps. Apps read and write it with api->tmp_* (DISK0.md). .gb uploads are checked first (ROM-only cart type 0x00, valid header; no size cap beyond disk0 free space); MBC carts are refused. Voice recorder: hold EXIT on the main screen (needs the Voice Recorder service from the BasicApp); the Recordings app lists and plays them."
+msgstr "파일용 플래시 400 KB입니다(Dock 9 이상은 548 KB): 녹음, 음악, PeanutGB용 Game Boy ROM, Sat Track용 TLE(*.tle / *.txt, 또는 위성 페이지 사용), 직접 만든 앱의 데이터. 앱은 api->tmp_*로 읽고 씁니다(DISK0.md). .gb는 올리기 전에 검사합니다(카트리지 종류 0x00 ROM 전용, 올바른 헤더. 크기 제한은 disk0의 빈 공간뿐). MBC 카트리지는 거부됩니다. 음성 녹음: 메인 화면에서 EXIT를 길게 누르세요(BasicApp의 Voice Recorder 서비스 필요). Recordings 앱에서 목록을 보고 재생합니다."
+
+#: RecordingsView
+msgid "Save as WAV…"
+msgstr "WAV로 저장…"
+
+#: RecordingsView
+msgid "Save raw (.cecrec)…"
+msgstr "원본 저장 (.cecrec)…"
+
+#: RecordingsView
+msgid "Folder"
+msgstr "폴더"
+
+#: RecordingsView
+msgid "Upload files…"
+msgstr "파일 업로드…"
+
+#: RecordingsView
+msgid "new folder"
+msgstr "새 폴더"
+
+#: RecordingsView
+msgid "Create folder"
+msgstr "폴더 만들기"
+
+#: RecordingsView Recordings
+msgid "Delete folder"
+msgstr "폴더 삭제"
+
+#: RecordingsView
+msgid "Compress (LZ4)"
+msgstr "압축 (LZ4)"
+
+#: RecordingsView
+msgid "Store uploaded files compressed in chunks: saves space, apps read them as the original. Best for files an app loads once (ROMs); leave off for files read in many small pieces."
+msgstr "올리는 파일을 조각별로 압축해 저장합니다. 공간을 아끼고 앱은 원본처럼 읽습니다. 앱이 한 번에 읽는 파일(ROM)에 좋고, 작은 조각으로 자주 읽는 파일에는 끄세요."
+
+#: RecordingsView
+msgid "Import WAV / MP3 / .cecrec…"
+msgstr "WAV / MP3 / .cecrec 가져오기…"
+
+#: RecordingsView
+msgid "Bit rate"
+msgstr "비트 전송률"
+
+#: RecordingsView
+msgid "Normalize volume"
+msgstr "음량 평준화"
+
+#: RecordingsView
+msgid "Music"
+msgstr "음악"
+
+#: RecordingsView
+msgid "Recorded"
+msgstr "녹음 시각"
+
+#: RecordingsView
+msgid "Length"
+msgstr "길이"
+
+#: RecordingsView
+msgid "Size (read as)"
+msgstr "크기 (읽을 때)"
+
+#: RecordingsView
+msgid "Stored"
+msgstr "저장 크기"
+
+#: RecordingsView
+msgid "Type"
+msgstr "종류"
+
+#: RemoteView
+msgid "The radio as a remote transceiver: CEC Remote runs on the radio over the programming cable, and this Manager runs a web server - open its address on a PC or a smartphone in your network and you get a web transceiver (frequency, mode, VFOs, S-meter, band scope and waterfall, memories, the receiver audio and PTT)."
+msgstr "무전기를 원격 송수신기로 씁니다. 무전기에서 CEC Remote가 프로그래밍 케이블로 동작하고, 매니저가 웹 서버를 실행합니다. 같은 네트워크의 PC나 스마트폰에서 그 주소를 열면 웹 송수신기(주파수, 모드, VFO, S미터, 밴드 스코프와 워터폴, 메모리, 수신음, PTT)가 나옵니다."
+
+#: RemoteView
+msgid "Web server"
+msgstr "웹 서버"
+
+#: RemoteView
+msgid "HTTP port"
+msgstr "HTTP 포트"
+
+#: RemoteView
+msgid "HTTPS port"
+msgstr "HTTPS 포트"
+
+#: RemoteView
+msgid "Access code"
+msgstr "접속 코드"
+
+#: RemoteView
+msgid "none (open in the network)"
+msgstr "없음 (네트워크에 공개)"
+
+#: RemoteView
+msgid "the browser asks for it once"
+msgstr "브라우저가 한 번 묻습니다"
+
+#: RemoteView
+msgid "Transmit"
+msgstr "송신"
+
+#: RemoteView
+msgid "Allow TX from the web (PTT with the browser's microphone)"
+msgstr "웹에서 송신 허용 (브라우저의 마이크로 PTT)"
+
+#: RemoteView
+msgid "your call"
+msgstr "내 호출부호"
+
+#: RemoteView
+msgid "grid"
+msgstr "그리드"
+
+#: RemoteView
+msgid "decoded on this PC, sent by the radio; QSOs to remote_ft8.adi"
+msgstr "이 PC에서 디코딩하고 무전기가 송신합니다. QSO는 remote_ft8.adi에 저장"
+
+#: RemoteView
+msgid "Start the web transceiver"
+msgstr "웹 송수신기 시작"
+
+#: RemoteView
+msgid "Open in a browser"
+msgstr "브라우저에서 열기"
+
+#: RepeatersView
+msgid "Repeaters"
+msgstr "중계기"
+
+#: RepeatersView
+msgid "The Dock's repeater mode (Setting > Repeater Mode, or hold 0 on the main screen) sets the radio to a repeater from this list, nearest first when the position is known, and puts the old frequency back afterwards. With a position the 'Repeater Near' alert shows a repeater in range. RX = what the radio receives (the repeater's output), TX = what it transmits. Tones: 88.5 or D023."
+msgstr "Dock의 중계기 모드(Setting > Repeater Mode 또는 메인 화면에서 0을 길게)는 이 목록의 중계기로 무전기를 맞추고(위치를 알면 가까운 순) 나중에 원래 주파수로 돌려놓습니다. 위치를 알면 'Repeater Near' 알림이 범위 안의 중계기를 알려 줍니다. RX = 무전기가 수신하는 주파수(중계기의 출력), TX = 송신하는 주파수. 톤: 88.5 또는 D023."
+
+#: RepeatersView
+msgid "Lat"
+msgstr "위도"
+
+#: RepeatersView
+msgid "Lon"
+msgstr "경도"
+
+#: RepeatersView UserInfoView
+msgid "Note"
+msgstr "메모"
+
+#: RepeatersView
+msgid "Places"
+msgstr "장소"
+
+#: RepeatersView
+msgid "SOTA summits, POTA parks, clubs, repeater sites, events: map apps on the radio can show them, and the 'Places Near' alert tells you when you are within the radius. Kind: other, sota, pota, club, repeater, event."
+msgstr "SOTA 정상, POTA 공원, 클럽, 중계기 위치, 행사장: 무전기의 지도 앱이 보여 주고, 'Places Near' 알림이 반경 안에 들어오면 알려 줍니다. 종류: other, sota, pota, club, repeater, event."
+
+#: RepeatersView
+msgid "Kind"
+msgstr "종류"
+
+#: RepeatersView
+msgid "Radius m"
+msgstr "반경 m"
+
+#: RepeatersView
+msgid "Ref"
+msgstr "참조"
+
+#: RepeatersView
+msgid "No alert"
+msgstr "알림 안 함"
+
+#: RepeatersView
+msgid "Upload both to the radio (disk0)"
+msgstr "둘 다 무전기에 업로드 (disk0)"
+
+#: SettingsView
+msgid "As on the radio's menu. A choice is set on the radio at once; editors take the value with Set; items marked 'on the radio' open their screen there."
+msgstr "무전기 메뉴와 같습니다. 선택 항목은 바로 무전기에 설정되고, 입력 항목은 '설정'을 눌러야 적용됩니다. '무전기에서' 표시가 있는 항목은 무전기에서 화면이 열립니다."
+
+#: SettingsView
+msgid "Reload"
+msgstr "다시 불러오기"
+
+#: SettingsView Settings
+msgid "Open on the radio"
+msgstr "무전기에서 열기"
+
+#: SettingsView
+msgid "Set"
+msgstr "설정"
+
+#: SettingsView
+msgid "Settings the radio's menu does not have. Change them, then Write and save. The callsign and locator are on the 'My information' page; after a new cable speed connect again with that speed."
+msgstr "무전기 메뉴에 없는 설정입니다. 바꾼 뒤 '쓰고 저장'을 누르세요. 호출부호와 로케이터는 '내 정보' 페이지에 있습니다. 케이블 속도를 바꾼 뒤에는 그 속도로 다시 연결하세요."
+
+#: SettingsView VoiceView Channels
+msgid "Read"
+msgstr "읽기"
+
+#: SettingsView
+msgid "Write and save"
+msgstr "쓰고 저장"
+
+#: SettingsView Settings
+msgid "TX bands"
+msgstr "송신 밴드"
+
+#: SettingsView
+msgid "Green = the radio may transmit. Drag across a row to paint TX in; drag with the right button (or Shift, or Erase on) to cut it out; a click on a faint stripe takes that whole band. The country presets stay as they were - add one, then change it by hand. Apply sends at most 8 ranges."
+msgstr "초록색 = 무전기가 송신할 수 있는 구간. 줄을 끌면 송신 구간이 칠해지고, 오른쪽 버튼(또는 Shift, 또는 지우기 켬)으로 끌면 잘라냅니다. 흐린 줄무늬를 클릭하면 그 밴드 전체가 선택됩니다. 국가 프리셋을 추가한 뒤 손으로 고칠 수 있습니다. 적용은 최대 8개 구간을 보냅니다."
+
+#: SettingsView
+msgid "All TX"
+msgstr "전체 송신"
+
+#: SettingsView
+msgid "15-1400 MHz (the airband stays receive only)"
+msgstr "15-1400 MHz (항공 밴드는 수신만)"
+
+#: SettingsView
+msgid "Invert"
+msgstr "반전"
+
+#: SettingsView
+msgid "TX where it is not, none where it is"
+msgstr "송신 구간과 아닌 구간을 바꿉니다"
+
+#: SettingsView
+msgid "No TX"
+msgstr "송신 안 함"
+
+#: SettingsView
+msgid "Block TX everywhere"
+msgstr "모든 송신 차단"
+
+#: SettingsView
+msgid "Factory limits"
+msgstr "공장 기본 한계"
+
+#: SettingsView
+msgid "Nothing painted: the radio's own limits"
+msgstr "칠하지 않음: 무전기 자체의 한계"
+
+#: SettingsView SwList
+msgid "Erase"
+msgstr "지우기"
+
+#: SettingsView
+msgid "A drag cuts TX out (as the right button)"
+msgstr "끌어서 송신 구간을 잘라냅니다 (오른쪽 버튼과 같음)"
+
+#: SettingsView
+msgid "More than 8 ranges: the radio keeps 8 - join neighbours or erase some before Apply."
+msgstr "8개 구간을 넘었습니다. 무전기는 8개만 저장하므로, 적용하기 전에 이웃한 구간을 합치거나 지우세요."
+
+#: SettingsView
+msgid "Amateur bands of a country"
+msgstr "국가별 아마추어 밴드"
+
+#: SettingsView
+msgid "Add country"
+msgstr "국가 추가"
+
+#: SettingsView
+msgid "27 MHz CB 40CH"
+msgstr "27 MHz CB 40CH"
+
+#: SettingsView
+msgid "FRS / PMR / UHF CB"
+msgstr "FRS / PMR / UHF CB"
+
+#: SettingsView
+msgid "Add FRS"
+msgstr "FRS 추가"
+
+#: SettingsView
+msgid "from MHz"
+msgstr "시작 MHz"
+
+#: SettingsView
+msgid "to MHz"
+msgstr "끝 MHz"
+
+#: SettingsView
+msgid "Add range"
+msgstr "구간 추가"
+
+#: SettingsView
+msgid "Cut range"
+msgstr "구간 잘라내기"
+
+#: SettingsView Settings
+msgid "Apply"
+msgstr "적용"
+
+#: SharedDataView SharedData
+msgid "Shared data"
+msgstr "공유 데이터"
+
+#: SharedDataView
+msgid "Open on the store page"
+msgstr "스토어 페이지에서 열기"
+
+#: SharedDataView
+msgid "Data files RT-950 users shared on the App Store: FM station lists, satellite TLE sets and channels, shortwave schedules by region, maps made on the Maps page and more. Pick one and write it into your radio's disk0 - as a new file, or over the file you have (that one is backed up to the PC first). Every download is checked against the store's SHA-256; every write is checked by reading the whole file back."
+msgstr "RT-950 사용자들이 앱 스토어에 공유한 데이터 파일입니다: FM 방송국 목록, 위성 TLE와 채널, 지역별 단파 방송 시간표, 지도 페이지에서 만든 지도 등. 하나를 골라 내 무전기의 disk0에 새 파일로 쓰거나 기존 파일을 덮어쓰세요(기존 파일은 먼저 PC에 백업됩니다). 내려받은 파일은 스토어의 SHA-256으로, 쓴 파일은 전체를 다시 읽어 확인합니다."
+
+#: SharedDataView
+msgid "Search (title, region, satellite ...)"
+msgstr "검색 (제목, 지역, 위성 ...)"
+
+#: SharedDataView
+msgid "Region"
+msgstr "지역"
+
+#: SharedDataView
+msgid "disk0 file"
+msgstr "disk0 파일"
+
+#: SharedDataView
+msgid "Version"
+msgstr "버전"
+
+#: SharedDataView
+msgid "Uploader"
+msgstr "올린 사람"
+
+#: SharedDataView
+msgid "Updated"
+msgstr "갱신"
+
+#: SharedDataView
+msgid "Write into the radio's disk0"
+msgstr "무전기의 disk0에 쓰기"
+
+#: SharedDataView
+msgid "Add as a new file named"
+msgstr "새 파일로 추가, 이름"
+
+#: SharedDataView
+msgid "Free name"
+msgstr "빈 이름"
+
+#: SharedDataView
+msgid "A name not used on the radio yet (fmlist_2.db ...)"
+msgstr "무전기에 아직 없는 이름 (fmlist_2.db ...)"
+
+#: SharedDataView
+msgid "Overwrite"
+msgstr "덮어쓰기"
+
+#: SharedDataView
+msgid "the disk0 file to replace"
+msgstr "바꿀 disk0 파일"
+
+#: SharedDataView SharedData
+msgid "Write to disk0"
+msgstr "disk0에 쓰기"
+
+#: SharedDataView
+msgid "Open in FM stations"
+msgstr "FM 방송국에서 열기"
+
+#: SharedDataView
+msgid "Into the FM stations page: edit the stations and the programme guide there, then upload"
+msgstr "FM 방송국 페이지로 가져가 방송국과 편성표를 고친 뒤 업로드합니다"
+
+#: SharedDataView
+msgid "Save to PC…"
+msgstr "PC에 저장…"
+
+#: SharedDataView
+msgid "Open the backups folder"
+msgstr "백업 폴더 열기"
+
+#: SharedDataView
+msgid "Share a file"
+msgstr "파일 공유"
+
+#: SharedDataView
+msgid "Share a disk0 file of your radio (or a file on this PC) with other RT-950 users. The Manager zips it, shows the zip in a folder and opens the store's GitHub form already filled in: sign in to GitHub in your browser, drag the zip into the File field and submit. Nothing is uploaded by the Manager itself and no GitHub password or token is stored anywhere. The store checks the file and lists it a minute later."
+msgstr "무전기의 disk0 파일(또는 이 PC의 파일)을 다른 RT-950 사용자와 공유합니다. 매니저가 파일을 zip으로 묶어 폴더에 보여 주고, 내용이 채워진 스토어의 GitHub 양식을 엽니다. 브라우저에서 GitHub에 로그인해 zip을 File 칸에 끌어다 놓고 제출하세요. 매니저가 직접 올리는 것은 없으며 GitHub 비밀번호나 토큰도 저장하지 않습니다. 스토어가 파일을 검사해 약 1분 뒤 목록에 올립니다."
+
+#: SharedDataView
+msgid "a disk0 file (Read disk0 first)"
+msgstr "disk0 파일 (먼저 disk0 읽기)"
+
+#: SharedDataView
+msgid "Use this disk0 file"
+msgstr "이 disk0 파일 사용"
+
+#: SharedDataView
+msgid "Or a file on this PC…"
+msgstr "또는 이 PC의 파일…"
+
+#: SharedDataView
+msgid "e.g. London FM stations, Amateur satellites (FM), Europe shortwave A26"
+msgstr "예: 런던 FM 방송국, 아마추어 위성 (FM), 유럽 단파 A26"
+
+#: SharedDataView
+msgid "e.g. UK - London, Europe, Worldwide"
+msgstr "예: UK - London, Europe, Worldwide"
+
+#: SharedDataView
+msgid "Description"
+msgstr "설명"
+
+#: SharedDataView
+msgid "What is in it, where the data comes from, how up to date it is"
+msgstr "무엇이 들어 있는지, 출처, 언제 자료인지"
+
+#: SharedDataView
+msgid "disk0 name"
+msgstr "disk0 이름"
+
+#: SharedDataView
+msgid "empty = automatic"
+msgstr "비우면 자동"
+
+#: SwListView SwList
+msgid "Shortwave stations"
+msgstr "단파 방송국"
+
+#: SwListView
+msgid "Download the current EiBi broadcast schedule (eibispace.de) or open your own CSV, filter, pick the stations, and upload them. The radio's broadcast receiver lists them by frequency and time and shows them on its world map (the transmitter's coordinates where EiBi knows them, else a place inside its country); the Dock keeps the list LZ4 compressed on disk0 (swlist.db). Your list and picks are remembered on this PC."
+msgstr "최신 EiBi 방송 시간표(eibispace.de)를 내려받거나 CSV를 열고, 필터로 방송국을 골라 업로드하세요. 무전기의 방송 수신기가 주파수와 시간별로 보여 주고 세계 지도에 표시합니다(EiBi에 송신소 좌표가 있으면 그 위치, 없으면 해당 국가 안). Dock은 목록을 LZ4로 압축해 disk0(swlist.db)에 둡니다. 목록과 선택은 이 PC에 기억됩니다."
+
+#: SwListView
+msgid "Download latest (EiBi)"
+msgstr "최신 시간표 내려받기 (EiBi)"
+
+#: SwListView
+msgid "Open a CSV…"
+msgstr "CSV 열기…"
+
+#: SwListView
+msgid "Save picked as CSV…"
+msgstr "선택 항목을 CSV로 저장…"
+
+#: SwListView
+msgid "Save a template…"
+msgstr "서식 파일 저장…"
+
+#: SwListView
+msgid "station or kHz"
+msgstr "방송국 또는 kHz"
+
+#: SwListView
+msgid "Band"
+msgstr "밴드"
+
+#: SwListView
+msgid "from"
+msgstr "부터"
+
+#: SwListView
+msgid "Picked only"
+msgstr "선택한 것만"
+
+#: SwListView
+msgid "With a country only"
+msgstr "국가가 있는 것만"
+
+#: SwListView
+msgid "Only stations whose transmitter country is known (the radio app's map shows them)"
+msgstr "송신소의 국가를 아는 방송국만 (라디오 앱의 지도에 표시됨)"
+
+#: SwListView
+msgid "With coordinates only"
+msgstr "좌표가 있는 것만"
+
+#: SwListView
+msgid "Only stations whose transmitter coordinates are known (EiBi's site list, or lat / lon in your CSV). The others are placed inside their country, a little apart (~)"
+msgstr "송신소의 좌표를 아는 방송국만 (EiBi의 송신소 목록 또는 CSV의 위도 / 경도). 나머지는 해당 국가 안에 조금씩 떨어뜨려 놓습니다 (~)"
+
+#: SwListView
+msgid "Clear filter"
+msgstr "필터 해제"
+
+#: SwListView
+msgid "Select shown"
+msgstr "보이는 것 선택"
+
+#: SwListView
+msgid "Unselect shown"
+msgstr "보이는 것 해제"
+
+#: SwListView
+msgid "Select none"
+msgstr "선택 없음"
+
+#: SwListView
+msgid "Days"
+msgstr "요일"
+
+#: SwListView UserInfoView
+msgid "Station"
+msgstr "방송국"
+
+#: SwListView
+msgid "Place (~ approx.)"
+msgstr "위치 (~ 대략)"
+
+#: SwListView
+msgid "Upload picked to the radio"
+msgstr "선택 항목을 무전기에 업로드"
+
+#: SwListView
+msgid "Use the built-in list"
+msgstr "내장 목록 사용"
+
+#: SwListView
+msgid "CSV columns: {0}"
+msgstr "CSV 열: {0}"
+
+#: TleView About Tle
+msgid "Satellites"
+msgstr "위성"
+
+#: TleView
+msgid "Download a public TLE catalogue (or open a local .tle / .txt), pick satellites, and upload one file to disk0. Sat Track scans disk0 for *.tle / *.txt (Dock: sats.tle with up to 160 satellites, plus satinfo.db with their uplink / downlink / mode / beacon frequencies from SatNOGS). Popular FM birds used by Sat Track are pre-selected when you fetch."
+msgstr "공개 TLE 카탈로그를 내려받거나(또는 .tle / .txt 열기) 위성을 골라 파일 하나로 disk0에 올립니다. Sat Track은 disk0의 *.tle / *.txt를 찾습니다(Dock: sats.tle에 위성 최대 160개, satinfo.db에 SatNOGS의 업링크 / 다운링크 / 모드 / 비콘 주파수). 내려받으면 Sat Track이 쓰는 인기 FM 위성이 미리 선택됩니다."
+
+#: TleView
+msgid "Fetch catalogue"
+msgstr "카탈로그 가져오기"
+
+#: TleView
+msgid "Open .tle…"
+msgstr ".tle 열기…"
+
+#: TleView
+msgid "With frequencies (up / down / mode / beacon)"
+msgstr "주파수 포함 (업 / 다운 / 모드 / 비콘)"
+
+#: TleView
+msgid "Choose the satellites"
+msgstr "위성 고르기"
+
+#: TleView
+msgid "Tick the satellites you want on the radio. The upload replaces the radio's list by the ticked ones; they are remembered for next time."
+msgstr "무전기에 넣을 위성에 체크하세요. 올리면 무전기의 목록이 체크한 위성으로 바뀝니다. 체크한 것은 다음에도 기억합니다."
+
+#: TleView
+msgid "Search name, number, mode or frequency"
+msgstr "이름, 번호, 모드, 주파수 검색"
+
+#: TleView
+msgid "Only the ticked ones"
+msgstr "체크한 것만"
+
+#: TleView
+msgid "Popular FM"
+msgstr "인기 FM 위성"
+
+#: TleView
+msgid "Tick all shown"
+msgstr "보이는 것 모두 체크"
+
+#: TleView
+msgid "Untick all"
+msgstr "모두 체크 해제"
+
+#: TleView
+msgid "Your own list: 25544, SO-50, 43017 …"
+msgstr "내 목록: 25544, SO-50, 43017 …"
+
+#: TleView
+msgid "Tick this list"
+msgstr "이 목록 체크"
+
+#: TleView
+msgid "NORAD"
+msgstr "NORAD"
+
+#: TleView
+msgid "Radio channels (SatNOGS)"
+msgstr "통신 채널 (SatNOGS)"
+
+#: TleView
+msgid "disk0 file name"
+msgstr "disk0 파일 이름"
+
+#: TleView
+msgid "Upload to disk0"
+msgstr "disk0에 업로드"
+
+#: TleView
+msgid "Save .tle…"
+msgstr ".tle 저장…"
+
+#: UserInfoView
+msgid "Locator (grid square)"
+msgstr "로케이터 (그리드 스퀘어)"
+
+#: UserInfoView
+msgid "My exact position (saved in the radio with the rest: HamClock uses it when the GPS has no fix; Get: the locator from it)"
+msgstr "정확한 위치 (나머지와 함께 무전기에 저장: GPS가 잡히지 않을 때 HamClock이 사용. 가져오기: 이 좌표로 로케이터 계산)"
+
+#: UserInfoView
+msgid "Latitude 37.55"
+msgstr "위도 37.55"
+
+#: UserInfoView
+msgid "Longitude 126.98"
+msgstr "경도 126.98"
+
+#: UserInfoView
+msgid "Get"
+msgstr "가져오기"
+
+#: UserInfoView
+msgid "CQ zone"
+msgstr "CQ 존"
+
+#: UserInfoView
+msgid "ITU zone"
+msgstr "ITU 존"
+
+#: UserInfoView
+msgid "Operator"
+msgstr "운용자"
+
+#: UserInfoView
+msgid "Your name"
+msgstr "이름"
+
+#: UserInfoView
+msgid "City / QTH"
+msgstr "도시 / QTH"
+
+#: UserInfoView
+msgid "Licence class"
+msgstr "자격 등급"
+
+#: UserInfoView
+msgid "E-mail"
+msgstr "이메일"
+
+#: UserInfoView
+msgid "Also set the callsign and locator used by FT8 / FT4 (recommended)"
+msgstr "FT8 / FT4용 호출부호와 로케이터도 설정 (권장)"
+
+#: UserInfoView
+msgid "Save in the radio"
+msgstr "무전기에 저장"
+
+#: UserInfoView
+msgid "The radio's own clock and position (every app uses them, also without GPS)"
+msgstr "무전기 자체의 시계와 위치 (GPS가 없어도 모든 앱이 사용)"
+
+#: UserInfoView
+msgid "Set radio position now"
+msgstr "지금 무전기 위치 설정"
+
+#: UserInfoView
+msgid "Sends the latitude / longitude above (or the locator's centre) to the radio at once, without a restart. A GPS fix replaces it while the GPS has one."
+msgstr "위의 위도 / 경도(또는 로케이터의 중심)를 다시 시작하지 않고 바로 무전기에 보냅니다. GPS가 잡혀 있는 동안에는 GPS 위치를 씁니다."
+
+#: UserInfoView
+msgid "Your information is kept in a spare sector of the radio's flash memory that the original firmware never uses. New versions of this program and of the firmware can add more fields later; fields it does not know yet are kept when you save. The radio restarts after saving."
+msgstr "정보는 원래 펌웨어가 쓰지 않는 무전기 플래시의 빈 섹터에 저장됩니다. 나중에 프로그램과 펌웨어가 항목을 더 추가할 수 있으며, 아직 모르는 항목은 저장할 때 그대로 유지됩니다. 저장한 뒤 무전기가 다시 시작됩니다."
+
+#: VoiceView
+msgid "Languages in the radio"
+msgstr "무전기의 음성 언어"
+
+#: VoiceView
+msgid "Install a voice pack"
+msgstr "음성 팩 설치"
+
+#: VoiceView
+msgid "Included packs"
+msgstr "포함된 팩"
+
+#: VoiceView
+msgid "Pick a language that comes with the program (natural voices)"
+msgstr "프로그램에 들어 있는 언어를 고르세요 (자연스러운 음성)"
+
+#: VoiceView
+msgid "Open a voice pack (.cvp)…"
+msgstr "음성 팩 열기 (.cvp)…"
+
+#: VoiceView Channels FmStations FreqDb
+msgid "Replace"
+msgstr "바꾸기"
+
+#: VoiceView
+msgid "Install (backs up first)"
+msgstr "설치 (먼저 백업)"
+
+#: VoiceView
+msgid "Before every install the whole voice area (both languages, their names and whether each is the factory voice) is saved as a new backup - also when an older backup exists. The included packs (Japanese, Spanish, French, ... - natural neural voices) fit next to the factory English. Other packs are made below or with sdk/tools/mkvoice.py (docs/VOICE_PACK.md); sample packs are in CECDockerApp/languagepack."
+msgstr "설치할 때마다 음성 영역 전체(두 언어와 이름, 공장 음성 여부)를 새 백업으로 저장합니다. 이전 백업이 있어도 마찬가지입니다. 포함된 팩(일본어, 스페인어, 프랑스어 등 자연스러운 신경망 음성)은 공장 영어 음성과 함께 들어갑니다. 다른 팩은 아래에서 또는 sdk/tools/mkvoice.py로 만듭니다(docs/VOICE_PACK.md). 샘플 팩은 CECDockerApp/languagepack에 있습니다."
+
+#: VoiceView
+msgid "Make a voice pack (free voices)"
+msgstr "음성 팩 만들기 (무료 음성)"
+
+#: VoiceView
+msgid "Pick a speech engine and a language: the 60 prompts are filled in (number words, menu names - edit any of them). Windows voices work offline; Google TTS is a free online voice without an account (natural, one voice per language) - both built in, nothing else to install. The sound is converted for the radio (7937 Hz, its ADPCM) and saved as a .cvp, ready for Install above. Both languages share about 447 KB in the radio: a pack that does not fit next to the other language is not made - shorten the texts or raise Speed."
+msgstr "음성 엔진과 언어를 고르면 60개 문구가 채워집니다(숫자, 메뉴 이름. 모두 고칠 수 있음). Windows 음성은 오프라인으로 동작하고, Google TTS는 계정이 필요 없는 무료 온라인 음성입니다(자연스러움, 언어마다 음성 하나). 둘 다 내장되어 따로 설치할 것이 없습니다. 소리는 무전기용(7937 Hz, 전용 ADPCM)으로 바뀌어 .cvp로 저장되고, 위의 설치에서 바로 쓸 수 있습니다. 두 언어가 무전기에서 약 447 KB를 나눠 씁니다. 다른 언어와 함께 들어가지 않는 팩은 만들지 않으니, 문구를 줄이거나 속도를 올리세요."
+
+#: VoiceView
+msgid "Engine"
+msgstr "엔진"
+
+#: VoiceView Voice
+msgid "Voice"
+msgstr "음성"
+
+#: VoiceView
+msgid "Refresh voices"
+msgstr "음성 새로 고침"
+
+#: VoiceView
+msgid "Speed"
+msgstr "속도"
+
+#: VoiceView
+msgid "Prompt"
+msgstr "문구"
+
+#: VoiceView
+msgid "Text spoken"
+msgstr "읽을 내용"
+
+#: VoiceView
+msgid "Make the voice pack (.cvp)"
+msgstr "음성 팩 만들기 (.cvp)"
+
+#: VoiceView
+msgid "Backups"
+msgstr "백업"
+
+#: VoiceView
+msgid "Back up now"
+msgstr "지금 백업"
+
+#: VoiceView
+msgid "Add a backup file…"
+msgstr "백업 파일 추가…"
+
+#: VoiceView
+msgid "Open folder"
+msgstr "폴더 열기"
+
+#: VoiceView
+msgid "Restore the selected backup"
+msgstr "선택한 백업 복원"
+
+#. {0} = e.Exception.Message, {1} = log
+#: App
+msgid "Unexpected error: {0} (details: {1})"
+msgstr "예기치 않은 오류: {0} (자세한 내용: {1})"
+
+#: TxBandMap
+msgid "AIR - RX only"
+msgstr "항공 - 수신만"
+
+#. {0} = name, {1} = ex.Message
+#: FileService
+msgid "{0}: {1}"
+msgstr "{0}: {1}"
+
+#: FileService
+msgid "CEC backup"
+msgstr "CEC 백업"
+
+#: FileService
+msgid "Raw 4 MB image"
+msgstr "4 MB 원본 이미지"
+
+#: FileService
+msgid "CEC app / Dock package"
+msgstr "CEC 앱 / Dock 패키지"
+
+#: FileService
+msgid "Pictures"
+msgstr "그림"
+
+#: FileService
+msgid "PNG picture"
+msgstr "PNG 그림"
+
+#: FileService
+msgid "RT-950 channels"
+msgstr "RT-950 채널"
+
+#: FileService
+msgid "WAV audio"
+msgstr "WAV 소리"
+
+#: FileService
+msgid "WAV / MP3 audio"
+msgstr "WAV / MP3 소리"
+
+#: FileService
+msgid "CEC recording"
+msgstr "CEC 녹음"
+
+#: FileService
+msgid "Firmware or Dock release"
+msgstr "펌웨어 또는 Dock 릴리스"
+
+#: FileService Apps
+msgid "SSB patch"
+msgstr "SSB 패치"
+
+#: FileService
+msgid "WAV / MP3 / CEC recordings"
+msgstr "WAV / MP3 / CEC 녹음"
+
+#: FileService
+msgid "TLE / text"
+msgstr "TLE / 텍스트"
+
+#: FileService
+msgid "Executable"
+msgstr "실행 파일"
+
+#: FileService
+msgid "All files"
+msgstr "모든 파일"
+
+#: ScreenCapture
+msgid "  (main screen)"
+msgstr "  (주 화면)"
+
+#: Session MainView
+msgid "Not connected"
+msgstr "연결 안 됨"
+
+#: Session
+msgid "Connected - official firmware (channels only)"
+msgstr "연결됨 - 공식 펌웨어 (채널만)"
+
+#: Session
+msgid "Connecting"
+msgstr "연결하는 중"
+
+#: Session
+msgid "The cable is reserved for APRS (KISS TNC)"
+msgstr "케이블이 APRS(KISS TNC) 전용으로 설정되어 있습니다"
+
+#: Session
+msgid "The radio's APRS setting \"TNC Type\" is KISS(UART). With it the CEC Dock does not answer the Manager on the cable, so the radio looks like one with the official firmware.\n\nSet TNC Type to OFF now? The radio restarts; all other settings stay as they are."
+msgstr "무전기의 APRS 설정 \"TNC Type\"이 KISS(UART)입니다. 이 설정에서는 CEC Dock이 케이블로 매니저에 응답하지 않아 공식 펌웨어처럼 보입니다.\n\n지금 TNC Type을 OFF로 바꿀까요? 무전기가 다시 시작되고, 다른 설정은 그대로 유지됩니다."
+
+#: Session
+msgid "Set it to OFF"
+msgstr "OFF로 바꾸기"
+
+#: Session
+msgid "Setting TNC Type to OFF"
+msgstr "TNC Type을 OFF로 바꾸는 중"
+
+#: Session
+msgid "Reconnecting to the radio"
+msgstr "무전기에 다시 연결하는 중"
+
+#: Session
+msgid "the radio did not answer after the restart"
+msgstr "다시 시작한 뒤 무전기가 답하지 않습니다"
+
+#: Session
+msgid "the radio is not ready yet"
+msgstr "무전기가 아직 준비되지 않았습니다"
+
+#. {0} = e
+#: Session
+msgid ", clock set (was {0:+0.0;-0.0} s)"
+msgstr ", 시계 맞춤 (오차 {0:+0.0;-0.0}초)"
+
+#: Session
+msgid ", clock set"
+msgstr ", 시계 맞춤"
+
+#: Session
+msgid ", clock not set: "
+msgstr ", 시계를 맞추지 못함: "
+
+#. {0} = r.FirmwareText, {1} = clock
+#: Session
+msgid "Connected: {0}{1}"
+msgstr "연결됨: {0}{1}"
+
+#: Session
+msgid "Connected, but the radio did not answer the CEC extension - official firmware? Only channel programming is available."
+msgstr "연결되었지만 무전기가 CEC 확장에 답하지 않습니다. 공식 펌웨어인가요? 채널 프로그래밍만 쓸 수 있습니다."
+
+#: Session
+msgid "The radio restarted: its clock was set again from this PC."
+msgstr "무전기가 다시 시작되어, 이 PC의 시각으로 시계를 다시 맞췄습니다."
+
+#: Session
+msgid "The connection to the radio was lost (cable unplugged?)."
+msgstr "무전기와의 연결이 끊겼습니다 (케이블이 빠졌나요?)."
+
+#: Session
+msgid "Connected. The Manager is reading what is on the radio; the pages fill in when it is done."
+msgstr "연결되었습니다. 매니저가 무전기의 내용을 읽고 있으며, 끝나면 페이지가 채워집니다."
+
+#: Session Prefs
+msgid "Another operation is still running."
+msgstr "다른 작업이 아직 진행 중입니다."
+
+#. {0} = title
+#: Session
+msgid "{0}: cancelled"
+msgstr "{0}: 취소됨"
+
+#. {0} = title, {1} = ex.Message
+#: Session
+msgid "{0} failed: {1}"
+msgstr "{0} 실패: {1}"
+
+#. {0} = FormatSpan((p.Total - p.Done) / _ema)
+#: Session
+msgid "  about {0} left"
+msgstr "  약 {0} 남음"
+
+#. {0} = Math.Max(1, (int)sec)
+#: Session
+msgid "{0} s"
+msgstr "{0}초"
+
+#. {0} = (int)(sec / 60), {1} = (int)(sec % 60)
+#: Session
+msgid "{0} min {1} s"
+msgstr "{0}분 {1}초"
+
+#. {0} = (Default ? "★ " : ""), {1} = Name
+#: SoundDevices
+msgid "{0}{1}  —  what it plays"
+msgstr "{0}{1}  —  재생되는 소리"
+
+#. {0} = (Default ? "★ " : ""), {1} = Name
+#: SoundDevices
+msgid "{0}{1}  —  input"
+msgstr "{0}{1}  —  입력"
+
+#: SoundDevices
+msgid "PC Audio capture"
+msgstr "PC Audio 캡처"
+
+#: SoundDevices
+msgid "PC Audio render"
+msgstr "PC Audio 재생"
+
+#: SwpcService
+msgid "No forecast yet."
+msgstr "아직 예보가 없습니다."
+
+#. {0} = i.Built, {1} = i.Grid, {2} = i.Days, {3} = i.Day0
+#: SwpcService
+msgid "Forecast built {0:yyyy-MM-dd HH:mm} UTC for {1}, {2} days from {3:MMM dd}."
+msgstr "예보 생성 {0:yyyy-MM-dd HH:mm} UTC, {1} 기준, {3:MM-dd}부터 {2}일."
+
+#: SwpcService
+msgid "Set your locator in User information to build the SWPC forecast."
+msgstr "SWPC 예보를 만들려면 내 정보에 로케이터를 입력하세요."
+
+#: SwpcService
+msgid "The SWPC outlook could not be read."
+msgstr "SWPC 전망을 읽지 못했습니다."
+
+#: SwpcService
+msgid "SWPC outlook: no internet ("
+msgstr "SWPC 전망: 인터넷 연결 없음 ("
+
+#: About
+msgid "About & help"
+msgstr "정보 & 도움말"
+
+#: About
+msgid "RT950 Manager"
+msgstr "RT950 Manager"
+
+#. {0} = Channel.Count, {1} = Channel.Zones, {2} = Channel.ZoneSize, {3} = ZoneNames.Len
+#: About
+msgid "{0} ({1} zones of {2}); names of 12 characters, zone names of {3}"
+msgstr "{0} ({2}채널짜리 존 {1}개), 채널 이름 12자, 존 이름 {3}자"
+
+#: About
+msgid "disk0 (all files together)"
+msgstr "disk0 (모든 파일 합계)"
+
+#. {0} = TempFs.Size / 1024, {1} = TempFs.MainSectors * 4
+#: About
+msgid "{0} KB; {1} KB with a Dock before version 9"
+msgstr "{0} KB, 버전 9 이전 Dock은 {1} KB"
+
+#: About Backup
+msgid "Apps and skins"
+msgstr "앱과 스킨"
+
+#: About
+msgid "1052 KB together"
+msgstr "합계 1052 KB"
+
+#. {0} = Cec.Core.Sat.Tle.MaxSatsDock
+#: About
+msgid "{0} (with their frequencies)"
+msgstr "{0} (주파수 포함)"
+
+#: About
+msgid "Airports"
+msgstr "공항"
+
+#: About
+msgid "65535, in practice what fits in 330 KB of disk0 (compressed)"
+msgstr "65535, 실제로는 disk0의 330 KB(압축)에 들어가는 만큼"
+
+#. {0} = FmList.MaxStations, {1} = FmPrograms.MaxPrograms
+#: About
+msgid "{0}, and {1} programmes"
+msgstr "{0}, 방송 프로그램 {1}개"
+
+#. {0} = FreqDb.MaxRec, {1} = FreqDb.MaxCat
+#: About
+msgid "{0} frequencies in {1} categories"
+msgstr "주파수 {0}개, 분류 {1}개"
+
+#: About SwList
+msgid "Shortwave station list"
+msgstr "단파 방송국 목록"
+
+#: About
+msgid "128 KB"
+msgstr "128 KB"
+
+#: About
+msgid "Waypoints"
+msgstr "웨이포인트"
+
+#: About
+msgid "FT8 / FT4 log"
+msgstr "FT8 / FT4 로그"
+
+#. {0} = 0xF000 / 32
+#. {0} = list.Count
+#: About Qso
+msgid "{0} contacts"
+msgstr "교신 {0}건"
+
+#. {0} = CwMessages.MaxText
+#: About
+msgid "{0} characters each"
+msgstr "하나에 {0}자"
+
+#: About
+msgid "CONNECTING\nPlug the programming cable into the radio and the PC, choose its serial port and press Connect. Bluetooth works too: pair the radio, choose its serial (SPP) port. The cable speed is 115200 unless you changed it in the radio settings; this program switches the radio to 115200 by itself when it has to program.\n\n"
+msgstr "연결하기\n프로그래밍 케이블을 무전기와 PC에 꽂고 시리얼 포트를 고른 뒤 연결을 누르세요. 블루투스도 됩니다: 무전기를 페어링하고 시리얼(SPP) 포트를 고르세요. 무전기 설정에서 바꾸지 않았다면 케이블 속도는 115200입니다. 프로그래밍할 때는 프로그램이 무전기를 스스로 115200으로 바꿉니다.\n\n"
+
+#: About
+msgid "BACKUP FIRST\nBackup & Restore reads the radio's 4 MB flash (quick: about 2 minutes, whole chip: about 7 minutes) into one .cecbak file. Keep a copy before you write channels, apps or pictures. A restore never touches the factory calibration (TX power, squelch, battery) - no program can lose it by accident.\n\n"
+msgstr "먼저 백업하세요\n백업 & 복원은 무전기의 4 MB 플래시를 .cecbak 파일 하나로 읽습니다(빠른 백업: 약 2분, 칩 전체: 약 7분). 채널, 앱, 그림을 쓰기 전에 사본을 보관하세요. 복원은 공장 보정값(송신 출력, 스켈치, 배터리)을 절대 건드리지 않으므로 실수로 잃을 일이 없습니다.\n\n"
+
+#: About
+msgid "OTHER PROGRAMS\nFor WSJT-X, flrig or logging software use 8 data bits, handshake none, PTT method CAT. hamlib accepts at most 38400 baud - set that in Radio settings first. Close this program (or disconnect) while another program uses the port.\n\n"
+msgstr "다른 프로그램\nWSJT-X, flrig, 로깅 프로그램은 8 데이터 비트, 핸드셰이크 없음, PTT 방식 CAT으로 설정하세요. hamlib은 최대 38400 baud이므로 먼저 무전기 설정에서 바꾸세요. 다른 프로그램이 포트를 쓰는 동안에는 이 프로그램을 닫거나 연결을 끊으세요.\n\n"
+
+#: About
+msgid "OFFICIAL FIRMWARE\nWith the original firmware only the memory channels can be read and written. Everything else needs the CECRT950ProNew firmware."
+msgstr "공식 펌웨어\n원래 펌웨어에서는 메모리 채널만 읽고 쓸 수 있습니다. 나머지 기능은 CECRT950ProNew 펌웨어가 필요합니다."
+
+#: Airband
+msgid "Airband"
+msgstr "항공 무선"
+
+#: Airband
+msgid "World airports and their frequencies for the Airband Receiver app"
+msgstr "Airband Receiver 앱을 위한 전 세계 공항과 주파수"
+
+#: Airband
+msgid "No detail map (the built-in world map only)"
+msgstr "상세 지도 없음 (내장 세계 지도만)"
+
+#: Airband
+msgid "Detail map 1:50m (Natural Earth)"
+msgstr "상세 지도 1:50m (Natural Earth)"
+
+#: Airband
+msgid "Detail map 1:10m (Natural Earth, finest)"
+msgstr "상세 지도 1:10m (Natural Earth, 가장 정밀)"
+
+#: Airband
+msgid "No airport data yet: press Download."
+msgstr "공항 데이터가 없습니다. 내려받기를 누르세요."
+
+#: Airband
+msgid "Read disk0 to see the Airband files on the radio."
+msgstr "무전기의 Airband 파일을 보려면 disk0을 읽으세요."
+
+#: Airband
+msgid "Reading the airport data"
+msgstr "공항 데이터를 읽는 중"
+
+#. {0} = when, {1} = all.Count, {2} = _all.Count, {3} = _all.Sum(a => a.Freqs.Count)
+#: Airband
+msgid "OurAirports, downloaded {0:yyyy-MM-dd HH:mm}: {1:N0} airports, {2:N0} of them with airband frequencies ({3:N0} frequencies, 118-137 / 225-400 MHz)."
+msgstr "OurAirports, {0:yyyy-MM-dd HH:mm} 내려받음: 공항 {1:N0}곳, 그중 항공 주파수가 있는 곳 {2:N0}곳 (주파수 {3:N0}개, 118-137 / 225-400 MHz)."
+
+#: Airband
+msgid "No own airports yet."
+msgstr "아직 내 공항이 없습니다."
+
+#. {0} = _mine.Count
+#: Airband
+msgid "{0} own airports: they replace those of the download and stay when you download again."
+msgstr "내 공항 {0}개: 내려받은 공항 대신 쓰이고, 다시 내려받아도 남습니다."
+
+#: Airband
+msgid "Small"
+msgstr "소형"
+
+#: Airband
+msgid "Type the code of the airport (ICAO, for example EGGD)."
+msgstr "공항 코드를 입력하세요 (ICAO, 예: EGGD)."
+
+#. {0} = id
+#: Airband
+msgid "{0} is not in the download: fill in the name, the position and the frequencies."
+msgstr "{0}은(는) 내려받은 목록에 없습니다. 이름, 위치, 주파수를 채우세요."
+
+#: Airband
+msgid "The code and the position (latitude, longitude in degrees) are needed."
+msgstr "코드와 위치(위도, 경도, 도 단위)가 필요합니다."
+
+#: Airband
+msgid "Not a frequency line (example: TWR 118.300 Tower; 118-137 or 225-400 MHz). Line "
+msgstr "주파수 줄이 아닙니다 (예: TWR 118.300 Tower, 118-137 또는 225-400 MHz). 줄 "
+
+#: Airband
+msgid "Enter at least one frequency."
+msgstr "주파수를 하나 이상 입력하세요."
+
+#. {0} = id
+#: Airband
+msgid "{0} saved. Upload to bring it to the radio."
+msgstr "{0} 저장했습니다. 올려야 무전기에 들어갑니다."
+
+#. {0} = id
+#: Airband
+msgid "Drop your version of {0} and use the one of OurAirports again?"
+msgstr "{0}의 내 수정본을 버리고 OurAirports 것을 다시 쓸까요?"
+
+#. {0} = id
+#: Airband
+msgid "Delete your airport {0}?"
+msgstr "내 공항 {0}을(를) 지울까요?"
+
+#: Airband
+msgid "Saving failed: "
+msgstr "저장 실패: "
+
+#: Airband
+msgid "Import airports (CSV)"
+msgstr "공항 가져오기 (CSV)"
+
+#. {0} = l.Count
+#: Airband
+msgid "{0} airports imported"
+msgstr "공항 {0}개를 가져왔습니다"
+
+#. {0} = bad.Count
+#: Airband
+msgid "{0} lines left out:"
+msgstr "제외한 줄 {0}개:"
+
+#: Airband
+msgid "No airports selected."
+msgstr "선택한 공항이 없습니다."
+
+#: Airband
+msgid "Export airports (CSV)"
+msgstr "공항 내보내기 (CSV)"
+
+#. {0} = l.Count, {1} = n
+#: Airband
+msgid "{0} airports saved as {1}"
+msgstr "공항 {0}개를 {1}(으)로 저장했습니다"
+
+#: Airband
+msgid "Downloading the world's airports (OurAirports)"
+msgstr "전 세계 공항을 내려받는 중 (OurAirports)"
+
+#: Airband
+msgid "Reading ..."
+msgstr "읽는 중 ..."
+
+#: Airband
+msgid "Airport data downloaded"
+msgstr "공항 데이터를 내려받았습니다"
+
+#: Airband
+msgid "No airport passes these filters."
+msgstr "필터에 맞는 공항이 없습니다."
+
+#. {0} = free / 1024
+#: Airband
+msgid "  ·  disk0 has {0} KB for it: too big, narrow the filters"
+msgstr "  ·  disk0에서 쓸 수 있는 공간 {0} KB: 너무 큽니다, 필터를 좁히세요"
+
+#. {0} = free / 1024
+#: Airband
+msgid "  ·  disk0: {0} KB available"
+msgstr "  ·  disk0: {0} KB 사용 가능"
+
+#. {0} = _sel.Count, {1} = large, {2} = med, {3} = sm, {4} = nf, {5} = stored / 1024 + 1, {6} = fit
+#: Airband
+msgid "{0:N0} airports ({1} large, {2} medium, {3} small), {4:N0} frequencies  ·  airports.db {5} KB on disk0 (compressed){6}"
+msgstr "공항 {0:N0}곳 (대형 {1}, 중형 {2}, 소형 {3}), 주파수 {4:N0}개  ·  disk0에서 airports.db {5} KB (압축){6}"
+
+#: Airband
+msgid "  ·  more than disk0 can hold"
+msgstr "  ·  disk0 용량 초과"
+
+#: Airband
+msgid "The app draws its built-in world map (1:110m)."
+msgstr "앱은 내장 세계 지도(1:110m)를 그립니다."
+
+#. {0} = b.Lat0, {1} = b.Lat1, {2} = b.Lon0, {3} = b.Lon1, {4} = w, {5} = h, {6} = MapBudget
+#: Airband
+msgid "Area {0:0.0}..{1:0.0}° N, {2:0.0}..{3:0.0}° E ({4:0}° x {5:0}°), up to {6} KB."
+msgstr "영역 북위 {0:0.0}..{1:0.0}°, 동경 {2:0.0}..{3:0.0}° ({4:0}° x {5:0}°), 최대 {6} KB."
+
+#: Airband
+msgid "  A large area: the coasts get simplified to fit; pick fewer countries for a sharper map."
+msgstr "  넓은 영역은 크기에 맞춰 해안선이 단순해집니다. 더 선명한 지도를 원하면 국가를 줄이세요."
+
+#. {0} = lv.Name
+#: Airband
+msgid "Building the {0} map ..."
+msgstr "{0} 지도를 만드는 중 ..."
+
+#: Airband Apps Backup BootImage Maps Qso Recordings SharedData SwList Tle UserInfo
+msgid "Connect to a radio with the CEC firmware first."
+msgstr "먼저 CEC 펌웨어가 있는 무전기에 연결하세요."
+
+#: Airband
+msgid "Preparing the map"
+msgstr "지도 준비 중"
+
+#: Airband Recordings Tle
+msgid "disk0 full"
+msgstr "disk0이 가득 참"
+
+#. {0} = need / 1024, {1} = free / 1024
+#: Airband
+msgid "Need {0} KB, disk0 has {1} KB for it.\nNarrow the filters, pick a smaller map, or free disk0 (Recordings)."
+msgstr "{0} KB가 필요하지만 disk0에는 {1} KB가 있습니다.\n필터를 좁히거나, 더 작은 지도를 고르거나, disk0을 비우세요 (disk0 페이지)."
+
+#. {0} = _sel.Count, {1} = files[0].Payload.Length / 1024 + 1
+#: Airband
+msgid "{0:N0} airports ({1} KB)"
+msgstr "공항 {0:N0}곳 ({1} KB)"
+
+#. {0} = AirMap.Levels[MapLevel == 1 ? 1 : 2].Name, {1} = files[1].Payload.Length / 1024 + 1
+#: Airband
+msgid " and the {0} map ({1} KB)"
+msgstr ", {0} 지도 ({1} KB)"
+
+#. {0} = what, {1} = (old.Count > 0 ? L.T("\nThe Airband files on the radio ar...
+#. {0} = what, {1} = rep
+#: Airband Recordings
+msgid "Write {0} to disk0?{1}\nThe radio restarts afterwards."
+msgstr "{0} - disk0에 쓸까요?{1}\n끝나면 무전기가 다시 시작됩니다."
+
+#: Airband
+msgid "\nThe Airband files on the radio are replaced."
+msgstr "\n무전기의 Airband 파일을 바꿉니다."
+
+#: Airband CwMessages FmStations FreqDb Recordings Repeaters SwList Tle
+msgid "Upload"
+msgstr "업로드"
+
+#: Airband
+msgid "Writing the Airband data to disk0"
+msgstr "Airband 데이터를 disk0에 쓰는 중"
+
+#. {0} = what
+#: Airband
+msgid "Airband data uploaded: {0}"
+msgstr "Airband 데이터를 업로드했습니다: {0}"
+
+#: Airband Recordings SharedData Tle
+msgid "Reading disk0"
+msgstr "disk0을 읽는 중"
+
+#: Airband
+msgid "airports.db: not on the radio (the app uses its 160 built-in airports)"
+msgstr "airports.db: 무전기에 없음 (앱이 내장 공항 160곳을 사용)"
+
+#. {0} = a.Size / 1024 + 1, {1} = a.Utc
+#: Airband
+msgid "airports.db: {0} KB, {1:yyyy-MM-dd}"
+msgstr "airports.db: {0} KB, {1:yyyy-MM-dd}"
+
+#: Airband
+msgid "airmap.db: none"
+msgstr "airmap.db: 없음"
+
+#. {0} = m.Size / 1024 + 1
+#: Airband
+msgid "airmap.db: {0} KB"
+msgstr "airmap.db: {0} KB"
+
+#. {0} = l!.FreeBytes / 1024
+#: Airband
+msgid "disk0: {0} KB free"
+msgstr "disk0: {0} KB 비어 있음"
+
+#: Airband
+msgid "No Airband files on the radio."
+msgstr "무전기에 Airband 파일이 없습니다."
+
+#: Airband
+msgid "Delete airports.db / airmap.db from disk0?\nThe app goes back to its built-in airports. The radio restarts afterwards."
+msgstr "disk0에서 airports.db / airmap.db를 삭제할까요?\n앱은 내장 공항으로 돌아갑니다. 끝나면 무전기가 다시 시작됩니다."
+
+#: Airband Apps Recordings Tle
+msgid "Deleting"
+msgstr "삭제하는 중"
+
+#: Airband
+msgid "Save airports.db"
+msgstr "airports.db 저장"
+
+#: Airband
+msgid "Save airmap.db"
+msgstr "airmap.db 저장"
+
+#. {0} = n
+#. {0} = pn
+#: Airband BootImage Channels CwMessages FmStations FreqDb Maps Qso Recordings Repeaters SharedData SwList Tle
+msgid "Saved {0}"
+msgstr "{0} 저장됨"
+
+#: Apps
+msgid "  ·  NEW"
+msgstr "  ·  새 앱"
+
+#. {0} = (App.RawSize + 1023) / 1024
+#: Apps
+msgid "  ·  packed (unpacks to {0} KB)"
+msgstr "  ·  압축됨 (풀면 {0} KB)"
+
+#: Apps
+msgid "today"
+msgstr "오늘"
+
+#: Apps
+msgid "yesterday"
+msgstr "어제"
+
+#. {0} = (int)d
+#: Apps
+msgid "{0} days ago"
+msgstr "{0}일 전"
+
+#. {0} = R.App?.Version, {1} = Newer.App.Version
+#: Apps
+msgid "Update: {0} → {1}"
+msgstr "업데이트: {0} → {1}"
+
+#. {0} = s.Version
+#: Apps
+msgid "What is new in {0}:"
+msgstr "{0}에서 달라진 점:"
+
+#: Apps
+msgid "A newer version is on this PC."
+msgstr "이 PC에 더 새 버전이 있습니다."
+
+#: Apps
+msgid "● menu shortcut"
+msgstr "● 메뉴 바로가기"
+
+#: Apps
+msgid "● ACTIVE"
+msgstr "● 사용 중"
+
+#: Apps
+msgid "● running"
+msgstr "● 실행 중"
+
+#: Apps
+msgid "Read the radio to see the installed apps."
+msgstr "설치된 앱을 보려면 무전기를 읽으세요."
+
+#. {0} = _store.Count
+#: Apps
+msgid "The online App Store: {0} apps shared by hams. Select and Install: the package is downloaded (checked against the store's checksum) and installed. New apps appear here as they are uploaded."
+msgstr "온라인 앱 스토어: 햄들이 공유한 앱 {0}개. 선택하고 설치를 누르면 패키지를 내려받아(스토어의 체크섬으로 확인) 설치합니다. 새 앱은 올라오는 대로 여기에 나타납니다."
+
+#: Apps
+msgid "Apps on this PC. All A–Z · Category groups by package categories (multi-tag apps appear in each) · Time newest first. Filter and Find narrow the list. Select (Ctrl / Shift, Ctrl+A) and Install, or right-click → Install."
+msgstr "이 PC의 앱입니다. 전체: 이름순 · 분류: 패키지 분류별(분류가 여럿이면 각각에 표시) · 시간: 최신순. 필터와 찾기로 목록을 좁히세요. 선택(Ctrl / Shift, Ctrl+A)하고 설치하거나, 오른쪽 클릭 → 설치."
+
+#: Apps
+msgid "Loading the App Store …"
+msgstr "앱 스토어를 불러오는 중 …"
+
+#. {0} = i, {1} = n
+#: Apps
+msgid "Loading the App Store … {0} / {1}"
+msgstr "앱 스토어를 불러오는 중 … {0} / {1}"
+
+#. {0} = ex.Message
+#: Apps
+msgid "The App Store could not be reached ({0}). Check the internet connection, then press refresh."
+msgstr "앱 스토어에 연결하지 못했습니다 ({0}). 인터넷 연결을 확인한 뒤 새로 고침을 누르세요."
+
+#: Apps
+msgid "All categories"
+msgstr "모든 분류"
+
+#: Apps
+msgid "Install, remove and manage apps, skins and audio filters"
+msgstr "앱, 스킨, 오디오 필터를 설치, 제거, 관리합니다"
+
+#: Apps
+msgid "Installed apps, the main menu and the SSB patch"
+msgstr "설치된 앱, 메인 메뉴, SSB 패치"
+
+#: Apps
+msgid "Main screen (skin) and the SSB patch"
+msgstr "메인 화면(스킨)과 SSB 패치"
+
+#: Apps
+msgid "Checking the main screen and the radio apps failed: "
+msgstr "메인 화면과 라디오 앱을 확인하지 못했습니다: "
+
+#: Apps
+msgid "Reading the installed apps"
+msgstr "설치된 앱을 읽는 중"
+
+#: Apps
+msgid "Installed apps"
+msgstr "설치된 앱"
+
+#: Apps
+msgid "Main menu"
+msgstr "메인 메뉴"
+
+#: Apps
+msgid "The Manager is getting the installed apps from the radio. Apps it has seen before come from its cache, so later reads are quick."
+msgstr "매니저가 무전기에서 설치된 앱을 읽고 있습니다. 전에 본 앱은 캐시에서 가져오므로 다음부터는 빠릅니다."
+
+#: Apps
+msgid "Getting the information of the installed apps from the radio ..."
+msgstr "무전기에서 설치된 앱의 정보를 가져오는 중 ..."
+
+#: Apps Main
+msgid "Ready"
+msgstr "준비됨"
+
+#: Apps
+msgid "main screen"
+msgstr "메인 화면"
+
+#: Apps
+msgid "radio receiver"
+msgstr "라디오 수신기"
+
+#: Apps
+msgid "voice recorder"
+msgstr "음성 녹음기"
+
+#: Apps
+msgid "SSB patch (SSB and CW modes of the receiver)"
+msgstr "SSB 패치 (수신기의 SSB와 CW 모드)"
+
+#. {0} = x.App.Name, {1} = x.App.Version
+#: Apps
+msgid "{0} {1} (newer)"
+msgstr "{0} {1} (새 버전)"
+
+#: Apps
+msgid "This radio runs the Dock firmware: its main screen and broadcast receiver come from the default skin pack (Basic Skin)."
+msgstr "이 무전기는 Dock 펌웨어입니다. 메인 화면과 방송 수신기는 기본 스킨 팩(Basic Skin)에 들어 있습니다."
+
+#: Apps
+msgid "This radio runs the compact firmware: its main screen and radio receiver are apps."
+msgstr "이 무전기는 컴팩트 펌웨어입니다. 메인 화면과 라디오 수신기가 앱입니다."
+
+#: Apps
+msgid "The BasicApp adds what the firmware itself does not contain."
+msgstr "BasicApp은 펌웨어에 들어 있지 않은 것을 추가합니다."
+
+#: Apps
+msgid "default skin pack (main screen + radio)"
+msgstr "기본 스킨 팩 (메인 화면 + 라디오)"
+
+#: Apps
+msgid "\nMissing or older on this radio: "
+msgstr "\n이 무전기에 없거나 오래된 것: "
+
+#: Apps
+msgid ".\nInstall now? One button; the radio restarts a few times."
+msgstr ".\n지금 설치할까요? 버튼 한 번이면 되며, 무전기가 몇 번 다시 시작됩니다."
+
+#: Apps Voice
+msgid "Install"
+msgstr "설치"
+
+#: Apps
+msgid "Vector map: could not read ("
+msgstr "벡터 지도: 읽지 못함 ("
+
+#: Apps
+msgid "Standard fonts (header): "
+msgstr "기본 글꼴 (헤더): "
+
+#: Apps
+msgid "Standard fonts: in the radio (header and end checked; the button compares all 28 KB)"
+msgstr "기본 글꼴: 무전기에 있음 (헤더와 끝 확인, 버튼을 누르면 28 KB 전체 비교)"
+
+#: Apps
+msgid "Standard fonts: the end does not match - damaged, they are written again"
+msgstr "기본 글꼴: 끝부분이 다릅니다 - 손상되어 다시 씁니다"
+
+#: Apps
+msgid "Standard fonts: could not read ("
+msgstr "기본 글꼴: 읽지 못함 ("
+
+#: Apps
+msgid "Connect a radio with the Dock firmware first."
+msgstr "먼저 Dock 펌웨어가 있는 무전기를 연결하세요."
+
+#: Apps
+msgid "Checking the standard fonts"
+msgstr "기본 글꼴을 확인하는 중"
+
+#: Apps
+msgid "Standard fonts"
+msgstr "기본 글꼴"
+
+#: Apps
+msgid "\nWrite the Manager's standard fonts (28 KB at SPI 0x038000) now? The radio restarts."
+msgstr "\n매니저의 기본 글꼴(SPI 0x038000, 28 KB)을 지금 쓸까요? 무전기가 다시 시작됩니다."
+
+#: Apps Backup Channels Maps SharedData
+msgid "Write"
+msgstr "쓰기"
+
+#: Apps
+msgid "Writing the standard fonts"
+msgstr "기본 글꼴을 쓰는 중"
+
+#: Apps
+msgid "Standard fonts written."
+msgstr "기본 글꼴을 썼습니다."
+
+#: Apps
+msgid "After writing: "
+msgstr "쓴 뒤: "
+
+#: Apps
+msgid "Standard fonts: could not read back ("
+msgstr "기본 글꼴: 다시 읽지 못함 ("
+
+#: Apps
+msgid "the SSB patch"
+msgstr "SSB 패치"
+
+#: Apps
+msgid "the vector map"
+msgstr "벡터 지도"
+
+#: Apps
+msgid "the standard fonts"
+msgstr "기본 글꼴"
+
+#: Apps
+msgid "the SWPC forecast"
+msgstr "SWPC 예보"
+
+#: Apps
+msgid " and "
+msgstr ", "
+
+#: Apps
+msgid "Writing "
+msgstr "쓰는 중: "
+
+#: Apps
+msgid " written."
+msgstr " 쓰기 완료."
+
+#: Apps
+msgid "The standard fonts did not verify after writing: "
+msgstr "기본 글꼴을 쓴 뒤 확인에 실패했습니다: "
+
+#. {0} = Updates
+#: Apps
+msgid "Update all ({0})"
+msgstr "모두 업데이트 ({0})"
+
+#. {0} = Catalog.Count
+#: Apps
+msgid "Catalogue refreshed ({0} apps)"
+msgstr "카탈로그를 새로 고쳤습니다 (앱 {0}개)"
+
+#: Apps
+msgid "Add apps (.cap)"
+msgstr "앱 추가 (.cap)"
+
+#. {0} = f.Name
+#: Apps
+msgid "{0} is not a CEC app."
+msgstr "{0}: CEC 앱이 아닙니다."
+
+#. {0} = n
+#: Apps
+msgid "{0} app(s) added to the catalogue"
+msgstr "앱 {0}개를 카탈로그에 추가했습니다"
+
+#. {0} = i, {1} = n, {2} = (name != "" ? ": " + name : "")
+#: Apps
+msgid "App {0} of {1}{2}"
+msgstr "앱 {0} / {1}{2}"
+
+#: Apps
+msgid "Reading the apps failed: "
+msgstr "앱을 읽지 못했습니다: "
+
+#. {0} = sum.Count, {1} = used, {2} = sum.TotalKb, {3} = sum.FreeKb
+#: Apps
+msgid "{0} installed · {1} KB of {2} KB used · {3} KB free"
+msgstr "{0}개 설치됨 · {2} KB 중 {1} KB 사용 · {3} KB 비어 있음"
+
+#: Apps
+msgid "The main menu"
+msgstr "메인 메뉴"
+
+#: Apps
+msgid "Select one or more apps in the catalogue first."
+msgstr "먼저 카탈로그에서 앱을 하나 이상 고르세요."
+
+#: Apps
+msgid "Update apps"
+msgstr "앱 업데이트"
+
+#. {0} = sel.Count - 8
+#. {0} = diff.Count - 14
+#: Apps Channels
+msgid "… and {0} more"
+msgstr "… 그 밖에 {0}개"
+
+#: Apps
+msgid "The data of the apps is kept. The radio restarts once when all are installed."
+msgstr "앱의 데이터는 그대로 남습니다. 모두 설치한 뒤 무전기가 한 번 다시 시작합니다."
+
+#: Apps Firmware
+msgid "Update"
+msgstr "업데이트"
+
+#. {0} = sel[0].App.Name
+#. {0} = d.Title
+#: Apps SharedData Tle
+msgid "Downloading {0}"
+msgstr "{0} 내려받는 중"
+
+#. {0} = sel.Count
+#: Apps
+msgid "Downloading {0} apps"
+msgstr "앱 {0}개 내려받는 중"
+
+#. {0} = it.App.Name, {1} = it.App.Version
+#: Apps
+msgid "downloading {0} {1}"
+msgstr "{0} {1} 내려받는 중"
+
+#: Apps
+msgid "Downloaded from the App Store"
+msgstr "앱 스토어에서 내려받음"
+
+#. {0} = bad.App.Name, {1} = bad.App.Fits()
+#: Apps
+msgid "{0} cannot be installed: {1}"
+msgstr "{0}: 설치할 수 없습니다: {1}"
+
+#. {0} = sel.Count, {1} = string.Join(", ", sel.Take(6).Select(x => x.App.Name)), {2} = (sel.Count > 6 ? ", …" : "")
+#. {0} = sel.Count, {1} = string.Join(", ", sel.Take(6).Select(x => x.Title)), {2} = (sel.Count > 6 ? ", …" : "")
+#: Apps
+msgid "{0} apps ({1}{2})"
+msgstr "앱 {0}개 ({1}{2})"
+
+#: Apps
+msgid "Install app"
+msgstr "앱 설치"
+
+#. {0} = what
+#: Apps
+msgid "Install {0}?\nAn installed version is replaced (its data is kept). The radio restarts once when all are installed."
+msgstr "{0} - 설치할까요?\n이미 설치된 버전은 바뀝니다(데이터는 유지). 모두 설치되면 무전기가 한 번 다시 시작됩니다."
+
+#. {0} = sel[0].App.Name
+#: Apps
+msgid "Installing {0}"
+msgstr "{0} 설치하는 중"
+
+#. {0} = sel.Count
+#: Apps
+msgid "Installing {0} apps"
+msgstr "앱 {0}개 설치하는 중"
+
+#. {0} = sel.Count
+#: Apps
+msgid "{0} apps installed"
+msgstr "앱 {0}개를 설치했습니다"
+
+#: Apps
+msgid "The default app is not part of this copy of the manager."
+msgstr "이 매니저에는 기본 앱이 들어 있지 않습니다."
+
+#: Apps
+msgid "Restore the default"
+msgstr "기본값 복원"
+
+#. {0} = def.RoleName.ToLowerInvariant(), {1} = def.Name, {2} = def.Version
+#: Apps
+msgid "Replace the current {0} app with the default {1} {2}?\nThe radio restarts."
+msgstr "현재 앱({0})을 기본 앱 {1} {2}(으)로 바꿀까요?\n무전기가 다시 시작됩니다."
+
+#: Apps Backup Voice
+msgid "Restore"
+msgstr "복원"
+
+#: Apps
+msgid "Restoring "
+msgstr "복원하는 중: "
+
+#: Apps BootImage SwList UserInfo
+msgid "waiting for the radio to restart"
+msgstr "무전기가 다시 시작되기를 기다리는 중"
+
+#: Apps
+msgid "SSB patch: could not read ("
+msgstr "SSB 패치: 읽지 못함 ("
+
+#: Apps
+msgid "Writing the SSB patch"
+msgstr "SSB 패치를 쓰는 중"
+
+#: Apps
+msgid "SSB patch written."
+msgstr "SSB 패치를 썼습니다."
+
+#: Apps
+msgid "Choose the SSB patch (.cecpatch or the raw 15832 byte patch)"
+msgstr "SSB 패치 선택 (.cecpatch 또는 15832바이트 원본 패치)"
+
+#: Apps
+msgid "This copy of the Manager has no SSB patch file. Use 'Choose SSB patch file…'."
+msgstr "이 매니저에는 SSB 패치 파일이 없습니다. 'SSB 패치 파일 선택…'을 쓰세요."
+
+#: Apps
+msgid "Nothing to install: the apps are not in the catalogue (add them with 'Add files…') and the SSB patch is in place."
+msgstr "설치할 것이 없습니다. 앱이 카탈로그에 없고('파일 추가…'로 추가) SSB 패치는 이미 있습니다."
+
+#: Apps
+msgid "Install "
+msgstr "설치: "
+
+#: Apps
+msgid "?\nAn app replaces the app with the same role. The radio restarts after each part."
+msgstr "\n진행할까요? 같은 역할의 앱은 새 앱으로 바뀝니다. 항목마다 무전기가 다시 시작됩니다."
+
+#: Apps
+msgid "Installing BasicApp"
+msgstr "BasicApp을 설치하는 중"
+
+#: Apps
+msgid "SSB patch written"
+msgstr "SSB 패치를 썼습니다"
+
+#: Apps
+msgid "Select one or more apps on the radio first."
+msgstr "먼저 무전기 목록에서 앱을 하나 이상 고르세요."
+
+#. {0} = what
+#: Apps
+msgid "Delete {0} from the radio, including the data of the app(s)?"
+msgstr "{0} - 앱의 데이터까지 무전기에서 삭제할까요?"
+
+#: Apps
+msgid "the radio refused (is the app running?)"
+msgstr "무전기가 거부했습니다 (앱이 실행 중인가요?)"
+
+#. {0} = what
+#: Apps
+msgid "{0} deleted"
+msgstr "{0} 삭제됨"
+
+#. {0} = sel.Count - failed.Count, {1} = string.Join(", ", failed)
+#: Apps
+msgid "{0} deleted, refused: {1}"
+msgstr "{0}개 삭제됨, 거부됨: {1}"
+
+#: Apps
+msgid "Menu shortcut"
+msgstr "메뉴 바로가기"
+
+#: Apps
+msgid "Starting"
+msgstr "시작하는 중"
+
+#. {0} = it.Title
+#: Apps
+msgid "{0} started (skins and audio apps become active)"
+msgstr "{0} 시작됨 (스킨과 오디오 앱은 활성화됨)"
+
+#: Apps
+msgid "the radio refused"
+msgstr "무전기가 거부했습니다"
+
+#: Apps
+msgid "Stopping"
+msgstr "정지하는 중"
+
+#: Apps
+msgid "Stop sent"
+msgstr "정지 명령을 보냈습니다"
+
+#: Apps
+msgid "Main screen"
+msgstr "메인 화면"
+
+#: Apps
+msgid "Main screen: built-in Classic skin"
+msgstr "메인 화면: 내장 Classic 스킨"
+
+#: Apps PcAudio
+msgid "no answer"
+msgstr "응답 없음"
+
+#: Apps
+msgid "Audio app"
+msgstr "오디오 앱"
+
+#: Apps
+msgid "Audio app switched off"
+msgstr "오디오 앱을 껐습니다"
+
+#: Apps
+msgid "Dock firmware: every package entry is an icon (shown here as the package declares it). Move an entry on the radio: Apps > # > 0."
+msgstr "Dock 펌웨어: 모든 패키지 항목이 아이콘입니다(패키지가 정한 대로 표시). 무전기에서 옮기려면: Apps > # > 0."
+
+#: Apps
+msgid "No answer."
+msgstr "응답이 없습니다."
+
+#: Apps
+msgid "radio menu item"
+msgstr "무전기 메뉴 항목"
+
+#: Apps
+msgid "Your own arrangement is in the radio."
+msgstr "직접 만든 배치가 무전기에 있습니다."
+
+#: Apps
+msgid "Default arrangement (favourites and shortcut apps in the main grid, all items in Advanced)."
+msgstr "기본 배치 (즐겨찾기와 바로가기 앱은 메인 그리드, 모든 항목은 고급)."
+
+#: Apps
+msgid "MENU layout read"
+msgstr "MENU 배치를 읽었습니다"
+
+#: Apps
+msgid "Put at least one tile in the main grid or in Advanced."
+msgstr "메인 그리드나 고급에 타일을 하나 이상 놓으세요."
+
+#: Apps
+msgid "MENU layout"
+msgstr "MENU 배치"
+
+#: Apps
+msgid "MENU layout saved on the radio"
+msgstr "MENU 배치를 무전기에 저장했습니다"
+
+#: Apps
+msgid "MENU layout: default"
+msgstr "MENU 배치: 기본값"
+
+#: AssistantTools Assistant
+msgid "Assistant"
+msgstr "어시스턴트"
+
+#: AssistantTools
+msgid "Yes"
+msgstr "예"
+
+#: Assistant
+msgid "You"
+msgstr "나"
+
+#: Assistant
+msgid "Ask in your own words: it operates the Manager for you"
+msgstr "평소 쓰는 말로 부탁하세요. 매니저를 대신 조작해 드립니다"
+
+#: Assistant
+msgid "Thinking…"
+msgstr "생각하는 중…"
+
+#: Assistant
+msgid "Connecting to the radio…"
+msgstr "무전기에 연결하는 중…"
+
+#: Assistant
+msgid "Checking the radio…"
+msgstr "무전기를 확인하는 중…"
+
+#: Assistant
+msgid "Reading installed apps…"
+msgstr "설치된 앱을 읽는 중…"
+
+#: Assistant
+msgid "Searching the app catalogue…"
+msgstr "앱 카탈로그를 찾는 중…"
+
+#: Assistant
+msgid "Installing apps…"
+msgstr "앱을 설치하는 중…"
+
+#: Assistant
+msgid "Removing apps…"
+msgstr "앱을 제거하는 중…"
+
+#: Assistant
+msgid "Looking up transmit regions…"
+msgstr "송신 지역을 찾는 중…"
+
+#: Assistant
+msgid "Updating transmit region…"
+msgstr "송신 지역을 바꾸는 중…"
+
+#: Assistant
+msgid "Starting an app…"
+msgstr "앱을 시작하는 중…"
+
+#: Assistant
+msgid "Reading settings…"
+msgstr "설정을 읽는 중…"
+
+#: Assistant
+msgid "Changing a setting…"
+msgstr "설정을 바꾸는 중…"
+
+#: Assistant
+msgid "Tuning the radio…"
+msgstr "주파수를 맞추는 중…"
+
+#: Assistant
+msgid "Reading the radio log…"
+msgstr "무전기 로그를 읽는 중…"
+
+#: Assistant
+msgid "Searching the shared data…"
+msgstr "공유 데이터를 찾는 중…"
+
+#: Assistant
+msgid "Writing data to the radio…"
+msgstr "데이터를 무전기에 쓰는 중…"
+
+#: Assistant
+msgid "Reading disk0…"
+msgstr "disk0을 읽는 중…"
+
+#: Assistant
+msgid "Deleting files…"
+msgstr "파일을 삭제하는 중…"
+
+#: Assistant
+msgid "Reading the channels…"
+msgstr "채널을 읽는 중…"
+
+#: Assistant
+msgid "Writing the channels…"
+msgstr "채널을 쓰는 중…"
+
+#: Assistant
+msgid "Reading your station data…"
+msgstr "내 정보를 읽는 중…"
+
+#: Assistant
+msgid "Working…"
+msgstr "작업하는 중…"
+
+#: Assistant
+msgid "Set up the AI provider, key and model on the Settings page first."
+msgstr "먼저 설정 페이지에서 AI 제공자, 키, 모델을 정하세요."
+
+#: Assistant
+msgid "Switching model…"
+msgstr "모델을 바꾸는 중…"
+
+#: Assistant
+msgid "(stopped)"
+msgstr "(중지됨)"
+
+#: Assistant
+msgid "Today's free amount of this AI model is used up."
+msgstr "이 AI 모델의 오늘 무료 사용량을 다 썼습니다."
+
+#. {0} = wait
+#: Assistant
+msgid "Try again in {0}."
+msgstr "{0} 뒤에 다시 해 보세요."
+
+#: Assistant
+msgid "Or choose another model on the Settings page: each model has its own amount."
+msgstr "설정 페이지에서 다른 모델을 골라도 됩니다. 모델마다 사용량이 따로 있습니다."
+
+#: Assistant
+msgid "The AI provider's account has no credit left. Check the billing page of the provider, or use a free Groq key."
+msgstr "AI 제공자 계정의 잔액이 없습니다. 제공자의 결제 페이지를 확인하거나 무료 Groq 키를 쓰세요."
+
+#: Assistant
+msgid "The AI provider does not accept the API key. Check it on the Settings page."
+msgstr "AI 제공자가 API 키를 받아들이지 않습니다. 설정 페이지에서 확인하세요."
+
+#: Assistant
+msgid "The AI provider is busy or its limit per minute is reached. Wait a minute, then ask again."
+msgstr "AI 제공자가 바쁘거나 분당 한도에 이르렀습니다. 1분 뒤에 다시 물어보세요."
+
+#: Assistant
+msgid "No internet connection: the assistant needs it."
+msgstr "인터넷 연결이 없습니다. 어시스턴트에는 인터넷이 필요합니다."
+
+#: Assistant
+msgid "Error: "
+msgstr "오류: "
+
+#: Assistant
+msgid "Set up my new radio step by step"
+msgstr "새 무전기를 차근차근 설정해 줘"
+
+#: Assistant
+msgid "Find an FM station list with programme guide for my city and put it on the radio"
+msgstr "우리 동네 FM 방송국 목록을 편성표까지 찾아서 무전기에 넣어 줘"
+
+#: Assistant
+msgid "Which of my apps have updates? Install them"
+msgstr "업데이트할 앱이 있어? 있으면 설치해 줘"
+
+#: Assistant
+msgid "Update the satellites"
+msgstr "위성 정보를 갱신해 줘"
+
+#: Assistant
+msgid "What can I do with this radio?"
+msgstr "이 무전기로 무엇을 할 수 있어?"
+
+#: Assistant
+msgid "Make a backup"
+msgstr "백업해 줘"
+
+#: Backup
+msgid "differs from the radio"
+msgstr "무전기와 다름"
+
+#: Backup
+msgid "same as the radio"
+msgstr "무전기와 같음"
+
+#: Backup
+msgid "can be restored"
+msgstr "복원할 수 있음"
+
+#: Backup
+msgid "Backup & Restore"
+msgstr "백업 & 복원"
+
+#: Backup
+msgid "Save and restore the radio's 4 MB flash"
+msgstr "무전기의 4 MB 플래시를 저장하고 복원합니다"
+
+#. {0} = bytes / 1024, {1} = Session.FormatSpan(sec)
+#: Backup
+msgid "{0} KB · about {1}  -  channels, settings, apps, user info, start-up picture, APRS, SW list, QSO log, calibration"
+msgstr "{0} KB · 약 {1}  -  채널, 설정, 앱, 내 정보, 시작 그림, APRS, 단파 목록, QSO 로그, 보정값"
+
+#. {0} = bytes / 1048576, {1} = Session.FormatSpan(sec)
+#: Backup
+msgid "{0} MB · about {1}  -  the whole chip, including the factory fonts and voice data"
+msgstr "{0} MB · 약 {1}  -  공장 글꼴과 음성 데이터를 포함한 칩 전체"
+
+#: Backup
+msgid "Channels and radio settings"
+msgstr "채널과 무전기 설정"
+
+#: Backup
+msgid "the 990 channels, zone names, VFOs, scan lists, DTMF, APRS"
+msgstr "990개 채널, 존 이름, VFO, 스캔 목록, DTMF, APRS"
+
+#: Backup
+msgid "My information, settings and logs"
+msgstr "내 정보, 설정, 로그"
+
+#: Backup
+msgid "callsign, position, CEC settings, FT8 log, waypoints, satellites, shortwave list"
+msgstr "호출부호, 위치, CEC 설정, FT8 로그, 웨이포인트, 위성, 단파 목록"
+
+#: Backup
+msgid "Files on disk0"
+msgstr "disk0의 파일"
+
+#: Backup
+msgid "airband, maps, FM stations, satellites, repeaters, recordings, the files of the apps"
+msgstr "에어밴드, 지도, FM 방송국, 위성, 중계기, 녹음, 앱의 파일"
+
+#: Backup
+msgid "the installed apps with their settings"
+msgstr "설치한 앱과 그 설정"
+
+#: Backup
+msgid "the picture shown at power on"
+msgstr "전원을 켤 때 나오는 그림"
+
+#: Backup
+msgid "Not saved yet."
+msgstr "아직 저장하지 않았습니다."
+
+#. {0} = f.Info.Modified
+#: Backup
+msgid "Last saved: {0:yyyy-MM-dd HH:mm}"
+msgstr "마지막 저장: {0:yyyy-MM-dd HH:mm}"
+
+#. {0} = Session.FormatSpan(sec)
+#: Backup
+msgid "saving takes about {0}"
+msgstr "저장에 약 {0} 걸립니다"
+
+#: Backup
+msgid "Saving my data"
+msgstr "내 데이터 저장 중"
+
+#: Backup
+msgid "Comparing with the radio"
+msgstr "무전기와 비교하는 중"
+
+#: Backup
+msgid "There is no saved data of this radio yet. Press \"Save my data\" first."
+msgstr "이 무전기에서 저장한 데이터가 아직 없습니다. 먼저 \"내 데이터 저장\"을 누르세요."
+
+#. {0} = other
+#: Backup
+msgid "The saved data ({0}) comes from another radio. To copy it here, open the file below under \"Restore a backup\" and choose the areas."
+msgstr "저장된 데이터({0})는 다른 무전기의 것입니다. 이 무전기로 옮기려면 아래 \"백업 복원\"에서 그 파일을 열고 영역을 고르세요."
+
+#. {0} = name
+#: Backup
+msgid "The radio has everything of {0} already."
+msgstr "{0}의 내용이 이미 모두 무전기에 있습니다."
+
+#. {0} = name
+#: Backup
+msgid "{0} differs from the radio here:"
+msgstr "{0}과(와) 무전기가 다른 곳:"
+
+#: Backup
+msgid "These are replaced as a whole by the saved ones: what was added on the radio since then is lost. The radio restarts afterwards."
+msgstr "이 항목들은 저장된 것으로 통째로 바뀝니다. 그 뒤에 무전기에 추가한 것은 없어집니다. 끝나면 무전기가 다시 시작합니다."
+
+#: Backup
+msgid "The saved apps may be older than the ones on the radio now."
+msgstr "저장된 앱이 지금 무전기에 있는 앱보다 오래된 것일 수 있습니다."
+
+#: Backup
+msgid "All without the apps"
+msgstr "앱만 빼고 모두"
+
+#: Backup
+msgid "Everything"
+msgstr "모두"
+
+#: Backup
+msgid "Restoring my data"
+msgstr "내 데이터 복원 중"
+
+#: Backup
+msgid "Backing up (quick)"
+msgstr "백업하는 중 (빠른 백업)"
+
+#: Backup
+msgid "Backing up the whole flash"
+msgstr "플래시 전체를 백업하는 중"
+
+#: Backup
+msgid "Save backup"
+msgstr "백업 저장"
+
+#. {0} = saved
+#: Backup
+msgid "Backup saved: {0}"
+msgstr "백업 저장됨: {0}"
+
+#: Backup
+msgid "Delete backup"
+msgstr "백업 삭제"
+
+#. {0} = f.Name
+#: Backup
+msgid "Delete {0}?"
+msgstr "{0} - 삭제할까요?"
+
+#. {0} = (string.IsNullOrEmpty(h.Created) ? L.T("raw image") : h.C..., {1} = Cec.Core.Radio.RadioConnection.ShownIdent(h.Ident ?? ""), {2} = img.TotalBytes / 1024, {3} = img.Segments.Count(), {4} = (string.IsNullOrEmpty(h.Note) ? "" : " · " + h.Note)
+#: Backup
+msgid "{0}  ·  {1}  ·  {2} KB in {3} part(s){4}"
+msgstr "{0}  ·  {1}  ·  {2} KB, {3}개 부분{4}"
+
+#: Backup
+msgid "raw image"
+msgstr "원본 이미지"
+
+#: Backup
+msgid "Connect the radio to check that this backup belongs to it."
+msgstr "이 백업이 이 무전기의 것인지 확인하려면 무전기를 연결하세요."
+
+#: Backup
+msgid "This backup has no calibration data, so the radio cannot be identified."
+msgstr "이 백업에는 보정 데이터가 없어 무전기를 구별할 수 없습니다."
+
+#: Backup
+msgid "✓ This backup comes from the connected radio."
+msgstr "✓ 연결된 무전기의 백업입니다."
+
+#: Backup
+msgid "⚠ This backup comes from a different radio (its calibration is not the same). Channels and settings can still be copied, but check the apps and the settings carefully."
+msgstr "⚠ 다른 무전기의 백업입니다(보정값이 다름). 채널과 설정은 복사할 수 있지만 앱과 설정을 잘 확인하세요."
+
+#: Backup
+msgid "Open backup"
+msgstr "백업 열기"
+
+#: Backup
+msgid "a raw image is at most 4 MB"
+msgstr "원본 이미지는 최대 4 MB입니다"
+
+#: Backup
+msgid "Export raw 4 MB image"
+msgstr "4 MB 원본 이미지 내보내기"
+
+#. {0} = n
+#: Backup
+msgid "Exported {0} (blank 0xFF where the backup has no data)"
+msgstr "{0} 내보냄 (백업에 데이터가 없는 곳은 0xFF)"
+
+#: Backup
+msgid "Connect the radio and open a backup first."
+msgstr "먼저 무전기를 연결하고 백업을 여세요."
+
+#: Backup
+msgid "The radio already matches this backup."
+msgstr "무전기가 이 백업과 이미 같습니다."
+
+#. {0} = n
+#: Backup
+msgid "{0} area(s) differ from the backup."
+msgstr "백업과 다른 영역: {0}개."
+
+#: Backup
+msgid "Select at least one area to restore."
+msgstr "복원할 영역을 하나 이상 고르세요."
+
+#. {0} = sel.Count - 12
+#: Backup
+msgid "\n  … and {0} more"
+msgstr "\n  … 외 {0}개"
+
+#: Backup
+msgid "\n\n⚠ This backup is from a different radio."
+msgstr "\n\n⚠ 이 백업은 다른 무전기의 것입니다."
+
+#: Backup
+msgid "Restore from backup"
+msgstr "백업에서 복원"
+
+#. {0} = list, {1} = warn
+#: Backup
+msgid "These areas of the radio will be ERASED and replaced with the backup:\n\n{0}{1}\n\nThe factory calibration is never touched. The radio restarts afterwards."
+msgstr "무전기의 다음 영역을 지우고 백업으로 바꿉니다:\n\n{0}{1}\n\n공장 보정값은 건드리지 않습니다. 끝나면 무전기가 다시 시작됩니다."
+
+#: Backup
+msgid "Restoring"
+msgstr "복원하는 중"
+
+#. {0} = SpiTool.DockAreas.Length, {1} = SpiTool.DockAreaBytes / 1024
+#: Backup
+msgid "Erases only the {0} areas the Dock and this Manager write ({1} KB: apps and skins, standard fonts, vector map, SSB patch, disk0, Dock settings, user information, QSO log, SW list). Never touched: the factory calibration, fonts and voice, the update header, the channels, the radio's settings, APRS and the start-up picture."
+msgstr "Dock과 이 매니저가 쓰는 {0}개 영역만 지웁니다 ({1} KB: 앱과 스킨, 기본 글꼴, 벡터 지도, SSB 패치, disk0, Dock 설정, 내 정보, QSO 로그, 단파 목록). 건드리지 않는 것: 공장 보정값, 글꼴과 음성, 업데이트 헤더, 채널, 무전기 설정, APRS, 시작 그림."
+
+#: Backup
+msgid "Connect a radio running the SPI tool firmware (CECSpiTool.BTF) first."
+msgstr "먼저 SPI 도구 펌웨어(CECSpiTool.BTF)로 동작하는 무전기를 연결하세요."
+
+#: Backup
+msgid "CEC basic install: the areas erased, then the standard fonts and the SSB patch written by the radio itself."
+msgstr "CEC 기본 설치: 영역을 지운 뒤 무전기가 직접 기본 글꼴과 SSB 패치를 씁니다."
+
+#: Backup
+msgid "Erase only: the areas stay empty (the Manager writes the fonts and the SSB patch when the Dock connects)."
+msgstr "지우기만: 영역을 비워 둡니다 (Dock이 연결되면 매니저가 글꼴과 SSB 패치를 씁니다)."
+
+#: Backup
+msgid "Initialize the Dock areas"
+msgstr "Dock 영역 초기화"
+
+#: Backup
+msgid "\n\nBoth: the repeater shift of the VFOs off (direction none, offset 0).\n\nBack up the radio first if you may need anything in these areas. Afterwards write the Dock firmware (+ Basic Skin + CEC Radio)."
+msgstr "\n\n공통: VFO의 중계기 시프트 해제(방향 없음, 오프셋 0).\n\n이 영역에 필요한 것이 있으면 먼저 무전기를 백업하세요. 끝나면 Dock 펌웨어(+ Basic Skin + CEC Radio)를 쓰세요."
+
+#: Backup
+msgid "CEC basic install"
+msgstr "CEC 기본 설치"
+
+#: Backup
+msgid "Initializing the Dock areas"
+msgstr "Dock 영역을 초기화하는 중"
+
+#: Backup
+msgid "Comparing with the factory image"
+msgstr "공장 이미지와 비교 중"
+
+#: Backup
+msgid "The fonts and the voice are as the factory wrote them."
+msgstr "글꼴과 음성이 공장 상태 그대로입니다."
+
+#: Backup
+msgid "The fonts are as the factory wrote them."
+msgstr "글꼴이 공장 상태 그대로입니다."
+
+#. {0} = rep.Fonts.Count * 4
+#: Backup
+msgid "Different from the factory: {0} KB of the fonts and digits"
+msgstr "공장과 다른 곳: 글꼴과 숫자 {0} KB"
+
+#. {0} = rep.Voice.Count * 4
+#: Backup
+msgid ", {0} KB of the voice"
+msgstr ", 음성 {0} KB"
+
+#: Backup
+msgid "These places are written again from the factory image and read back. Nothing else is touched. Keep the cable connected and the radio on."
+msgstr "이곳들을 공장 이미지로 다시 쓰고 읽어서 확인합니다. 다른 곳은 건드리지 않습니다. 케이블을 빼지 말고 무전기를 켜 두세요."
+
+#: Backup
+msgid "⚠ This radio has a voice pack of your own: it is replaced by the factory voice. The Voice page can write it again."
+msgstr "⚠ 이 무전기에는 직접 넣은 음성팩이 있습니다. 공장 음성으로 바뀝니다. 음성 페이지에서 다시 넣을 수 있습니다."
+
+#: Backup
+msgid "Repair the factory data"
+msgstr "공장 데이터 복구"
+
+#: Backup
+msgid "Repair"
+msgstr "복구"
+
+#. {0} = todo.Count * 4
+#: Backup
+msgid "{0} KB differ from the factory; nothing was written."
+msgstr "공장과 다른 곳이 {0} KB 있습니다. 아무것도 쓰지 않았습니다."
+
+#: Backup
+msgid "Writing the factory data"
+msgstr "공장 데이터 쓰는 중"
+
+#: Backup
+msgid "The repair did not finish. Connect again and repeat it: only what is still different is written."
+msgstr "복구가 끝나지 않았습니다. 다시 연결해서 한 번 더 하세요. 아직 다른 곳만 씁니다."
+
+#. {0} = todo.Count * 4
+#: Backup
+msgid "Repaired: {0} KB written and read back."
+msgstr "복구했습니다: {0} KB를 쓰고 읽어서 확인했습니다."
+
+#. {0} = bad.Count, {1} = bad[0]
+#: Backup
+msgid "{0} places did not read back right (the first: 0x{1:X6}). Repeat the repair; if it stays, the flash chip may be worn."
+msgstr "{0}곳이 제대로 읽히지 않습니다 (첫 번째: 0x{1:X6}). 복구를 다시 해 보세요. 계속 그러면 플래시 칩이 닳았을 수 있습니다."
+
+#: Backup
+msgid "Restore the calibration"
+msgstr "교정값 복원"
+
+#: Backup
+msgid "Open a quick or complete backup of this radio first (below, \"Restore a backup\"). \"My data\" holds no calibration."
+msgstr "먼저 아래 \"백업 복원\"에서 이 무전기의 빠른 백업이나 전체 백업을 여세요. \"내 데이터\"에는 교정값이 없습니다."
+
+#: Backup
+msgid "The calibration in this backup cannot be used: "
+msgstr "이 백업의 교정값은 쓸 수 없습니다: "
+
+#: Backup
+msgid "Reading the calibration"
+msgstr "교정값 읽는 중"
+
+#: Backup
+msgid "The radio has this calibration already."
+msgstr "이미 이 교정값이 무전기에 있습니다."
+
+#. {0} = LoadedTitle
+#: Backup
+msgid "Write the calibration of {0} to this radio? It sets the TX power, the squelch and the battery gauge, and every radio has its own."
+msgstr "{0}의 교정값을 이 무전기에 쓸까요? 송신 출력, 스켈치, 배터리 표시를 정하는 값이고 무전기마다 다릅니다."
+
+#: Backup
+msgid "⚠ The radio holds a calibration that looks right but is another one. Most likely this backup is from a DIFFERENT radio. Go on only if you are sure it is of this very radio."
+msgstr "⚠ 무전기의 교정값은 정상으로 보이지만 백업과 다릅니다. 이 백업은 다른 무전기의 것일 가능성이 큽니다. 바로 이 무전기의 백업이 확실할 때만 계속하세요."
+
+#. {0} = FactoryData.CalProblem(now)
+#: Backup
+msgid "The calibration in the radio is damaged ({0})."
+msgstr "무전기의 교정값이 손상됐습니다 ({0})."
+
+#: Backup
+msgid "The one in the radio now is saved to the backup folder first."
+msgstr "지금 무전기에 있는 교정값을 먼저 백업 폴더에 저장합니다."
+
+#: Backup
+msgid "Writing the calibration"
+msgstr "교정값 쓰는 중"
+
+#: Backup
+msgid "Calibration written and read back."
+msgstr "교정값을 쓰고 읽어서 확인했습니다."
+
+#: BootImage
+msgid "The picture shown when the radio is switched on"
+msgstr "무전기를 켤 때 보이는 그림"
+
+#: BootImage
+msgid "No picture chosen"
+msgstr "선택한 그림 없음"
+
+#: BootImage
+msgid "Fill (crop the edges)"
+msgstr "채우기 (가장자리 자르기)"
+
+#: BootImage
+msgid "Fit (show everything)"
+msgstr "맞추기 (모두 보이기)"
+
+#: BootImage
+msgid "Stretch"
+msgstr "늘이기"
+
+#: BootImage
+msgid "Top"
+msgstr "위"
+
+#: BootImage
+msgid "Middle"
+msgstr "가운데"
+
+#: BootImage
+msgid "Bottom"
+msgstr "아래"
+
+#: BootImage
+msgid "White"
+msgstr "흰색"
+
+#: BootImage
+msgid "Yellow"
+msgstr "노란색"
+
+#: BootImage
+msgid "Cyan"
+msgstr "하늘색"
+
+#: BootImage
+msgid "Green"
+msgstr "초록색"
+
+#: BootImage
+msgid "Orange"
+msgstr "주황색"
+
+#: BootImage
+msgid "240 × 320 pixels"
+msgstr "240 × 320 픽셀"
+
+#: BootImage
+msgid "Cannot read this picture: "
+msgstr "이 그림을 읽을 수 없습니다: "
+
+#: BootImage
+msgid "Reading the start-up picture"
+msgstr "시작 그림을 읽는 중"
+
+#: BootImage
+msgid "The radio has no start-up picture (blank)."
+msgstr "무전기에 시작 그림이 없습니다 (비어 있음)."
+
+#: BootImage
+msgid "Picture read from the radio"
+msgstr "무전기에서 그림을 읽었습니다"
+
+#: BootImage
+msgid "This firmware cannot replace the start-up picture. Update the CECRT950ProNew firmware."
+msgstr "이 펌웨어는 시작 그림을 바꿀 수 없습니다. CECRT950ProNew 펌웨어를 업데이트하세요."
+
+#: BootImage
+msgid "Write start-up picture"
+msgstr "시작 그림 쓰기"
+
+#: BootImage
+msgid "Replace the radio's start-up picture with this one?\nThe radio restarts and shows it at the next power on.\n\nTip: make a backup first (Backup & Restore) - the old picture is part of it."
+msgstr "무전기의 시작 그림을 이 그림으로 바꿀까요?\n무전기가 다시 시작되고 다음에 켤 때 보입니다.\n\n도움말: 먼저 백업하세요 (백업 & 복원). 이전 그림도 들어갑니다."
+
+#: BootImage
+msgid "Write picture"
+msgstr "그림 쓰기"
+
+#: BootImage
+msgid "Writing the start-up picture"
+msgstr "시작 그림을 쓰는 중"
+
+#: BootImage
+msgid "Start-up picture written - switch the radio off and on to see it"
+msgstr "시작 그림을 썼습니다 - 무전기를 껐다 켜면 보입니다"
+
+#: BootImage
+msgid "Save picture"
+msgstr "그림 저장"
+
+#: BootImage
+msgid "Connect to a radio with the CEC firmware first (or type the text)."
+msgstr "먼저 CEC 펌웨어가 있는 무전기에 연결하세요 (또는 글자를 입력)."
+
+#: BootImage
+msgid "No callsign stored in the radio yet - set it on the 'My information' page."
+msgstr "무전기에 저장된 호출부호가 없습니다. '내 정보' 페이지에서 설정하세요."
+
+#: BootImage
+msgid "Black screen"
+msgstr "검은 화면"
+
+#: Channels
+msgid "Enter the RX frequency first: it makes the channel."
+msgstr "먼저 수신 주파수를 입력하세요. 그래야 채널이 만들어집니다."
+
+#. {0} = No, {1} = what, {2} = ex.Message
+#: Channels
+msgid "Channel {0}: {1}: {2}"
+msgstr "채널 {0}: {1}: {2}"
+
+#: Channels
+msgid "RX frequency"
+msgstr "수신 주파수"
+
+#: Channels
+msgid "TX frequency"
+msgstr "송신 주파수"
+
+#: Channels
+msgid "busy lock"
+msgstr "비지 록"
+
+#. {0} = z
+#: Channels
+msgid "Zone {0}"
+msgstr "존 {0}"
+
+#: Channels
+msgid "All zones"
+msgstr "모든 존"
+
+#: Channels
+msgid "No channels loaded - read them from the radio or open a file."
+msgstr "불러온 채널이 없습니다 - 무전기에서 읽거나 파일을 여세요."
+
+#: Channels
+msgid "990 channels in 10 zones"
+msgstr "10개 존, 990개 채널"
+
+#. {0} = _all.Count(r => !r.IsEmpty), {1} = Channel.Count, {2} = (Dirty ? L.T(" - changed, not yet written") : "")
+#: Channels
+msgid "{0} channels in use of {1}{2}"
+msgstr "{1}개 중 {0}개 채널 사용{2}"
+
+#: Channels
+msgid " - changed, not yet written"
+msgstr " - 변경됨, 아직 쓰지 않음"
+
+#. {0} = _sel.Count
+#: Channels
+msgid "{0} selected"
+msgstr "{0}개 선택"
+
+#: Channels Voice
+msgid "Connect to the radio first."
+msgstr "먼저 무전기에 연결하세요."
+
+#: Channels
+msgid "The list has changes that are not on the radio and not in a file. Reading replaces them."
+msgstr "목록에 무전기에도 파일에도 없는 변경이 있습니다. 읽으면 그 내용이 바뀝니다."
+
+#: Channels
+msgid "Reading channels"
+msgstr "채널을 읽는 중"
+
+#: Channels
+msgid "Channels read from the radio"
+msgstr "무전기에서 채널을 읽었습니다"
+
+#: Channels
+msgid "Reading the radio's channels to compare"
+msgstr "비교하려고 무전기의 채널을 읽는 중"
+
+#: Channels
+msgid "The radio has this list already: nothing to write."
+msgstr "무전기에 이미 같은 목록이 있습니다. 쓸 것이 없습니다."
+
+#. {0} = diff.Count(d => d.Kind == '+'), {1} = diff.Count(d => d.Kind == '*'), {2} = diff.Count(d => d.Kind == '-')
+#: Channels
+msgid "{0} new, {1} changed, {2} cleared."
+msgstr "새 채널 {0}개, 바뀐 채널 {1}개, 지운 채널 {2}개."
+
+#: Channels
+msgid "The zone names change."
+msgstr "존 이름이 바뀝니다."
+
+#: Channels
+msgid "The radio restarts afterwards. Make a backup first if you are unsure."
+msgstr "끝나면 무전기가 다시 시작합니다. 걱정되면 먼저 백업하세요."
+
+#: Channels
+msgid "Write channels"
+msgstr "채널 쓰기"
+
+#: Channels
+msgid "Writing channels"
+msgstr "채널을 쓰는 중"
+
+#: Channels Settings
+msgid "Nothing changed"
+msgstr "바뀐 것이 없습니다"
+
+#. {0} = n
+#: Channels
+msgid "{0} blocks written - the radio is restarting"
+msgstr "{0}개 블록을 썼습니다 - 무전기가 다시 시작됩니다"
+
+#: Channels
+msgid "Open channels"
+msgstr "채널 열기"
+
+#: Channels
+msgid "This file is not a channel file (too short)."
+msgstr "채널 파일이 아닙니다 (너무 짧음)."
+
+#: Channels
+msgid "Save channels"
+msgstr "채널 저장"
+
+#: Channels
+msgid "Export channels as CSV"
+msgstr "채널을 CSV로 내보내기"
+
+#. {0} = n
+#: Channels Qso
+msgid "Exported {0}"
+msgstr "{0} 내보냄"
+
+#: Channels
+msgid "Import channels from CSV"
+msgstr "CSV에서 채널 가져오기"
+
+#: Channels
+msgid "No channel could be read from this file."
+msgstr "이 파일에서 채널을 읽을 수 없습니다."
+
+#. {0} = over
+#: Channels
+msgid "{0} channels of the list are replaced by the file.\nTo add a CHIRP file without replacing anything, pick a zone first: its free places are used."
+msgstr "목록의 채널 {0}개가 파일의 채널로 바뀝니다.\n아무것도 바꾸지 않고 CHIRP 파일을 더하려면 먼저 존을 고르세요. 그 존의 빈자리에 들어갑니다."
+
+#: Channels FreqDb
+msgid "Import"
+msgstr "가져오기"
+
+#. {0} = n, {1} = bad
+#: Channels
+msgid "{0} channels imported, {1} lines skipped"
+msgstr "채널 {0}개를 가져오고 {1}줄을 건너뛰었습니다"
+
+#. {0} = n
+#: Channels
+msgid "{0} channels imported"
+msgstr "채널 {0}개를 가져왔습니다"
+
+#. {0} = zone
+#: Channels
+msgid "Zone {0} has no empty channel left."
+msgstr "존 {0}에 빈 채널이 없습니다."
+
+#: Channels
+msgid "No empty channel left."
+msgstr "빈 채널이 없습니다."
+
+#. {0} = _all[no - 1].Ch.Zone
+#: Channels
+msgid "Zone {0} is full from here to its end: no channel can move down."
+msgstr "존 {0}은(는) 여기서 끝까지 꽉 찼습니다. 채널을 아래로 밀 수 없습니다."
+
+#: Channels
+msgid "Clear channels"
+msgstr "채널 지우기"
+
+#. {0} = nos.Count
+#: Channels
+msgid "Clear {0} channels?"
+msgstr "채널 {0}개를 지울까요?"
+
+#. {0} = n, {1} = ZoneIndex
+#: Channels
+msgid "Clear all {0} channels of zone {1}?"
+msgstr "존 {1}의 채널 {0}개를 모두 지울까요?"
+
+#. {0} = n
+#: Channels
+msgid "Clear all {0} channels of all zones?"
+msgstr "모든 존의 채널 {0}개를 모두 지울까요?"
+
+#. {0} = _all[to[0] - 1].Pos
+#: Channels
+msgid "Copied to channel {0}"
+msgstr "채널 {0}(으)로 복사했습니다"
+
+#. {0} = to.Count, {1} = want, {2} = zone + 1
+#: Channels
+msgid "{0} of {1} channels moved: zone {2} is full."
+msgstr "{1}개 중 {0}개를 옮겼습니다. 존 {2}이(가) 꽉 찼습니다."
+
+#. {0} = to.Count, {1} = zone + 1
+#: Channels
+msgid "{0} channels moved to zone {1}"
+msgstr "채널 {0}개를 존 {1}(으)로 옮겼습니다"
+
+#: Channels
+msgid "The clipboard holds no channels (copied channels, or lines from a spreadsheet: name, RX, TX, tones …)."
+msgstr "클립보드에 채널이 없습니다 (복사한 채널, 또는 스프레드시트 줄: 이름, 수신, 송신, 톤 …)."
+
+#: Channels
+msgid "Paste channels"
+msgstr "채널 붙여넣기"
+
+#. {0} = over, {1} = _all[at - 1].Pos, {2} = ch.Count
+#: Channels
+msgid "{0} channels from {1} on are in use. Replace them, or put the {2} channels into free places of the zone?"
+msgstr "{1}번부터 {0}개 채널이 사용 중입니다. 바꿀까요, 아니면 {2}개 채널을 존의 빈자리에 넣을까요?"
+
+#: Channels
+msgid "Free places"
+msgstr "빈자리"
+
+#. {0} = to.Count
+#: Channels
+msgid "{0} channels pasted"
+msgstr "채널 {0}개를 붙여 넣었습니다"
+
+#. {0} = ch.Count - to.Count
+#: Channels
+msgid "{0} channels found no place."
+msgstr "채널 {0}개는 넣을 자리가 없습니다."
+
+#: CwMessages
+msgid "Messages the radio sends in CW mode (hold a digit)"
+msgstr "CW 모드에서 무전기가 보내는 메시지 (숫자 키 길게)"
+
+#. {0} = Messages.Count, {1} = CwMessages.CleanName(SetName)
+#: CwMessages
+msgid "{0} messages, file \"{1}.cw\" (kept on this PC)"
+msgstr "메시지 {0}개, 파일 \"{1}.cw\" (이 PC에 보관)"
+
+#: CwMessages
+msgid "All 10 keys are used."
+msgstr "키 10개를 모두 썼습니다."
+
+#: CwMessages
+msgid "Import CW messages (.cw / .txt)"
+msgstr "CW 메시지 가져오기 (.cw / .txt)"
+
+#: CwMessages
+msgid "No messages in that file. One per line: key|title|text"
+msgstr "파일에 메시지가 없습니다. 한 줄에 하나: key|title|text"
+
+#. {0} = l.Count
+#: CwMessages
+msgid "{0} messages imported."
+msgstr "메시지 {0}개를 가져왔습니다."
+
+#: CwMessages
+msgid "Export CW messages"
+msgstr "CW 메시지 내보내기"
+
+#: CwMessages FmStations FreqDb Repeaters Settings
+msgid "Connect to a radio with the Dock firmware first."
+msgstr "먼저 Dock 펌웨어가 있는 무전기에 연결하세요."
+
+#: CwMessages
+msgid "Reading the CW messages"
+msgstr "CW 메시지를 읽는 중"
+
+#: CwMessages
+msgid "no CW messages on the radio"
+msgstr "무전기에 CW 메시지가 없습니다"
+
+#. {0} = got.Count, {1} = f.Name
+#: CwMessages
+msgid "{0} messages read ({1})"
+msgstr "메시지 {0}개를 읽었습니다 ({1})"
+
+#: CwMessages FmStations FreqDb
+msgid "Not uploaded: "
+msgstr "업로드하지 않음: "
+
+#. {0} = Messages.Count, {1} = name
+#: CwMessages
+msgid "Write {0} CW messages to disk0 as {1}? The radio restarts."
+msgstr "CW 메시지 {0}개를 disk0에 {1}(으)로 쓸까요? 무전기가 다시 시작됩니다."
+
+#: CwMessages
+msgid "Uploading the CW messages"
+msgstr "CW 메시지를 업로드하는 중"
+
+#. {0} = Messages.Count, {1} = name
+#: CwMessages
+msgid "{0} CW messages uploaded ({1})"
+msgstr "CW 메시지 {0}개를 업로드했습니다 ({1})"
+
+#: Dashboard
+msgid "Radio"
+msgstr "라디오"
+
+#: Dashboard
+msgid "Connection and status"
+msgstr "연결과 상태"
+
+#: Dashboard
+msgid "Choose the serial port of the programming cable (or the Bluetooth port)."
+msgstr "프로그래밍 케이블의 시리얼 포트(또는 블루투스 포트)를 고르세요."
+
+#: Dashboard
+msgid "Flash memory and app pool"
+msgstr "플래시 메모리와 앱 공간"
+
+#. {0} = sum.Count, {1} = used, {2} = sum.TotalKb, {3} = sum.FreeKb
+#: Dashboard
+msgid "{0} installed, {1} KB of {2} KB used - {3} KB free"
+msgstr "{0}개 설치됨, {2} KB 중 {1} KB 사용 - {3} KB 비어 있음"
+
+#. {0} = sum.TotalKb, {1} = sum.ReservedKb
+#: Dashboard
+msgid "4 MB flash: {0} KB for apps, {1} KB held back for future features"
+msgstr "4 MB 플래시: 앱용 {0} KB, 앞으로의 기능용 {1} KB 예약"
+
+#. {0} = Detail, {1} = Info.Problem
+#: Firmware
+msgid "{0}  ·  not usable: {1}"
+msgstr "{0}  ·  사용할 수 없음: {1}"
+
+#: Firmware
+msgid "Update the radio's firmware over the cable"
+msgstr "케이블로 무전기의 펌웨어를 업데이트합니다"
+
+#: Firmware
+msgid "Dock release + CEC Radio (first install)"
+msgstr "Dock 릴리스 + CEC Radio (첫 설치)"
+
+#: Firmware
+msgid "Dock release"
+msgstr "Dock 릴리스"
+
+#: Firmware
+msgid " (skin and patch only where missing or older)"
+msgstr " (스킨과 패치는 없거나 오래된 경우에만)"
+
+#: Firmware
+msgid "CEC SPI Tool"
+msgstr "CEC SPI Tool"
+
+#: Firmware
+msgid "no radio function: back up, restore and initialize the SPI flash (then write a Dock release)"
+msgstr "무전 기능 없음: SPI 플래시 백업, 복원, 초기화용 (끝나면 Dock 릴리스를 쓰세요)"
+
+#: Firmware
+msgid "Dock firmware"
+msgstr "Dock 펌웨어"
+
+#: Firmware
+msgid "Compact firmware"
+msgstr "컴팩트 펌웨어"
+
+#: Firmware
+msgid "Standard firmware"
+msgstr "표준 펌웨어"
+
+#: Firmware
+msgid "then the Basic Skin and the SSB patch of this Manager (only what is missing or older)"
+msgstr "이어서 이 매니저의 Basic Skin과 SSB 패치 (없거나 오래된 것만)"
+
+#: Firmware
+msgid "main screen and radio receiver are apps (install BasicApp afterwards)"
+msgstr "메인 화면과 라디오 수신기가 앱입니다 (나중에 BasicApp 설치)"
+
+#: Firmware
+msgid "everything built in"
+msgstr "모든 기능 내장"
+
+#: Firmware
+msgid "Choose a firmware file (.BTF) or a Dock release (.zip)"
+msgstr "펌웨어 파일(.BTF) 또는 Dock 릴리스(.zip) 선택"
+
+#: Firmware
+msgid "your file"
+msgstr "내 파일"
+
+#: Firmware
+msgid "Choose a firmware first."
+msgstr "먼저 펌웨어를 고르세요."
+
+#. {0} = c.Info.Problem
+#: Firmware
+msgid "This file cannot be written: {0}"
+msgstr "이 파일은 쓸 수 없습니다: {0}"
+
+#: Firmware
+msgid "Choose the serial port of the programming cable."
+msgstr "프로그래밍 케이블의 시리얼 포트를 고르세요."
+
+#: Firmware
+msgid "The radio must show the Update screen (switched on with the side keys PF1 + PF2 held)."
+msgstr "무전기가 업데이트 화면이어야 합니다 (측면 키 PF1 + PF2를 누른 채 켬)."
+
+#: Firmware
+msgid "The radio must be on and running its normal firmware."
+msgstr "무전기가 켜져 있고 일반 펌웨어로 동작 중이어야 합니다."
+
+#. {0} = c.Name, {1} = c.Info.Size / 1024, {2} = how
+#: Firmware
+msgid "Write {0} ({1} KB) to the radio?\n\n{2}\n• Keep the cable connected and the battery charged for the next minute; do not switch the radio off.\n• The bootloader is never touched. If an update is interrupted the radio can always be recovered with the flashing mode.\n• Channels, settings, apps and the files in the SPI flash are kept.\n• Afterwards the Manager brings the Basic Skin and the SSB patch up to date (only what is missing or older; the firmware does not carry them).\n• The Manager connects again by itself afterwards."
+msgstr "{0} ({1} KB) - 무전기에 쓸까요?\n\n{2}\n• 1분 정도 케이블을 연결한 채로, 배터리가 충전된 상태로 두고 무전기를 끄지 마세요.\n• 부트로더는 건드리지 않습니다. 업데이트가 중단되어도 플래시 모드로 언제든 살릴 수 있습니다.\n• 채널, 설정, 앱, SPI 플래시의 파일은 유지됩니다.\n• 끝나면 매니저가 Basic Skin과 SSB 패치를 최신으로 맞춥니다 (없거나 오래된 것만. 펌웨어에는 들어 있지 않음).\n• 매니저가 스스로 다시 연결합니다."
+
+#: Firmware
+msgid "Updating the firmware"
+msgstr "펌웨어를 업데이트하는 중"
+
+#: Firmware
+msgid "The firmware was written; the emulated radio restarted."
+msgstr "펌웨어를 썼고, 에뮬레이터의 무전기가 다시 시작되었습니다."
+
+#: Firmware
+msgid "The firmware was written. The radio restarts."
+msgstr "펌웨어를 썼습니다. 무전기가 다시 시작됩니다."
+
+#: Firmware
+msgid "The firmware is written. Connect to the radio again from the Radio page when it has restarted."
+msgstr "펌웨어를 썼습니다. 무전기가 다시 시작되면 라디오 페이지에서 다시 연결하세요."
+
+#: FlashMap
+msgid "blank"
+msgstr "비어 있음"
+
+#. {0} = UsedFraction
+#: FlashMap
+msgid "{0:P0} used"
+msgstr "{0:P0} 사용"
+
+#: FlashMap
+msgid "read only"
+msgstr "읽기 전용"
+
+#: FlashMap
+msgid "Open a backup or make one to see how full each area is."
+msgstr "각 영역이 얼마나 찼는지 보려면 백업을 열거나 만드세요."
+
+#: FlashMap
+msgid "What lives where in the 4 MB chip"
+msgstr "4 MB 칩의 어디에 무엇이 있는지"
+
+#. {0} = S.LastImageName
+#: FlashMap
+msgid "Sector usage from: {0}"
+msgstr "섹터 사용량 출처: {0}"
+
+#: FlashMap
+msgid "(connect the radio or open a backup to look inside)"
+msgstr "(안을 보려면 무전기를 연결하거나 백업을 여세요)"
+
+#. {0} = n, {1} = from
+#: FlashMap
+msgid "first {0} bytes from the {1}\n\n"
+msgstr "{1}의 처음 {0}바이트\n\n"
+
+#: FmStations
+msgid "Paste the AI's whole answer here."
+msgstr "AI의 답 전체를 여기에 붙여 넣으세요."
+
+#: FmStations
+msgid "Type the country and city or region first (e.g. London, UK)."
+msgstr "먼저 국가와 도시 또는 지역을 입력하세요 (예: London, UK)."
+
+#. {0} = ns, {1} = np
+#: FmStations
+msgid "Found {0} stations and {1} programmes - Apply puts them into FM stations."
+msgstr "방송국 {0}개와 프로그램 {1}개를 찾았습니다 - 적용을 누르면 FM 방송국에 들어갑니다."
+
+#: FmStations
+msgid "the AI's answer"
+msgstr "AI의 답"
+
+#: FmStations
+msgid "The FM broadcast list the radio apps show and tune"
+msgstr "라디오 앱이 보여 주고 맞추는 FM 방송국 목록"
+
+#. {0} = Stations.Count, {1} = _programs.Count, {2} = _lang, {3} = 8 + 32 * Stations.Count + (_programs.Count > 0 ? 16 + 48 ..., {4} = FmList.FileName, {5} = FmPrograms.FileName
+#: FmStations
+msgid "{0} stations, {1} programmes, language {2}, {3:N0} bytes on the radio (\"{4}\", \"{5}\", kept on this PC)"
+msgstr "방송국 {0}개, 프로그램 {1}개, 언어 {2}, 무전기에서 {3:N0}바이트 (\"{4}\", \"{5}\", 이 PC에 보관)"
+
+#: FmStations
+msgid "New station"
+msgstr "새 방송국"
+
+#: FmStations
+msgid "Clear all FM stations?"
+msgstr "FM 방송국을 모두 지울까요?"
+
+#: FmStations
+msgid "No stations or programmes found. Lines: mhz,name,info / mhz,days,start,end,title,host,genre (docs/FM_IMPORT_FORMAT.md)"
+msgstr "방송국이나 프로그램이 없습니다. 형식: mhz,name,info / mhz,days,start,end,title,host,genre (docs/FM_IMPORT_FORMAT.md)"
+
+#. {0} = l.Count, {1} = pl.Count, {2} = from
+#: FmStations
+msgid "{0} stations and {1} programmes from {2}. Replace the current list and guide with them? (Cancel adds them: same frequencies are updated.)"
+msgstr "{2}: 방송국 {0}개, 프로그램 {1}개. 현재 목록과 편성표를 바꿀까요? (취소하면 추가합니다: 같은 주파수는 갱신)"
+
+#. {0} = l.Count, {1} = pl.Count
+#: FmStations
+msgid "{0} stations and {1} programmes applied. Upload to the radio to use them."
+msgstr "방송국 {0}개와 프로그램 {1}개를 적용했습니다. 쓰려면 무전기에 업로드하세요."
+
+#: FmStations
+msgid "Import an FM file (.csv / .db / .zip)"
+msgstr "FM 파일 가져오기 (.csv / .db / .zip)"
+
+#: FmStations
+msgid "the file"
+msgstr "파일"
+
+#: FmStations
+msgid "Not ready to share: "
+msgstr "아직 공유할 수 없습니다: "
+
+#: FmStations
+msgid "Pick a preset country first."
+msgstr "먼저 프리셋 국가를 고르세요."
+
+#: FmStations
+msgid "No built-in stations for that country."
+msgstr "그 국가의 내장 방송국이 없습니다."
+
+#. {0} = got.Count, {1} = PresetCountry.Name
+#: FmStations
+msgid "{0} stations in the {1} preset. Replace the current list with them? (Cancel adds them to it.)"
+msgstr "{1} 프리셋에 방송국 {0}개가 있습니다. 현재 목록을 바꿀까요? (취소하면 추가합니다.)"
+
+#. {0} = got.Count, {1} = PresetCountry.Name
+#: FmStations
+msgid "{0} FM stations loaded from the {1} preset."
+msgstr "{1} 프리셋에서 FM 방송국 {0}개를 불러왔습니다."
+
+#: FmStations
+msgid "Pick a country first."
+msgstr "먼저 국가를 고르세요."
+
+#. {0} = where
+#: FmStations
+msgid "Downloading FM stations ({0})"
+msgstr "FM 방송국 내려받는 중 ({0})"
+
+#: FmStations
+msgid "No FM stations found on Wikidata for that selection (coverage varies by country)."
+msgstr "Wikidata에 해당하는 FM 방송국이 없습니다 (국가마다 자료 양이 다릅니다)."
+
+#: FmStations
+msgid "Wikidata import"
+msgstr "Wikidata 가져오기"
+
+#. {0} = got.Count
+#: FmStations
+msgid "{0} stations from Wikidata. Replace the current list with them? (Cancel adds them to it.)"
+msgstr "Wikidata에서 방송국 {0}개를 찾았습니다. 현재 목록을 바꿀까요? (취소하면 추가합니다.)"
+
+#. {0} = got.Count
+#: FmStations
+msgid "{0} FM stations imported from Wikidata."
+msgstr "Wikidata에서 FM 방송국 {0}개를 가져왔습니다."
+
+#: FmStations
+msgid "Export the FM stations and programme guide"
+msgstr "FM 방송국과 편성표 내보내기"
+
+#: FmStations
+msgid "Reading the FM list"
+msgstr "FM 목록을 읽는 중"
+
+#: FmStations
+msgid "no FM list on the radio"
+msgstr "무전기에 FM 목록이 없습니다"
+
+#: FmStations SharedData
+msgid "the radio"
+msgstr "무전기"
+
+#. {0} = Stations.Count
+#: FmStations
+msgid "{0} FM stations"
+msgstr "FM 방송국 {0}개"
+
+#. {0} = _programs.Count
+#: FmStations
+msgid " and {0} programmes"
+msgstr ", 프로그램 {0}개"
+
+#. {0} = what
+#: FmStations
+msgid "Write {0} to disk0? The radio restarts."
+msgstr "{0} - disk0에 쓸까요? 무전기가 다시 시작됩니다."
+
+#: FmStations
+msgid "Uploading the FM list"
+msgstr "FM 목록을 업로드하는 중"
+
+#: FmStations
+msgid " uploaded"
+msgstr " 업로드 완료"
+
+#: FreqDb
+msgid "Band plan, digital modes, time signals, weather fax - shown on the radio"
+msgstr "밴드 플랜, 디지털 모드, 표준 시각, 기상 팩스 - 무전기에 표시됩니다"
+
+#. {0} = Entries.Count, {1} = cats, {2} = size, {3} = FreqDb.FileName
+#: FreqDb
+msgid "{0} entries, {1} categories, {2:N0} bytes on the radio (\"{3}\", kept on this PC)"
+msgstr "항목 {0}개, 분류 {1}개, 무전기에서 {2:N0}바이트 (\"{3}\", 이 PC에 보관)"
+
+#: FreqDb
+msgid "Replace the list with the built-in one (band plan, digital modes, time signals, weather fax)?"
+msgstr "내장 목록(밴드 플랜, 디지털 모드, 표준 시각, 기상 팩스)으로 바꿀까요?"
+
+#: FreqDb
+msgid "Import a frequency list (.csv / .fdb)"
+msgstr "주파수 목록 가져오기 (.csv / .fdb)"
+
+#: FreqDb
+msgid "No entries in that file. CSV lines: start_mhz,end_mhz,category,mode"
+msgstr "파일에 항목이 없습니다. CSV 형식: start_mhz,end_mhz,category,mode"
+
+#. {0} = l.Count
+#: FreqDb
+msgid "{0} entries. Replace the current list with them? (Cancel adds them to it.)"
+msgstr "항목 {0}개. 현재 목록을 바꿀까요? (취소하면 추가합니다.)"
+
+#. {0} = l.Count
+#: FreqDb
+msgid "{0} entries imported."
+msgstr "항목 {0}개를 가져왔습니다."
+
+#: FreqDb
+msgid "Export the frequency list"
+msgstr "주파수 목록 내보내기"
+
+#: FreqDb
+msgid "Reading the frequency DB"
+msgstr "주파수 DB를 읽는 중"
+
+#: FreqDb
+msgid "no frequency DB on the radio"
+msgstr "무전기에 주파수 DB가 없습니다"
+
+#. {0} = got.Count, {1} = f.Name
+#: FreqDb
+msgid "{0} entries read ({1})"
+msgstr "항목 {0}개를 읽었습니다 ({1})"
+
+#. {0} = Entries.Count, {1} = data.Length, {2} = FreqDb.FileName
+#: FreqDb
+msgid "Write {0} entries ({1:N0} bytes) to disk0 as {2}? The radio restarts."
+msgstr "항목 {0}개({1:N0}바이트)를 disk0에 {2}(으)로 쓸까요? 무전기가 다시 시작됩니다."
+
+#: FreqDb
+msgid "Uploading the frequency DB"
+msgstr "주파수 DB를 업로드하는 중"
+
+#. {0} = Entries.Count, {1} = FreqDb.FileName
+#: FreqDb
+msgid "{0} entries uploaded ({1})"
+msgstr "항목 {0}개를 업로드했습니다 ({1})"
+
+#: HamClock
+msgid "Internet data for the HamClock app on the radio"
+msgstr "무전기의 HamClock 앱을 위한 인터넷 데이터"
+
+#: HamClock
+msgid "Stopped. Start the relay with the radio on the programming cable."
+msgstr "중지됨. 무전기를 프로그래밍 케이블에 연결하고 중계를 시작하세요."
+
+#: HamClock
+msgid "not loaded yet (with the first DX request)"
+msgstr "아직 불러오지 않음 (첫 DX 요청 때)"
+
+#: HamClock
+msgid "The protocol (text lines with a checksum, the same for the cable and Bluetooth) is in CECDockerApp/apps_all/ham/hamclock/PROTOCOL.md. An ESP32 on the radio's Bluetooth port can be the relay later: HamClock's SETUP > LINK > Relay link = Bluetooth."
+msgstr "프로토콜(체크섬이 붙은 텍스트 줄, 케이블과 블루투스가 같음)은 CECDockerApp/apps_all/ham/hamclock/PROTOCOL.md에 있습니다. 나중에 무전기 블루투스 포트에 연결한 ESP32가 중계할 수 있습니다: HamClock의 SETUP > LINK > Relay link = Bluetooth."
+
+#. {0} = n.Sfi, {1} = n.Ssn, {2} = n.A ?? "-", {3} = n.Kp, {4} = n.Xray, {5} = n.Wind, {6} = n.Bz, {7} = n.Geomag, {8} = n.Noise
+#: HamClock
+msgid "SFI {0}   SSN {1}   A {2}   Kp {3:0.0}   X-ray {4}   wind {5} km/s   Bz {6:0.0} nT   {7}   noise {8}"
+msgstr "SFI {0}   SSN {1}   A {2}   Kp {3:0.0}   X선 {4}   태양풍 {5} km/s   Bz {6:0.0} nT   {7}   잡음 {8}"
+
+#: HamClock
+msgid "   (day / night)"
+msgstr "   (낮 / 밤)"
+
+#. {0} = n.Dx?.ToString() ?? "-", {1} = n.Pota?.ToString() ?? "-", {2} = n.Contests?.ToString() ?? "-", {3} = n.News?.ToString() ?? "-"
+#: HamClock
+msgid "DX spots {0}   POTA {1}   contests {2}   news {3}"
+msgstr "DX 스팟 {0}   POTA {1}   콘테스트 {2}   뉴스 {3}"
+
+#. {0} = (_relay.Live ? L.T("live") : L.T("waiting")), {1} = _relay.RadioCall, {2} = _relay.RadioGrid, {3} = _relay.Requests, {4} = _relay.LinesIn, {5} = _relay.LinesOut
+#: HamClock
+msgid "{0}   radio {1} {2}   requests {3}   lines in {4} / out {5}"
+msgstr "{0}   무전기 {1} {2}   요청 {3}   줄 받음 {4} / 보냄 {5}"
+
+#: HamClock
+msgid "live"
+msgstr "동작 중"
+
+#: HamClock
+msgid "waiting"
+msgstr "대기 중"
+
+#: HamClock
+msgid "Good"
+msgstr "좋음"
+
+#: HamClock
+msgid "Fair"
+msgstr "보통"
+
+#: HamClock
+msgid "Poor"
+msgstr "나쁨"
+
+#: HamClock
+msgid "Starting HamClock on the radio…"
+msgstr "무전기에서 HamClock을 시작하는 중…"
+
+#: HamClock
+msgid "The app HamClock is not installed on the radio (page Apps: hamclock.cpk)."
+msgstr "무전기에 HamClock 앱이 없습니다 (앱 페이지: hamclock.cpk)."
+
+#: HamClock
+msgid "The radio did not start HamClock."
+msgstr "무전기가 HamClock을 시작하지 못했습니다."
+
+#: HamClock
+msgid "Opening the port: HamClock must be running with its link open (V/M on the radio)…"
+msgstr "포트를 여는 중: HamClock이 연결을 연 상태로 실행 중이어야 합니다 (무전기에서 V/M)…"
+
+#: HamClock
+msgid "Connect to the radio first (page Radio), or choose its port there."
+msgstr "먼저 무전기에 연결하거나(라디오 페이지) 거기에서 포트를 고르세요."
+
+#: HamClock
+msgid "Stopped: HamClock keeps running on the radio with the data it got; the cable is CAT again."
+msgstr "중지됨: HamClock은 받은 데이터로 계속 실행되고, 케이블은 다시 CAT입니다."
+
+#: HamClock
+msgid "Stopped."
+msgstr "중지됨."
+
+#: HamClock Monitor PcAudio Remote
+msgid "Stopped: "
+msgstr "중지됨: "
+
+#: HamClock
+msgid "Relaying: HamClock asks, the Manager fetches and answers."
+msgstr "중계 중: HamClock이 요청하면 매니저가 받아서 답합니다."
+
+#: HamClock
+msgid "Waiting for HamClock (HELLO)…"
+msgstr "HamClock을 기다리는 중 (HELLO)…"
+
+#: Main
+msgid "Reading the radio"
+msgstr "무전기를 읽는 중"
+
+#. {0} = r.FirmwareText, {1} = i + 1, {2} = reads.Count
+#: Main
+msgid "{0}  ·  step {1} of {2}"
+msgstr "{0}  ·  {2}단계 중 {1}"
+
+#: Maps
+msgid "Maps"
+msgstr "지도"
+
+#: Maps
+msgid "Make your own detailed maps for the apps: pick an area, the detail and the layers"
+msgstr "앱을 위한 상세 지도 만들기: 영역, 정밀도, 레이어를 고르세요"
+
+#: Maps
+msgid "Coastline 1:50m (smaller)"
+msgstr "해안선 1:50m (작음)"
+
+#: Maps
+msgid "Coastline 1:10m (finest)"
+msgstr "해안선 1:10m (가장 정밀)"
+
+#: Maps
+msgid "Drag with the left mouse button on the map to select an area (wheel: zoom, right drag: move)."
+msgstr "지도에서 왼쪽 버튼으로 끌어 영역을 선택하세요 (휠: 확대, 오른쪽 끌기: 이동)."
+
+#: Maps
+msgid "Select an area."
+msgstr "영역을 선택하세요."
+
+#: Maps
+msgid "Connect and read disk0 to see the maps on the radio."
+msgstr "무전기의 지도를 보려면 연결하고 disk0을 읽으세요."
+
+#: Maps
+msgid "Natural Earth"
+msgstr "Natural Earth"
+
+#. {0} = UserMap.OsmLimit(c.Layer)
+#: Maps
+msgid "OpenStreetMap, areas up to {0:0.#} sq. degrees"
+msgstr "OpenStreetMap, 최대 {0:0.#} 제곱도 영역"
+
+#: Maps
+msgid "OpenStreetMap"
+msgstr "OpenStreetMap"
+
+#: Maps
+msgid "Natural Earth (area too large for OpenStreetMap)"
+msgstr "Natural Earth (OpenStreetMap에는 영역이 너무 넓음)"
+
+#: Maps
+msgid "Area {0:0.0000}..{1:0.0000}° N, {2:0.0000}..{3:0.0000}° E   ({4:0.#} x {5:0.#} km)"
+msgstr "영역 북위 {0:0.0000}..{1:0.0000}°, 동경 {2:0.0000}..{3:0.0000}°   ({4:0.#} x {5:0.#} km)"
+
+#: Maps
+msgid "Press Preview to get "
+msgstr "미리보기를 누르면 가져옵니다: "
+
+#: Maps
+msgid " and see the size."
+msgstr " - 크기도 볼 수 있습니다."
+
+#: Maps
+msgid "Working out the size ..."
+msgstr "크기를 계산하는 중 ..."
+
+#: Maps
+msgid "Could not build: "
+msgstr "만들지 못했습니다: "
+
+#: Maps
+msgid "Natural Earth "
+msgstr "Natural Earth "
+
+#: Maps
+msgid "no OpenStreetMap data"
+msgstr "OpenStreetMap 데이터 없음"
+
+#: Maps
+msgid "Reading the map data ..."
+msgstr "지도 데이터를 읽는 중 ..."
+
+#. {0} = x.Items
+#: Maps
+msgid "{0:N0} names"
+msgstr "지명 {0:N0}개"
+
+#. {0} = x.Items, {1} = x.Points
+#: Maps
+msgid "{0:N0} lines, {1:N0} pts"
+msgstr "선 {0:N0}개, 점 {1:N0}개"
+
+#. {0} = Kb(r.Stored), {1} = Kb(r.Image.Length)
+#: Maps
+msgid "{0} on disk0 (compressed), {1} as read by the apps"
+msgstr "disk0에서 {0} (압축), 앱이 읽을 때 {1}"
+
+#: Maps
+msgid "Connect to the radio to check the space on disk0 (400 KB, 548 KB with Dock 9+; shared with recordings)."
+msgstr "disk0의 공간을 확인하려면 무전기에 연결하세요 (400 KB, Dock 9 이상 548 KB. 녹음과 함께 사용)."
+
+#. {0} = free / 1024, {1} = file
+#: Maps
+msgid "Too big: disk0 has {0} KB for it ({1}). Pick a smaller area, a lower precision or fewer layers."
+msgstr "너무 큽니다: disk0에서 쓸 수 있는 공간 {0} KB ({1}). 더 작은 영역, 낮은 정밀도, 적은 레이어를 고르세요."
+
+#. {0} = free / 1024, {1} = (free - need) / 1024, {2} = file
+#: Maps
+msgid "Fits: disk0 has {0} KB for it, {1} KB stay free.  File: {2}"
+msgstr "들어갑니다: disk0에서 쓸 수 있는 공간 {0} KB, {1} KB가 남습니다.  파일: {2}"
+
+#: Maps
+msgid " (replaces the one on the radio)"
+msgstr " (무전기의 것을 바꿈)"
+
+#: Maps
+msgid "Select an area on the map first."
+msgstr "먼저 지도에서 영역을 선택하세요."
+
+#: Maps
+msgid "Tick at least one layer."
+msgstr "레이어를 하나 이상 고르세요."
+
+#: Maps
+msgid "Making the map"
+msgstr "지도를 만드는 중"
+
+#: Maps
+msgid "Building the map ..."
+msgstr "지도를 만드는 중 ..."
+
+#: Maps
+msgid "Make a preview first."
+msgstr "먼저 미리보기를 만드세요."
+
+#: Maps
+msgid "Save the map"
+msgstr "지도 저장"
+
+#: Maps
+msgid "Reading the maps on disk0"
+msgstr "disk0의 지도를 읽는 중"
+
+#: Maps
+msgid "   (header not read)"
+msgstr "   (헤더를 읽지 못함)"
+
+#. {0} = l!.FreeBytes / 1024, {1} = l.TotalBytes / 1024, {2} = rows.Count
+#: Maps
+msgid "disk0: {0} KB free of {1} KB   ·   {2} map(s) on the radio"
+msgstr "disk0: {1} KB 중 {0} KB 비어 있음   ·   무전기의 지도 {2}개"
+
+#: Maps
+msgid "Write the map"
+msgstr "지도 쓰기"
+
+#. {0} = file, {1} = Kb(nf.Payload.Length), {2} = (old.Count > 0 ? L.T("\nThe map with this name on the rad...
+#: Maps
+msgid "Write {0} ({1}) to disk0?{2}\nThe radio restarts afterwards."
+msgstr "{0} ({1}) - disk0에 쓸까요?{2}\n끝나면 무전기가 다시 시작됩니다."
+
+#: Maps
+msgid "\nThe map with this name on the radio is replaced."
+msgstr "\n무전기에 있는 같은 이름의 지도를 바꿉니다."
+
+#: Maps
+msgid "Writing the map to disk0"
+msgstr "지도를 disk0에 쓰는 중"
+
+#. {0} = file
+#: Maps
+msgid "Map written: {0}"
+msgstr "지도를 썼습니다: {0}"
+
+#: Maps
+msgid "Delete the map"
+msgstr "지도 삭제"
+
+#. {0} = m.File.Name
+#. {0} = f.Name
+#: Maps Tle
+msgid "Delete {0} from disk0?\nThe radio restarts afterwards."
+msgstr "{0} - disk0에서 삭제할까요?\n끝나면 무전기가 다시 시작됩니다."
+
+#: Maps
+msgid "Deleting the map"
+msgstr "지도를 삭제하는 중"
+
+#: Monitor
+msgid "PC Monitor"
+msgstr "PC 모니터"
+
+#: Monitor
+msgid "The radio as a small extra screen of the PC (a virtual monitor)"
+msgstr "무전기를 PC의 작은 추가 화면으로 (가상 모니터)"
+
+#: Monitor PcAudio
+msgid "Not connected."
+msgstr "연결 안 됨."
+
+#: Monitor
+msgid "1  Install the Virtual Display Driver (github.com/VirtualDrivers/Virtual-Display-Driver, the most used virtual monitor of Windows).\n2  Make sure it offers 640 x 480 (Virtual Driver Control, or C:\\VirtualDisplayDriver\\vdd_settings.xml, then restart the driver).\n3  Windows Settings > Display: pick the new display, 640 x 480, orientation Portrait, \"Extend these displays\" - a monitor of its own.\n4  Install the app PC Monitor (pcmon.cpk) on the radio, connect the programming cable, then Connect here.\nAny other monitor works too: it always fills the radio's 240 x 320 screen with its proportions kept - what does not fit the radio's 3:4 portrait shape is cut at the edges (a 16:9 monitor shows its centre). Windows dragged onto the virtual monitor show on the radio."
+msgstr "1  Virtual Display Driver를 설치합니다 (github.com/VirtualDrivers/Virtual-Display-Driver, 가장 널리 쓰이는 Windows 가상 모니터).\n2  640 x 480을 제공하는지 확인합니다 (Virtual Driver Control 또는 C:\\VirtualDisplayDriver\\vdd_settings.xml, 그다음 드라이버 다시 시작).\n3  Windows 설정 > 디스플레이: 새 디스플레이를 고르고 640 x 480, 방향 세로, \"디스플레이 확장\"으로 설정합니다.\n4  무전기에 PC Monitor 앱(pcmon.cpk)을 설치하고 프로그래밍 케이블을 연결한 뒤 여기에서 연결을 누릅니다.\n다른 모니터도 됩니다. 비율을 유지한 채 무전기의 240 x 320 화면을 채우고, 3:4 세로 화면에 맞지 않는 가장자리는 잘립니다 (16:9 모니터는 가운데가 보임). 가상 모니터로 끌어 놓은 창이 무전기에 나옵니다."
+
+#: Monitor
+msgid "No virtual monitor found: see the setup steps (any monitor can be used meanwhile)."
+msgstr "가상 모니터를 찾지 못했습니다. 설정 단계를 보세요 (그동안 다른 모니터를 쓸 수 있습니다)."
+
+#: Monitor
+msgid "Stopping transfer…"
+msgstr "전송을 멈추는 중…"
+
+#: Monitor PcAudio Remote
+msgid "Connect to the radio (Dock firmware) on the programming cable first."
+msgstr "먼저 프로그래밍 케이블로 무전기(Dock 펌웨어)에 연결하세요."
+
+#: Monitor
+msgid "Pick a monitor."
+msgstr "모니터를 고르세요."
+
+#: Monitor
+msgid "Starting PC Monitor on the radio…"
+msgstr "무전기에서 PC Monitor를 시작하는 중…"
+
+#: Monitor PcAudio
+msgid "Disconnected: the radio is a radio again (CAT on the cable)."
+msgstr "연결을 끊었습니다. 무전기는 다시 무전기로 동작합니다 (케이블은 CAT)."
+
+#: Monitor
+msgid "The app PC Monitor is not installed on the radio (page Apps: pcmon.cpk)."
+msgstr "무전기에 PC Monitor 앱이 없습니다 (앱 페이지: pcmon.cpk)."
+
+#: Monitor
+msgid "The radio did not start PC Monitor."
+msgstr "무전기가 PC Monitor를 시작하지 못했습니다."
+
+#: Monitor
+msgid "PC Monitor did not answer on the cable."
+msgstr "PC Monitor가 케이블로 답하지 않았습니다."
+
+#. {0} = ms.Version, {1} = MonitorStream.MinVersion
+#: Monitor
+msgid "The PC Monitor app on the radio is too old (protocol {0}, needs {1}): install pcmon.cpk 1.4 from the Apps page."
+msgstr "무전기의 PC Monitor 앱이 너무 오래되었습니다 (프로토콜 {0}, {1} 필요). 앱 페이지에서 pcmon.cpk 1.4를 설치하세요."
+
+#: Monitor PcAudio Remote
+msgid "The link was lost while changing the speed."
+msgstr "속도를 바꾸는 중에 연결이 끊겼습니다."
+
+#. {0} = mon, {1} = baud, {2} = (Fast && baud != 921600 ? L.T(" (921600 failed)") : "")
+#: Monitor
+msgid "Live: {0}  ->  RT-950 at {1} baud{2}"
+msgstr "동작 중: {0}  ->  RT-950, {1} baud{2}"
+
+#: Monitor
+msgid " (921600 failed)"
+msgstr " (921600 실패)"
+
+#. {0} = ms.Naks, {1} = ms.Timeouts
+#: Monitor
+msgid "   resent {0} + {1} (lost bytes)"
+msgstr "   재전송 {0} + {1} (잃어버린 바이트)"
+
+#. {0} = f / s, {1} = b / s / 1024, {2} = ms.Baud, {3} = ms.Frames, {4} = ms.BytesSent / 1024, {5} = lost
+#: Monitor
+msgid "{0:0.0} fps   {1:0.0} KB/s   {2} Bd   {3} frames   {4} KB in all{5}"
+msgstr "{0:0.0} fps   {1:0.0} KB/s   {2} Bd   프레임 {3}   모두 {4} KB{5}"
+
+#: Monitor
+msgid "Stopped: the radio left PC Monitor (EXIT). Baud restored."
+msgstr "중지됨: 무전기가 PC Monitor를 끝냈습니다 (EXIT). 속도를 되돌렸습니다."
+
+#: Monitor
+msgid "PC Monitor stopped answering (link overflow or the app exited). Baud restored — try Connect again."
+msgstr "PC Monitor가 답하지 않습니다 (데이터 넘침 또는 앱 종료). 속도를 되돌렸으니 다시 연결해 보세요."
+
+#. {0} = Name, {1} = Rate / 1000.0, {2} = (Codec == PcAudioStream.CodecIma ? "IMA ADPCM" : L.T("PCM..., {3} = BytesPerSecond / 1024.0
+#: PcAudio
+msgid "{0}  —  {1:0.#} kHz {2}, {3:0.0} KB/s"
+msgstr "{0}  —  {1:0.#} kHz {2}, {3:0.0} KB/s"
+
+#: PcAudio
+msgid "PCM 8 bit"
+msgstr "PCM 8비트"
+
+#: PcAudio
+msgid "PC Audio"
+msgstr "PC 오디오"
+
+#: PcAudio
+msgid "The radio as a sound card of the PC: PC sound to the radio, the radio's audio to the PC"
+msgstr "무전기를 PC의 사운드 카드로: PC 소리는 무전기로, 무전기 소리는 PC로"
+
+#: PcAudio
+msgid "1  Install the app PC Audio (pcaudio.cpk) on the radio and connect the programming cable.\n2  Source: a playback device (\"what it plays\" - whatever Windows plays there goes to the radio) or an input (a microphone, line in).\n   Tip: a virtual cable (VB-Audio Cable) as the source lets one program send to the radio while you keep hearing the PC.\n3  Radio audio to: a playback device where the radio's receiver audio is played (a virtual cable's input for a digital mode program).\n4  Quality: Standard (16 kHz) runs on 115200 Bd; High and Hi-Fi need the fast link (230400 Bd and up).\nON AIR from the PC works only after the radio allows it: App Settings > PC Audio > PC may key ON AIR (V/M on the radio always works).\nCAT while live (Dock 1.7, PC Audio 1.1): the COM port belongs to the Manager now, so programs reach the radio on TCP 127.0.0.1:4532 -\n   WSJT-X / JTDX / fldigi / logging programs: rig \"Hamlib NET rigctl\", network server 127.0.0.1:4532, PTT method CAT (PTT = ON AIR with the PC's audio).\n   Programs with FT-817 over TCP send raw FT-817 frames to the same port (told apart by the first byte)."
+msgstr "1  무전기에 PC Audio 앱(pcaudio.cpk)을 설치하고 프로그래밍 케이블을 연결합니다.\n2  입력: 재생 장치(\"재생되는 소리\" - Windows가 거기서 재생하는 소리가 무전기로 갑니다) 또는 입력 장치(마이크, 라인 입력).\n   도움말: 가상 케이블(VB-Audio Cable)을 입력으로 쓰면 PC 소리를 들으면서 한 프로그램만 무전기로 보낼 수 있습니다.\n3  무전기 소리 출력: 무전기의 수신음을 재생할 장치 (디지털 모드 프로그램에는 가상 케이블의 입력).\n4  품질: Standard(16 kHz)는 115200 Bd에서 됩니다. High와 Hi-Fi는 빠른 연결(230400 Bd 이상)이 필요합니다.\nPC에서 ON AIR는 무전기가 허용해야 됩니다: App Settings > PC Audio > PC may key ON AIR (무전기의 V/M은 항상 됨).\n연결 중 CAT (Dock 1.7, PC Audio 1.1): COM 포트를 매니저가 쓰므로, 다른 프로그램은 TCP 127.0.0.1:4532로 무전기에 접속합니다 -\n   WSJT-X / JTDX / fldigi / 로깅 프로그램: 무전기 \"Hamlib NET rigctl\", 네트워크 서버 127.0.0.1:4532, PTT 방식 CAT (PTT = PC 소리로 ON AIR).\n   TCP로 FT-817을 쓰는 프로그램은 같은 포트에 FT-817 프레임을 그대로 보냅니다 (첫 바이트로 구별)."
+
+#: PcAudio
+msgid "No sound device found."
+msgstr "사운드 장치가 없습니다."
+
+#: PcAudio Remote
+msgid "Stopping…"
+msgstr "멈추는 중…"
+
+#: PcAudio
+msgid "The radio does not allow ON AIR from the PC: on the radio App Settings > PC Audio > PC may key ON AIR (or press V/M on the radio)."
+msgstr "무전기가 PC의 ON AIR를 허용하지 않습니다. 무전기에서 App Settings > PC Audio > PC may key ON AIR (또는 무전기의 V/M)."
+
+#: PcAudio
+msgid "Pick a sound source."
+msgstr "입력 소리를 고르세요."
+
+#: PcAudio
+msgid "Starting PC Audio on the radio…"
+msgstr "무전기에서 PC Audio를 시작하는 중…"
+
+#: PcAudio
+msgid "The app PC Audio is not installed on the radio (page Apps: pcaudio.cpk)."
+msgstr "무전기에 PC Audio 앱이 없습니다 (앱 페이지: pcaudio.cpk)."
+
+#: PcAudio
+msgid "The radio did not start PC Audio."
+msgstr "무전기가 PC Audio를 시작하지 못했습니다."
+
+#: PcAudio
+msgid "PC Audio did not answer on the cable."
+msgstr "PC Audio가 케이블로 답하지 않았습니다."
+
+#: PcAudio
+msgid "PC Audio did not take the stream format."
+msgstr "PC Audio가 스트림 형식을 받아들이지 않았습니다."
+
+#: PcAudio
+msgid "The sound source could not be opened: "
+msgstr "입력 소리를 열지 못했습니다: "
+
+#: PcAudio
+msgid "Radio audio output: "
+msgstr "무전기 소리 출력: "
+
+#: PcAudio
+msgid "The radio refused ON AIR from the PC (App Settings > PC Audio > PC may key ON AIR)."
+msgstr "무전기가 PC의 ON AIR를 거부했습니다 (App Settings > PC Audio > PC may key ON AIR)."
+
+#: PcAudio
+msgid "The radio could not go ON AIR (TX band limits or busy)."
+msgstr "무전기가 ON AIR로 가지 못했습니다 (송신 밴드 제한 또는 사용 중)."
+
+#. {0} = cat.Port
+#: PcAudio
+msgid ";  CAT on 127.0.0.1:{0}"
+msgstr ";  CAT: 127.0.0.1:{0}"
+
+#. {0} = CatPort, {1} = ex.Message
+#: PcAudio
+msgid "CAT port {0}: {1}"
+msgstr "CAT 포트 {0}: {1}"
+
+#: PcAudio
+msgid ";  no CAT (PC Audio 1.1 and Dock 1.7 needed)"
+msgstr ";  CAT 없음 (PC Audio 1.1과 Dock 1.7 필요)"
+
+#. {0} = src.Name, {1} = qq.Rate / 1000.0, {2} = baud
+#: PcAudio
+msgid "Live: {0}  ->  RT-950, {1:0.#} kHz at {2} Bd"
+msgstr "동작 중: {0}  ->  RT-950, {1:0.#} kHz, {2} Bd"
+
+#. {0} = q.Name
+#: PcAudio
+msgid " ({0} needs a faster link)"
+msgstr " ({0}에는 더 빠른 연결이 필요합니다)"
+
+#. {0} = outDev.Name
+#: PcAudio
+msgid ";  radio audio -> {0}"
+msgstr ";  무전기 소리 -> {0}"
+
+#. {0} = b / s / 1024, {1} = ps.Baud, {2} = ps.FramesSent, {3} = st.Fill * 1000 / Math.Max(1, ps.Rate), {4} = st.Underruns, {5} = st.Damaged, {6} = ps.UplinkFrames
+#: PcAudio
+msgid "{0:0.0} KB/s   {1} Bd   {2} frames   radio buffer {3} ms   underruns {4}   damaged {5}   radio audio {6} frames"
+msgstr "{0:0.0} KB/s   {1} Bd   프레임 {2}   무전기 버퍼 {3} ms   버퍼 부족 {4}   손상 {5}   무전기 소리 프레임 {6}"
+
+#. {0} = cat.Commands, {1} = cat.Clients
+#: PcAudio
+msgid "   CAT {0} commands, {1} client(s)"
+msgstr "   CAT 명령 {0}개, 클라이언트 {1}개"
+
+#: PcAudio
+msgid "Stopped: the radio left PC Audio (EXIT). Baud restored."
+msgstr "중지됨: 무전기가 PC Audio를 끝냈습니다 (EXIT). 속도를 되돌렸습니다."
+
+#: Prefs
+msgid "Settings"
+msgstr "설정"
+
+#: Prefs
+msgid "AI assistant, emulator and apps folder"
+msgstr "언어, AI 어시스턴트, 에뮬레이터, 앱 폴더"
+
+#: Prefs
+msgid "Automatic (the language of this PC)"
+msgstr "자동 (이 PC의 언어)"
+
+#: Prefs
+msgid "The Manager's texts are in English. A translation is one text file (.po) in the language folder: no programming, see docs/TRANSLATING.md."
+msgstr "매니저의 원문은 영어입니다. 번역은 언어 폴더의 텍스트 파일(.po) 하나이며 프로그래밍이 필요 없습니다. docs/TRANSLATING.md를 보세요."
+
+#. {0} = c.Name, {1} = c.Texts.Count
+#: Prefs
+msgid "{0}: {1} texts translated; the others show in English."
+msgstr "{0}: {1}개 문구 번역됨. 나머지는 영어로 나옵니다."
+
+#. {0} = c.Translator
+#: Prefs
+msgid "Translation: {0}."
+msgstr "번역: {0}."
+
+#. {0} = c.Problems.Count, {1} = string.Join(" | ", c.Problems.Take(3))
+#: Prefs
+msgid "{0} texts are not used because their {{0}} places differ from the English text: {1}"
+msgstr "{{0}} 자리가 영어 원문과 달라 쓰지 않은 문구 {0}개: {1}"
+
+#: Prefs
+msgid "Choose a provider, paste its API key, load the models, pick one."
+msgstr "제공자를 고르고 API 키를 붙여 넣은 뒤, 모델을 불러와 하나를 고르세요."
+
+#: Prefs
+msgid "Not configured — set provider, key and model below."
+msgstr "설정되지 않음 — 제공자, 키, 모델을 정하세요 (설정 페이지)."
+
+#: Prefs
+msgid "Paste the API key first."
+msgstr "먼저 API 키를 붙여 넣으세요."
+
+#: Prefs
+msgid "No tool-capable chat model on this key."
+msgstr "이 키로 쓸 수 있는 도구 지원 채팅 모델이 없습니다."
+
+#. {0} = l.Count, {1} = Model
+#: Prefs
+msgid "{0} models. Using {1}."
+msgstr "모델 {0}개. {1} 사용."
+
+#: Prefs
+msgid "no tool-capable chat model on this API key"
+msgstr "이 API 키에는 도구를 지원하는 채팅 모델이 없습니다"
+
+#: Prefs
+msgid "Key removed from this PC."
+msgstr "이 PC에서 키를 지웠습니다."
+
+#: Prefs
+msgid "Emulator firmware: "
+msgstr "에뮬레이터 펌웨어: "
+
+#: Prefs
+msgid "Emulator firmware (newest Dock): "
+msgstr "에뮬레이터 펌웨어 (최신 Dock): "
+
+#: Prefs
+msgid "Emulator firmware: none found"
+msgstr "에뮬레이터 펌웨어: 없음"
+
+#: Prefs
+msgid "missing"
+msgstr "없음"
+
+#: Prefs
+msgid "Apps folder: none"
+msgstr "앱 폴더: 없음"
+
+#: Prefs
+msgid "Apps folder: "
+msgstr "앱 폴더: "
+
+#: Prefs
+msgid "Apps folder (next to Manager): "
+msgstr "앱 폴더 (매니저 옆): "
+
+#. {0} = kind
+#: Prefs
+msgid "{0}: not found (set path or build EmulatorCS)"
+msgstr "{0}: 찾지 못함 (경로를 정하거나 EmulatorCS를 빌드하세요)"
+
+#. {0} = kind, {1} = path
+#: Prefs
+msgid "{0}: missing — {1}"
+msgstr "{0}: 없음 — {1}"
+
+#: Prefs
+msgid "Firmware for the emulator (.BTF)"
+msgstr "에뮬레이터용 펌웨어 (.BTF)"
+
+#: Prefs
+msgid "Emulator CLI (Rt950Cli.exe)"
+msgstr "에뮬레이터 CLI (Rt950Cli.exe)"
+
+#: Prefs
+msgid "Emulator GUI (Rt950Emu.exe)"
+msgstr "에뮬레이터 GUI (Rt950Emu.exe)"
+
+#: Prefs
+msgid "Apps catalogue folder (.cpk / .cap)"
+msgstr "앱 카탈로그 폴더 (.cpk / .cap)"
+
+#: Qso
+msgid "The contacts logged in the radio (FT8 / FT4, CW, the QSO Log key)"
+msgstr "무전기에 기록된 교신 (FT8 / FT4, CW, QSO Log 키)"
+
+#: Qso
+msgid "Read the log from the radio."
+msgstr "무전기에서 로그를 읽으세요."
+
+#: Qso
+msgid "Reading the QSO log"
+msgstr "QSO 로그를 읽는 중"
+
+#: Qso
+msgid "The log is empty."
+msgstr "로그가 비어 있습니다."
+
+#: Qso
+msgid "Export ADIF"
+msgstr "ADIF 내보내기"
+
+#: Qso
+msgid "The radio's log is empty."
+msgstr "무전기의 로그가 비어 있습니다."
+
+#: Qso
+msgid "Save the QSO log (ADIF)"
+msgstr "QSO 로그 저장 (ADIF)"
+
+#: Qso
+msgid "Clear the radio's log?"
+msgstr "무전기의 로그를 지울까요?"
+
+#. {0} = _list.Count, {1} = n
+#: Qso
+msgid "{0} contacts are saved in {1}. Clear them in the radio so it has room for new ones?"
+msgstr "교신 {0}건을 {1}에 저장했습니다. 새 교신을 위해 무전기의 로그를 지울까요?"
+
+#: Qso
+msgid "Clear the radio's log"
+msgstr "무전기의 로그 지우기"
+
+#: Qso
+msgid "Keep them"
+msgstr "그대로 두기"
+
+#: Qso
+msgid "Saved and cleared: the radio's log is empty."
+msgstr "저장하고 지웠습니다. 무전기의 로그가 비었습니다."
+
+#: Qso
+msgid "The radio's log is cleared."
+msgstr "무전기의 로그를 지웠습니다."
+
+#: Qso
+msgid "The radio did not clear its log (firmware before 2026-12-02?)."
+msgstr "무전기가 로그를 지우지 않았습니다 (2026-12-02 이전 펌웨어?)."
+
+#: Qso
+msgid "Export CSV"
+msgstr "CSV 내보내기"
+
+#: Recordings
+msgid "Disk0"
+msgstr "Disk0"
+
+#: Recordings
+msgid "Files in the radio: recordings, ROMs, app data"
+msgstr "무전기 안의 파일: 녹음, ROM, 앱 데이터"
+
+#: Recordings
+msgid "Read disk0 from the radio."
+msgstr "무전기에서 disk0을 읽으세요."
+
+#: Recordings
+msgid "Writing the folder list"
+msgstr "폴더 목록을 쓰는 중"
+
+#: Recordings
+msgid "Read disk0 first."
+msgstr "먼저 disk0을 읽으세요."
+
+#: Recordings
+msgid "Folder names: 1-11 characters a-z 0-9 _ -"
+msgstr "폴더 이름: a-z 0-9 _ - 로 1-11자"
+
+#. {0} = d
+#: Recordings
+msgid "{0} exists."
+msgstr "{0}: 이미 있습니다."
+
+#. {0} = MaxFolders
+#: Recordings
+msgid "disk0 holds at most {0} folders."
+msgstr "disk0에는 폴더를 최대 {0}개 둘 수 있습니다."
+
+#. {0} = d
+#: Recordings
+msgid "{0} is not empty: delete its files first."
+msgstr "{0}: 비어 있지 않습니다. 먼저 안의 파일을 삭제하세요."
+
+#. {0} = d
+#: Recordings
+msgid "Delete the empty folder {0}?"
+msgstr "빈 폴더 {0} - 삭제할까요?"
+
+#. {0} = (l.TotalBytes - l.FreeBytes) / 1024, {1} = l.TotalBytes / 1024, {2} = l.FreeBytes / 1024
+#: Recordings
+msgid "{0} KB used of {1} KB  ·  {2} KB free"
+msgstr "{1} KB 중 {0} KB 사용  ·  {2} KB 비어 있음"
+
+#. {0} = l.FreeBytes / 1024, {1} = Session.FormatSpan(sec24)
+#: Recordings
+msgid "No files. {0} KB free (about {1} of speech at 24 kbit/s)."
+msgstr "파일 없음. {0} KB 비어 있음 (24 kbit/s 음성 약 {1})."
+
+#. {0} = l.Files.Count, {1} = l.FreeBytes / 1024, {2} = Session.FormatSpan(sec24)
+#: Recordings
+msgid "{0} files  ·  {1} KB free  ·  about {2} more speech at 24 kbit/s"
+msgstr "파일 {0}개  ·  {1} KB 비어 있음  ·  24 kbit/s 음성 약 {2} 더 가능"
+
+#. {0} = f.Name
+#. {0} = g.Name
+#: Recordings Settings SharedData
+msgid "Reading {0}"
+msgstr "{0} 읽는 중"
+
+#: Recordings
+msgid "This file is not audio."
+msgstr "이 파일은 소리 파일이 아닙니다."
+
+#: Recordings
+msgid "Save as WAV"
+msgstr "WAV로 저장"
+
+#: Recordings
+msgid "Save the recording"
+msgstr "녹음 저장"
+
+#: Recordings
+msgid "Import WAV / MP3 / recordings"
+msgstr "WAV / MP3 / 녹음 가져오기"
+
+#. {0} = need / 1024, {1} = _list.FreeBytes / 1024
+#: Recordings
+msgid "The files need {0} KB, disk0 has {1} KB free. Delete recordings first or choose a lower bit rate."
+msgstr "파일에 {0} KB가 필요하지만 disk0에는 {1} KB가 비어 있습니다. 먼저 녹음을 지우거나 비트 전송률을 낮추세요."
+
+#. {0} = what
+#: Recordings
+msgid "Write {0} to the radio?\nThe radio restarts afterwards."
+msgstr "{0} - 무전기에 쓸까요?\n끝나면 무전기가 다시 시작됩니다."
+
+#: Recordings SharedData
+msgid "Writing to disk0"
+msgstr "disk0에 쓰는 중"
+
+#: Recordings
+msgid "Upload files to disk0"
+msgstr "disk0에 파일 업로드"
+
+#. {0} = pf.Name
+#: Recordings
+msgid "{0} is empty."
+msgstr "{0}: 빈 파일입니다."
+
+#. {0} = pf.Name, {1} = nm
+#: Recordings
+msgid "{0}: another file would get the same name ({1})."
+msgstr "{0}: 다른 파일과 이름이 같아집니다 ({1})."
+
+#. {0} = pf.Name
+#: Recordings
+msgid "{0} is not a CFNT font (make one with sdk/tools/mkfontpack.py)."
+msgstr "{0}: CFNT 글꼴이 아닙니다 (sdk/tools/mkfontpack.py로 만드세요)."
+
+#. {0} = pf.Name
+#: Recordings
+msgid "{0} does not compress: stored as it is."
+msgstr "{0}: 압축되지 않아 그대로 저장합니다."
+
+#: Recordings
+msgid "PeanutGB cannot use these .gb files"
+msgstr "PeanutGB에서 쓸 수 없는 .gb 파일입니다"
+
+#. {0} = need / 1024, {1} = free / 1024
+#: Recordings
+msgid "The files need {0} KB, disk0 has {1} KB free. Delete files first."
+msgstr "파일에 {0} KB가 필요하지만 disk0에는 {1} KB가 비어 있습니다. 먼저 파일을 지우세요."
+
+#. {0} = a.Name, {1} = (a.Payload.Length + 1023) / 1024
+#: Recordings
+msgid "{0} ({1} KB, compressed)"
+msgstr "{0} ({1} KB, 압축)"
+
+#. {0} = string.Join(", ", replace.Select(f => f.Name))
+#: Recordings
+msgid "\n{0} will be replaced."
+msgstr "\n{0}: 바뀝니다."
+
+#: Recordings
+msgid "Save the SSTV picture"
+msgstr "SSTV 그림 저장"
+
+#: Recordings
+msgid "Save the file"
+msgstr "파일 저장"
+
+#. {0} = files.Count, {1} = string.Join(", ", files.Take(5).Select(x => x.Name)), {2} = (files.Count > 5 ? ", …" : "")
+#: Recordings
+msgid "{0} files ({1}{2})"
+msgstr "파일 {0}개 ({1}{2})"
+
+#. {0} = what
+#: Recordings
+msgid "Delete {0} from the radio?"
+msgstr "{0} - 무전기에서 삭제할까요?"
+
+#: Recordings
+msgid "The radio restarts afterwards."
+msgstr "끝나면 무전기가 다시 시작됩니다."
+
+#: Remote
+msgid "Remote"
+msgstr "원격"
+
+#: Remote
+msgid "Web transceiver: the radio from a PC or smartphone browser on the network"
+msgstr "웹 송수신기: 네트워크의 PC나 스마트폰 브라우저에서 무전기 사용"
+
+#: Remote
+msgid "Not running."
+msgstr "실행 중이 아닙니다."
+
+#: Remote
+msgid "1  Install the app CEC Remote (remote.cpk) on the radio, connect the programming cable and this Manager.\n2  Start: the Manager starts CEC Remote on the radio and its web server on this PC.\n3  Open one of the addresses below on a PC or a smartphone in the same network (Wi-Fi). A PC and a phone get their own layouts.\n4  The receiver audio plays in the browser (press Start there). PTT needs the browser's microphone: browsers allow it only on HTTPS or on this PC (localhost) -\n   on a phone open the https:// address and accept the certificate once (it is made by this Manager for your network).\n5  Windows may ask to allow the Manager through its firewall (private networks) the first time.\nTX from the web works when \"Allow TX from the web\" is on here and the radio allows it: App Settings > CEC Remote > Remote may transmit. The radio's TX band limits and time-out apply."
+msgstr "1  무전기에 CEC Remote 앱(remote.cpk)을 설치하고, 프로그래밍 케이블과 이 매니저를 연결합니다.\n2  시작: 매니저가 무전기에서 CEC Remote를, 이 PC에서 웹 서버를 시작합니다.\n3  같은 네트워크(Wi-Fi)의 PC나 스마트폰에서 아래 주소 중 하나를 엽니다. PC와 휴대폰은 화면 배치가 다릅니다.\n4  수신음은 브라우저에서 재생됩니다(거기서 Start를 누르세요). PTT에는 브라우저의 마이크가 필요하며, 브라우저는 HTTPS이거나 이 PC(localhost)일 때만 마이크를 허용합니다 -\n   휴대폰에서는 https:// 주소를 열고 인증서를 한 번 허용하세요(이 매니저가 내 네트워크용으로 만든 것입니다).\n5  처음에는 Windows가 방화벽(개인 네트워크)에서 매니저를 허용할지 물을 수 있습니다.\n웹에서 송신하려면 여기의 \"웹에서 송신 허용\"을 켜고 무전기도 허용해야 합니다: App Settings > CEC Remote > Remote may transmit. 무전기의 송신 밴드 제한과 시간 제한이 적용됩니다."
+
+#: Remote
+msgid "Starting CEC Remote on the radio…"
+msgstr "무전기에서 CEC Remote를 시작하는 중…"
+
+#: Remote
+msgid "Stopped: the radio is a radio again (CAT on the cable)."
+msgstr "중지됨: 무전기는 다시 무전기로 동작합니다 (케이블은 CAT)."
+
+#: Remote
+msgid "The app CEC Remote is not installed on the radio (page Apps: remote.cpk)."
+msgstr "무전기에 CEC Remote 앱이 없습니다 (앱 페이지: remote.cpk)."
+
+#: Remote
+msgid "The radio did not start CEC Remote."
+msgstr "무전기가 CEC Remote를 시작하지 못했습니다."
+
+#: Remote
+msgid "CEC Remote did not answer on the cable."
+msgstr "CEC Remote가 케이블로 답하지 않았습니다."
+
+#: Remote
+msgid "CEC Remote did not take the TX audio format."
+msgstr "CEC Remote가 송신 오디오 형식을 받아들이지 않았습니다."
+
+#. {0} = ex.Message
+#: Remote
+msgid "CAT port: {0}"
+msgstr "CAT 포트: {0}"
+
+#. {0} = baud, {1} = web.Port
+#: Remote
+msgid "Live: CEC Remote at {0} Bd, web server on port {1}"
+msgstr "동작 중: CEC Remote {0} Bd, 웹 서버 포트 {1}"
+
+#. {0} = web.TlsPort
+#: Remote
+msgid " and HTTPS {0}"
+msgstr ", HTTPS {0}"
+
+#: Remote
+msgid " (no HTTPS certificate)"
+msgstr " (HTTPS 인증서 없음)"
+
+#. {0} = cat.Port
+#: Remote
+msgid ", CAT on 127.0.0.1:{0}"
+msgstr ", CAT: 127.0.0.1:{0}"
+
+#: Remote
+msgid "  -  TX from the web off"
+msgstr "  -  웹 송신 꺼짐"
+
+#. {0} = baud, {1} = ps.Caps
+#: Remote
+msgid "live at {0} Bd, caps {1:X2}"
+msgstr "{0} Bd로 연결 중, caps {1:X2}"
+
+#. {0} = web.Clients, {1} = b / s / 1024, {2} = br.StateFrames, {3} = br.ScopeRows, {4} = ps.UplinkFrames, {5} = br.Commands, {6} = ps.CatFrames
+#: Remote
+msgid "{0} browser(s)   radio -> PC {1:0.0} KB/s   state {2}   scope rows {3}   audio {4} frames   commands {5}   CAT {6}"
+msgstr "브라우저 {0}개   무전기 -> PC {1:0.0} KB/s   상태 {2}   스코프 줄 {3}   오디오 프레임 {4}   명령 {5}   CAT {6}"
+
+#: Remote
+msgid "Stopped: the radio left CEC Remote (EXIT)."
+msgstr "중지됨: 무전기가 CEC Remote를 끝냈습니다 (EXIT)."
+
+#: Repeaters
+msgid "Repeaters & places"
+msgstr "중계기 & 장소"
+
+#: Repeaters
+msgid "Repeater list and places for the Dock (repeater mode, alerts, maps)"
+msgstr "Dock용 중계기 목록과 장소 (중계기 모드, 알림, 지도)"
+
+#. {0} = Repeaters.Count, {1} = Places.Count
+#: Repeaters
+msgid "{0} repeaters, {1} places (kept on this PC)."
+msgstr "중계기 {0}개, 장소 {1}개 (이 PC에 보관)."
+
+#: Repeaters
+msgid "Import repeaters (CSV)"
+msgstr "중계기 가져오기 (CSV)"
+
+#: Repeaters
+msgid "No repeater could be read from this file."
+msgstr "이 파일에서 읽을 수 있는 중계기가 없습니다."
+
+#: Repeaters
+msgid "No repeaters in that file. Columns: "
+msgstr "파일에 중계기가 없습니다. 열: "
+
+#. {0} = l.Count, {1} = bad.Count
+#: Repeaters
+msgid "{0} repeaters imported, {1} lines skipped"
+msgstr "중계기 {0}개를 가져왔고 {1}줄을 건너뛰었습니다"
+
+#. {0} = l.Count
+#: Repeaters
+msgid "{0} repeaters imported."
+msgstr "중계기 {0}개를 가져왔습니다."
+
+#: Repeaters
+msgid "Export repeaters"
+msgstr "중계기 내보내기"
+
+#: Repeaters
+msgid "Import places (CSV)"
+msgstr "장소 가져오기 (CSV)"
+
+#: Repeaters
+msgid "No places in that file. Columns: "
+msgstr "파일에 장소가 없습니다. 열: "
+
+#. {0} = l.Count
+#: Repeaters
+msgid "{0} places imported."
+msgstr "장소 {0}개를 가져왔습니다."
+
+#: Repeaters
+msgid "Export places"
+msgstr "장소 내보내기"
+
+#: Repeaters
+msgid "Nothing to upload."
+msgstr "업로드할 것이 없습니다."
+
+#. {0} = Repeaters.Count, {1} = Places.Count
+#: Repeaters
+msgid "Write {0} repeaters and {1} places to disk0? The radio restarts."
+msgstr "중계기 {0}개와 장소 {1}개를 disk0에 쓸까요? 무전기가 다시 시작됩니다."
+
+#: Repeaters
+msgid "Uploading repeaters and places"
+msgstr "중계기와 장소를 업로드하는 중"
+
+#. {0} = Repeaters.Count, {1} = Places.Count
+#: Repeaters
+msgid "{0} repeaters, {1} places uploaded"
+msgstr "중계기 {0}개, 장소 {1}개를 업로드했습니다"
+
+#. {0} = t.MaxLen
+#: Settings
+msgid "up to {0} characters"
+msgstr "최대 {0}자"
+
+#: Settings
+msgid "Read the radio's TX bands first."
+msgstr "먼저 무전기의 송신 밴드를 읽으세요."
+
+#: Settings
+msgid "Nothing painted: Apply gives the radio its factory TX limits back."
+msgstr "칠한 곳 없음: 적용하면 무전기의 공장 송신 한계로 돌아갑니다."
+
+#: Settings
+msgid "No TX anywhere."
+msgstr "모든 송신 차단."
+
+#. {0} = Ranges.Count, {1} = TxBands.MaxRanges
+#: Settings
+msgid "{0} of {1} ranges: "
+msgstr "{1}개 중 {0}개 구간: "
+
+#: Settings
+msgid "Connect to the radio: every setting of its menu is here, grouped as on the radio."
+msgstr "무전기에 연결하세요. 무전기 메뉴의 모든 설정이 무전기와 같은 묶음으로 나옵니다."
+
+#: Settings
+msgid "PC link & FT8"
+msgstr "PC 연결 & FT8"
+
+#: Settings
+msgid "Only here: the CAT link and the FT8 / FT4 station (the radio's menu does not have them)"
+msgstr "여기에만 있음: CAT 연결과 FT8 / FT4 운용 정보 (무전기 메뉴에는 없음)"
+
+#: Settings
+msgid "Where the radio may transmit: paint the bands on the map"
+msgstr "무전기가 송신할 수 있는 곳: 지도에 밴드를 칠하세요"
+
+#: Settings
+msgid "Radio setup"
+msgstr "무전기 설정"
+
+#: Settings
+msgid "Every radio setting, the TX bands, CAT and FT8"
+msgstr "무전기의 모든 설정, 송신 밴드, CAT, FT8"
+
+#: Settings
+msgid "Reading the radio's settings ..."
+msgstr "무전기의 설정을 읽는 중 ..."
+
+#: Settings
+msgid "The radio's menu"
+msgstr "무전기의 메뉴"
+
+#. {0} = names.Count
+#: Settings
+msgid "{0} groups of the radio's menu. A change is made on the radio at once (saved, as chosen on the radio)."
+msgstr "무전기 메뉴 {0}개 묶음. 바꾸면 바로 무전기에 적용됩니다 (무전기에서 고른 것처럼 저장됨)."
+
+#. {0} = n
+#: Settings
+msgid "{0} settings"
+msgstr "설정 {0}개"
+
+#. {0} = it.Name
+#: Settings
+msgid "The radio refused {0}."
+msgstr "무전기가 거부했습니다: {0}."
+
+#. {0} = it.Name
+#: Settings
+msgid "The radio refused '{0}' (check the value; editors need Dock 1.5)."
+msgstr "무전기가 '{0}'을(를) 거부했습니다 (값을 확인하세요. 입력 항목은 Dock 1.5 필요)."
+
+#. {0} = it.Name
+#: Settings
+msgid "Open '{0}' on the radio? Its screen shows on the radio's display; finish it there."
+msgstr "무전기에서 '{0}'을(를) 열까요? 무전기 화면에 나오니 거기에서 마무리하세요."
+
+#. {0} = it.Name
+#: Settings
+msgid "'{0}' is open on the radio."
+msgstr "무전기에서 '{0}'이(가) 열렸습니다."
+
+#. {0} = it.Name
+#: Settings
+msgid "The radio could not open '{0}' now (an app running, transmitting, or a Dock before 1.5)."
+msgstr "무전기가 지금 '{0}'을(를) 열 수 없습니다 (앱 실행 중, 송신 중, 또는 Dock 1.5 이전)."
+
+#: Settings
+msgid "No answer from the radio."
+msgstr "무전기가 답하지 않습니다."
+
+#: Settings
+msgid "Writing settings"
+msgstr "설정을 쓰는 중"
+
+#. {0} = i
+#: Settings
+msgid "write failed at byte {0}"
+msgstr "{0}번째 바이트에서 쓰기 실패"
+
+#: Settings
+msgid "save failed"
+msgstr "저장 실패"
+
+#. {0} = n
+#: Settings
+msgid "{0} values written and saved"
+msgstr "값 {0}개를 쓰고 저장했습니다"
+
+#: Settings
+msgid "Cable speed changed"
+msgstr "케이블 속도가 바뀌었습니다"
+
+#. {0} = Xset.CatBauds[x.CableBaud]
+#: Settings
+msgid "The cable now runs at {0} baud. Disconnect and connect again with that speed."
+msgstr "케이블이 이제 {0} baud로 동작합니다. 연결을 끊고 그 속도로 다시 연결하세요."
+
+#: Settings
+msgid "Type two frequencies in MHz, the lower first (e.g. 144 and 148)."
+msgstr "MHz로 주파수 두 개를 낮은 것부터 입력하세요 (예: 144와 148)."
+
+#: Settings
+msgid "The radio transmits between 15 and 1400 MHz."
+msgstr "무전기는 15-1400 MHz에서 송신합니다."
+
+#. {0} = TxBands.MaxRanges, {1} = l.Count
+#: Settings
+msgid "The radio keeps at most {0} TX ranges ({1} painted): join or erase some."
+msgstr "무전기는 송신 구간을 최대 {0}개까지 저장합니다 ({1}개 칠함). 일부를 합치거나 지우세요."
+
+#: Settings
+msgid "Let the radio use its factory TX limits again?"
+msgstr "무전기의 공장 송신 한계로 되돌릴까요?"
+
+#: Settings
+msgid "Block TX everywhere?"
+msgstr "모든 송신을 차단할까요?"
+
+#. {0} = TxBands.Format(l)
+#: Settings
+msgid "Transmit in: {0}?"
+msgstr "송신 구간: {0} - 적용할까요?"
+
+#: Settings
+msgid "Setting the TX bands"
+msgstr "송신 밴드를 설정하는 중"
+
+#: Settings
+msgid "TX bands set"
+msgstr "송신 밴드를 설정했습니다"
+
+#: Settings
+msgid "In the radio: "
+msgstr "무전기의 설정: "
+
+#: Settings
+msgid "the factory TX limits."
+msgstr "공장 송신 한계."
+
+#: SharedData
+msgid "FM lists, satellites, shortwave stations, maps shared on the App Store"
+msgstr "앱 스토어에 공유된 FM 목록, 위성, 단파 방송국, 지도"
+
+#: SharedData
+msgid "Press Refresh to load the shared data."
+msgstr "공유 데이터를 불러오려면 새로 고침을 누르세요."
+
+#. {0} = r.Category, {1} = r.Region, {2} = r.D.Name, {3} = r.Size, {4} = r.D.Target, {5} = (r.D.Compress ? L.T(" (stored LZ4 compressed)"): ""), {6} = r.D.Uploader, {7} = (r.D.By.Length > 0 && r.D.By != r.D.Owner ? L.F($" (entry..., {8} = r.Updated, {9} = r.D.Sha256
+#: SharedData
+msgid "Category {0}  ·  region {1}  ·  file {2} ({3})\nGoes to disk0 {4}{5}\nShared by @{6}{7}  ·  {8}\nSHA-256 {9}"
+msgstr "분류 {0}  ·  지역 {1}  ·  파일 {2} ({3})\ndisk0 위치: {4}{5}\n공유: @{6}{7}  ·  {8}\nSHA-256 {9}"
+
+#: SharedData
+msgid " (stored LZ4 compressed)"
+msgstr " (LZ4로 압축 저장)"
+
+#. {0} = r.D.Owner
+#: SharedData
+msgid " (entry of @{0})"
+msgstr " (등록자 @{0})"
+
+#. {0} = r.D.Version, {1} = r.D.Notes
+#: SharedData
+msgid "\nNew in {0}: {1}"
+msgstr "\n{0}의 변경점: {1}"
+
+#: SharedData
+msgid "Loading the shared data …"
+msgstr "공유 데이터를 불러오는 중 …"
+
+#: SharedData
+msgid "Nothing shared yet. Share a file below!"
+msgstr "아직 공유된 것이 없습니다. 아래에서 파일을 공유해 보세요!"
+
+#. {0} = _all.Count, {1} = StoreClient.Url
+#: SharedData
+msgid "{0} shared files on the App Store  ·  {1}"
+msgstr "앱 스토어의 공유 파일 {0}개  ·  {1}"
+
+#. {0} = ex.Message
+#: SharedData
+msgid "The App Store could not be reached ({0}). Check the internet connection, then press Refresh."
+msgstr "앱 스토어에 연결하지 못했습니다 ({0}). 인터넷 연결을 확인한 뒤 새로 고침을 누르세요."
+
+#: SharedData
+msgid "Pick a file in the list."
+msgstr "목록에서 파일을 고르세요."
+
+#: SharedData
+msgid "Connect the radio (CEC Dock firmware) to write it into disk0."
+msgstr "disk0에 쓰려면 무전기(CEC Dock 펌웨어)를 연결하세요."
+
+#: SharedData
+msgid "Read disk0 to choose where it goes."
+msgstr "어디에 쓸지 고르려면 disk0을 읽으세요."
+
+#: SharedData
+msgid "Choose the disk0 file to overwrite."
+msgstr "덮어쓸 disk0 파일을 고르세요."
+
+#: SharedData
+msgid "Nothing on the radio is replaced."
+msgstr "무전기에서 바뀌는 파일은 없습니다."
+
+#: SharedData
+msgid "Replaces "
+msgstr "바뀌는 파일: "
+
+#: SharedData
+msgid " - backed up to the PC first."
+msgstr " - 먼저 PC에 백업합니다."
+
+#. {0} = string.Join(" + ", p.All.Select(f => f.Name)), {1} = (r.D.Compress ? " (LZ4)" : ""), {2} = r.Size, {3} = rep
+#: SharedData
+msgid "→ disk0 {0}{1}, {2}.  {3}"
+msgstr "→ disk0 {0}{1}, {2}.  {3}"
+
+#. {0} = _list.FreeBytes / 1024
+#: SharedData
+msgid "\ndisk0: {0} KB free."
+msgstr "\ndisk0: {0} KB 비어 있음."
+
+#: SharedData
+msgid "Save the shared file"
+msgstr "공유 파일 저장"
+
+#: SharedData
+msgid "Cannot write"
+msgstr "쓸 수 없음"
+
+#: SharedData
+msgid "No backup folder"
+msgstr "백업 폴더 없음"
+
+#: SharedData
+msgid "This copy of the Manager has no folder for backups, so it does not overwrite files. Add the file as a new one instead."
+msgstr "이 매니저에는 백업 폴더가 없어 파일을 덮어쓰지 않습니다. 대신 새 파일로 추가하세요."
+
+#. {0} = string.Join(", ", plan.Replace.Select(f => new DiskItem(f..., {1} = folder
+#: SharedData
+msgid "\n\nReplaced: {0}.\nA backup (.cecrec, the Disk0 page can import it) goes to {1} first."
+msgstr "\n\n바뀌는 파일: {0}.\n먼저 백업(.cecrec, Disk0 페이지에서 가져올 수 있음)을 {1}에 저장합니다."
+
+#. {0} = row.D.Title, {1} = row.D.Version, {2} = string.Join(" + ", plan.All.Select(f => f.Name)), {3} = (plan.All.Sum(f => f.Payload.Length) + 1023) / 1024, {4} = (plan.File.Flags != 0 ? ", LZ4" : ""), {5} = rep
+#: SharedData
+msgid "Write {0} {1} to disk0 as {2} ({3} KB{4})?{5}"
+msgstr "{0} {1} - disk0에 {2}(으)로 쓸까요? ({3} KB{4}){5}"
+
+#: SharedData
+msgid "\n\nThe radio restarts afterwards."
+msgstr "\n\n끝나면 무전기가 다시 시작됩니다."
+
+#: SharedData
+msgid "Back up and overwrite"
+msgstr "백업하고 덮어쓰기"
+
+#. {0} = string.Join(" + ", plan.All.Select(f => f.Name))
+#: SharedData
+msgid "{0} written and checked"
+msgstr "{0} 쓰기와 확인 완료"
+
+#. {0} = string.Join(", ", saved)
+#: SharedData
+msgid "Backup: {0}"
+msgstr "백업: {0}"
+
+#. {0} = row.D.Title, {1} = res.Detail
+#: SharedData
+msgid "{0} is on the radio: {1}"
+msgstr "{0} - 무전기에 썼습니다: {1}"
+
+#. {0} = res.Detail, {1} = folder
+#: SharedData
+msgid "Check failed: {0}. The backup is in {1}."
+msgstr "확인 실패: {0}. 백업은 {1}에 있습니다."
+
+#: SharedData
+msgid "No file chosen."
+msgstr "선택한 파일이 없습니다."
+
+#. {0} = files.Count
+#: SharedData
+msgid "✕ {0} files: share them one by one."
+msgstr "✕ 파일 {0}개: 하나씩 공유하세요."
+
+#. {0} = set.Stations.Count, {1} = set.Programs.Count
+#: SharedData
+msgid ", {0} stations with {1} programmes"
+msgstr ", 방송국 {0}개와 프로그램 {1}개"
+
+#. {0} = set.Stations.Count
+#: SharedData
+msgid ", {0} stations, no programme guide"
+msgstr ", 방송국 {0}개, 편성표 없음"
+
+#. {0} = string.Join(" + ", files.Select(f => f.Name)), {1} = from, {2} = what, {3} = target
+#: SharedData
+msgid "{0} from {1}: {2} → disk0 {3}"
+msgstr "{1}의 {0}: {2} → disk0 {3}"
+
+#. {0} = set.Stations.Count, {1} = (set.Programs.Count > 0 ? L.F($" and their programme guid..., {2} = FmPrograms.Language(set.Lang).Name
+#: SharedData
+msgid "{0} FM stations{1}, names in {2}. Source: "
+msgstr "FM 방송국 {0}개{1}, 이름 언어 {2}. 출처: "
+
+#. {0} = set.Programs.Count
+#: SharedData
+msgid " and their programme guide ({0} programmes)"
+msgstr "와 편성표 (프로그램 {0}개)"
+
+#: SharedData
+msgid "Choose a disk0 file."
+msgstr "disk0 파일을 고르세요."
+
+#: SharedData
+msgid "Choose the file to share"
+msgstr "공유할 파일 선택"
+
+#: SharedData
+msgid "this PC"
+msgstr "이 PC"
+
+#: SharedData
+msgid "Choose the file first (from the radio's disk0 or from this PC)."
+msgstr "먼저 파일을 고르세요 (무전기의 disk0 또는 이 PC)."
+
+#: SharedData
+msgid "Give it a title (3-60 characters)."
+msgstr "제목을 입력하세요 (3-60자)."
+
+#: SharedData
+msgid "Describe it: what is in it, where the data comes from, for which area (at least 20 characters)."
+msgstr "설명을 쓰세요: 무엇이 들어 있는지, 출처, 어느 지역인지 (20자 이상)."
+
+#: SharedData
+msgid "Save the zip to attach"
+msgstr "첨부할 zip 저장"
+
+#. {0} = path
+#: SharedData
+msgid "The store's form is open in your browser, filled in. Sign in to GitHub there if asked, drag {0} into the File field, tick the rule and Submit. The store checks the file and answers in the issue in about a minute; then it shows in this list (Refresh). The Manager never sees your GitHub password or a token."
+msgstr "내용이 채워진 스토어 양식이 브라우저에 열렸습니다. 필요하면 GitHub에 로그인하고, {0} 파일을 File 칸에 끌어다 놓고, 규칙에 체크한 뒤 제출하세요. 스토어가 파일을 검사해 약 1분 안에 이슈에 답하고, 그다음 이 목록에 나옵니다(새로 고침). 매니저는 GitHub 비밀번호나 토큰을 보지 않습니다."
+
+#: SwList
+msgid "All bands"
+msgstr "모든 밴드"
+
+#: SwList
+msgid "All languages"
+msgstr "모든 언어"
+
+#: SwList
+msgid "Broadcast schedule for the Si4732 radio"
+msgstr "Si4732 라디오용 방송 시간표"
+
+#: SwList
+msgid "No list yet: download the EiBi schedule or open a CSV."
+msgstr "목록이 없습니다. EiBi 시간표를 내려받거나 CSV를 여세요."
+
+#. {0} = label, {1} = _all.Count, {2} = Languages.Count - 1, {3} = sites, {4} = known - sites, {5} = _all.Count - known
+#: SwList
+msgid "{0}: {1} broadcasts, {2} languages. Transmitter coordinates: {3}; placed by country: {4}; not on the map: {5}."
+msgstr "{0}: 방송 {1}개, 언어 {2}개. 송신소 좌표: {3}, 국가로 배치: {4}, 지도에 없음: {5}."
+
+#: SwList
+msgid " This list has no coordinates: press \"Download latest (EiBi)\" to get them (your picks stay)."
+msgstr " 이 목록에는 좌표가 없습니다. \"최신 시간표 내려받기 (EiBi)\"를 누르면 받아 옵니다 (선택은 유지됨)."
+
+#: SwList
+msgid "Pick the stations to upload (tick them, or filter and press 'Select shown')."
+msgstr "업로드할 방송국을 고르세요 (체크하거나, 필터 후 '보이는 것 선택')."
+
+#. {0} = sel.Count, {1} = MaxStations
+#: SwList
+msgid "{0} picked: the radio holds {1} - pick fewer."
+msgstr "{0}개 선택: 무전기에는 {1}개까지 들어갑니다 - 줄이세요."
+
+#. {0} = langs, {1} = MaxLanguages
+#: SwList
+msgid "{0} languages picked: the radio's list holds {1} - filter by language."
+msgstr "{0}개 언어 선택: 무전기 목록에는 {1}개까지 들어갑니다 - 언어로 필터하세요."
+
+#. {0} = Rows.Count, {1} = sel.Count, {2} = exact, {3} = near, {4} = langs, {5} = raw / 1024.0
+#: SwList
+msgid "{0} shown · {1} picked (on the map: {2} with coordinates, {3} placed by country) · {4} languages · {5:0.#} KB (uploaded LZ4 compressed)"
+msgstr "{0}개 표시 · {1}개 선택 (지도: 좌표 {2}개, 국가로 배치 {3}개) · 언어 {4}개 · {5:0.#} KB (LZ4로 압축해 업로드)"
+
+#: SwList
+msgid "Downloading the EiBi schedule"
+msgstr "EiBi 시간표를 내려받는 중"
+
+#: SwList
+msgid "no EiBi schedule could be downloaded (internet?)"
+msgstr "EiBi 시간표를 내려받지 못했습니다 (인터넷 확인)"
+
+#: SwList
+msgid "the transmitter sites"
+msgstr "송신소 위치"
+
+#. {0} = System.IO.Path.GetFileName(from)
+#. {0} = src.Title
+#: SwList Tle
+msgid "{0} downloaded"
+msgstr "{0} 내려받음"
+
+#: SwList
+msgid "The download has no stations."
+msgstr "내려받은 파일에 방송국이 없습니다."
+
+#. {0} = total
+#: SwList
+msgid "{0} broadcasts downloaded. Filter (language, band, name), pick, then Upload."
+msgstr "방송 {0}개를 내려받았습니다. 필터(언어, 밴드, 이름)로 고른 뒤 업로드하세요."
+
+#. {0} = total
+#: SwList
+msgid "{0} broadcasts downloaded, but not the transmitter coordinates: the stations are placed by country."
+msgstr "방송 {0}개를 내려받았지만 송신소 좌표는 받지 못해 국가 기준으로 배치합니다."
+
+#: SwList
+msgid "Open station list (CSV)"
+msgstr "방송국 목록 열기 (CSV)"
+
+#: SwList
+msgid "No stations in that file (columns: "
+msgstr "파일에 방송국이 없습니다 (열: "
+
+#: SwList
+msgid "Pick stations first."
+msgstr "먼저 방송국을 고르세요."
+
+#: SwList
+msgid "Save the picked stations"
+msgstr "선택한 방송국 저장"
+
+#: SwList
+msgid "Save a template"
+msgstr "서식 파일 저장"
+
+#: SwList Tle
+msgid "Cannot upload"
+msgstr "업로드할 수 없음"
+
+#: SwList
+msgid "Replace the station list"
+msgstr "방송국 목록 바꾸기"
+
+#. {0} = sel.Count, {1} = img.Length / 1024, {2} = (dock ? L.T(", compressed") : "")
+#: SwList
+msgid "Upload {0} broadcasts ({1} KB{2})? The radio's shortwave list is replaced. The radio restarts."
+msgstr "방송 {0}개({1} KB{2})를 업로드할까요? 무전기의 단파 목록이 바뀌고 무전기가 다시 시작됩니다."
+
+#: SwList
+msgid ", compressed"
+msgstr ", 압축"
+
+#: SwList
+msgid "Uploading the station list"
+msgstr "방송국 목록을 업로드하는 중"
+
+#. {0} = img.Length / 1024, {1} = nf.Payload.Length / 1024
+#: SwList
+msgid "{0} KB -> {1} KB compressed"
+msgstr "{0} KB -> {1} KB (압축)"
+
+#. {0} = sel.Count
+#: SwList
+msgid "{0} stations uploaded"
+msgstr "방송국 {0}개를 업로드했습니다"
+
+#: SwList
+msgid "Remove the custom list"
+msgstr "사용자 목록 제거"
+
+#: SwList
+msgid "Erase the station list from the radio? The radio goes back to its built-in list."
+msgstr "무전기에서 방송국 목록을 지울까요? 무전기는 내장 목록으로 돌아갑니다."
+
+#: SwList
+msgid "Erasing the station list"
+msgstr "방송국 목록을 지우는 중"
+
+#: SwList
+msgid "Custom station list erased"
+msgstr "사용자 방송국 목록을 지웠습니다"
+
+#. {0} = SwDb.DiskFile, {1} = f.LogicalSize / 1024, {2} = f.Size / 1024, {3} = (f.Compressed ? ", LZ4" : "")
+#: SwList
+msgid "In the radio: {0} on disk0, {1} KB ({2} KB stored{3})."
+msgstr "무전기: disk0의 {0}, {1} KB (저장 크기 {2} KB{3})."
+
+#: SwList
+msgid "In the radio: no list on disk0 - the built-in list is used."
+msgstr "무전기: disk0에 목록 없음 - 내장 목록을 씁니다."
+
+#. {0} = n, {1} = nl
+#: SwList
+msgid "In the radio: {0} stations, {1} languages."
+msgstr "무전기: 방송국 {0}개, 언어 {1}개."
+
+#: SwList
+msgid "In the radio: no custom list - the built-in list is used."
+msgstr "무전기: 사용자 목록 없음 - 내장 목록을 씁니다."
+
+#. {0} = _uploadedCount, {1} = _uploadedAt
+#: SwList
+msgid "Last upload from this PC: {0} stations on {1}."
+msgstr "이 PC의 마지막 업로드: 방송국 {0}개, {1}."
+
+#: SwList
+msgid "Last list"
+msgstr "마지막 목록"
+
+#: Tle
+msgid "FM defaults"
+msgstr "FM 기본값"
+
+#: Tle
+msgid "TLE for Sat Track — fetch, pick, upload to disk0"
+msgstr "Sat Track용 TLE — 내려받고, 고르고, disk0에 업로드"
+
+#: Tle
+msgid "Type NORAD numbers or names, separated by commas: 25544, SO-50, 43017"
+msgstr "NORAD 번호나 이름을 쉼표로 구분해 입력하세요: 25544, SO-50, 43017"
+
+#. {0} = n
+#: Tle
+msgid "{0} satellites ticked"
+msgstr "위성 {0}개를 체크했습니다"
+
+#: Tle
+msgid "Not in this catalogue: "
+msgstr "이 목록에 없음: "
+
+#: Tle
+msgid "Another catalogue may have them (the list above), or the satellite is no longer in orbit."
+msgstr "다른 목록(위에서 선택)에 있거나, 이미 궤도에 없는 위성일 수 있습니다."
+
+#: Tle
+msgid "Fetch a catalogue or open a .tle / .txt file."
+msgstr "카탈로그를 가져오거나 .tle / .txt 파일을 여세요."
+
+#: Tle
+msgid "Read disk0 to see TLE files on the radio."
+msgstr "무전기의 TLE 파일을 보려면 disk0을 읽으세요."
+
+#: Tle
+msgid "Downloading satellite frequencies (SatNOGS)"
+msgstr "위성 주파수를 내려받는 중 (SatNOGS)"
+
+#: Tle
+msgid "SatNOGS data: "
+msgstr "SatNOGS 데이터: "
+
+#. {0} = sel.Count, {1} = bytes, {2} = Tle.MaxSatsDock
+#: Tle
+msgid "{0} selected  ·  {1} bytes (stored uncompressed)  ·  Dock catalogue: up to {2} satellites"
+msgstr "{0}개 선택  ·  {1}바이트 (압축 없이 저장)  ·  Dock 카탈로그: 위성 최대 {2}개"
+
+#. {0} = sel.Count, {1} = bytes, {2} = Tle.MaxSats, {3} = Tle.MaxFileBytes
+#: Tle
+msgid "{0} selected  ·  {1} bytes  ·  Sat Track limit {2} sats / {3} B"
+msgstr "{0}개 선택  ·  {1}바이트  ·  Sat Track 한계: 위성 {2}개 / {3} B"
+
+#. {0} = where, {1} = sets.Count
+#: Tle
+msgid "{0}: {1} satellites"
+msgstr "{0}: 위성 {1}개"
+
+#. {0} = Rows.Count(r => r.Selected)
+#: Tle
+msgid "  ·  your {0} of last time are ticked"
+msgstr "  ·  지난번에 고른 {0}개를 체크했습니다"
+
+#. {0} = Rows.Count(r => r.Selected)
+#: Tle
+msgid "  ·  {0} popular pre-selected"
+msgstr "  ·  인기 위성 {0}개 미리 선택됨"
+
+#: Tle
+msgid "Empty response from the catalogue."
+msgstr "카탈로그의 응답이 비어 있습니다."
+
+#: Tle
+msgid "No TLE sets found in the download."
+msgstr "내려받은 파일에 TLE가 없습니다."
+
+#: Tle
+msgid "Open TLE file"
+msgstr "TLE 파일 열기"
+
+#: Tle
+msgid "No TLE sets in that file."
+msgstr "파일에 TLE가 없습니다."
+
+#. {0} = need / 1024, {1} = free / 1024
+#: Tle
+msgid "Need {0} KB, disk0 has {1} KB free."
+msgstr "{0} KB가 필요하지만 disk0에는 {1} KB가 비어 있습니다."
+
+#. {0} = nm
+#: Tle
+msgid "\n{0} on the radio will be replaced."
+msgstr "\n무전기의 {0} 파일을 바꿉니다."
+
+#: Tle
+msgid "Upload TLE"
+msgstr "TLE 업로드"
+
+#. {0} = sel.Count, {1} = nm, {2} = bytes, {3} = rep
+#: Tle
+msgid "Write {0} satellites to disk0 as {1} ({2} B)?{3}\nSat Track reads *.tle / *.txt from disk0.\nThe radio restarts afterwards."
+msgstr "위성 {0}개를 disk0에 {1}(으)로 쓸까요? ({2} B){3}\nSat Track은 disk0의 *.tle / *.txt를 읽습니다.\n끝나면 무전기가 다시 시작됩니다."
+
+#: Tle
+msgid "Writing TLE to disk0"
+msgstr "TLE를 disk0에 쓰는 중"
+
+#. {0} = nm, {1} = sel.Count, {2} = (chan != null ? L.F($", {nchan} radio channels") : "")
+#: Tle
+msgid "{0} uploaded ({1} sats{2})"
+msgstr "{0} 업로드 완료 (위성 {1}개{2})"
+
+#. {0} = nchan
+#: Tle
+msgid ", {0} radio channels"
+msgstr ", 통신 채널 {0}개"
+
+#. {0} = l.FreeBytes / 1024
+#: Tle
+msgid "No .tle / .txt on disk0. {0} KB free."
+msgstr "disk0에 .tle / .txt가 없습니다. {0} KB 비어 있음."
+
+#. {0} = DiskRows.Count, {1} = l.FreeBytes / 1024
+#: Tle
+msgid "{0} TLE file(s) on disk0  ·  {1} KB free"
+msgstr "disk0의 TLE 파일 {0}개  ·  {1} KB 비어 있음"
+
+#: Tle
+msgid "Select satellites first."
+msgstr "먼저 위성을 고르세요."
+
+#: Tle
+msgid "Save TLE"
+msgstr "TLE 저장"
+
+#: UserInfo
+msgid "Callsign, locator and more - stored in the radio"
+msgstr "호출부호, 로케이터 등 - 무전기에 저장"
+
+#: UserInfo
+msgid "Read the information stored in the radio, or type it in."
+msgstr "무전기에 저장된 정보를 읽거나 직접 입력하세요."
+
+#. {0} = p.lat, {1} = (p.lat >= 0 ? "N" : "S"), {2} = Math.Abs(p.lon), {3} = (p.lon >= 0 ? "E" : "W")
+#: UserInfo
+msgid "centre {0:0.000}° {1}, {2:0.000}° {3}"
+msgstr "중심 {0:0.000}° {1}, {2:0.000}° {3}"
+
+#: UserInfo
+msgid "Your information (call sign, locator)"
+msgstr "내 정보 (호출부호, 로케이터)"
+
+#: UserInfo
+msgid "Reading failed: "
+msgstr "읽지 못했습니다: "
+
+#. {0} = u.Seq
+#: UserInfo
+msgid "Read from the radio (record {0})."
+msgstr "무전기에서 읽었습니다 (기록 {0})."
+
+#: UserInfo
+msgid "No record yet - callsign and locator taken from the FT8 settings."
+msgstr "저장된 기록이 없어 FT8 설정의 호출부호와 로케이터를 가져왔습니다."
+
+#: UserInfo
+msgid "Nothing is stored in the radio yet."
+msgstr "무전기에 저장된 것이 없습니다."
+
+#: UserInfo
+msgid "Saving my information"
+msgstr "내 정보를 저장하는 중"
+
+#: UserInfo
+msgid "Saved in the radio."
+msgstr "무전기에 저장했습니다."
+
+#. {0} = c.Utc, {1} = c.SourceText, {2} = c.AgeSeconds
+#: UserInfo
+msgid "Clock {0:yyyy-MM-dd HH:mm:ss}Z (set by {1}, {2} s ago)"
+msgstr "시계 {0:yyyy-MM-dd HH:mm:ss}Z (출처: {1}, {2}초 전)"
+
+#: UserInfo
+msgid "Clock not set"
+msgstr "시계가 맞춰지지 않음"
+
+#. {0} = p.Latitude, {1} = p.Longitude, {2} = p.SourceText, {3} = (p.Saved ? L.T(", stored") : "")
+#: UserInfo
+msgid "position {0:0.00000}, {1:0.00000} ({2}{3})"
+msgstr "위치 {0:0.00000}, {1:0.00000} ({2}{3})"
+
+#: UserInfo
+msgid ", stored"
+msgstr ", 저장됨"
+
+#: UserInfo
+msgid "no position"
+msgstr "위치 없음"
+
+#: UserInfo
+msgid "Could not read the radio's clock: "
+msgstr "무전기의 시계를 읽지 못했습니다: "
+
+#: UserInfo
+msgid "This needs a Dock firmware with the clock / position service (1.2 or newer)."
+msgstr "시계 / 위치 서비스가 있는 Dock 펌웨어(1.2 이상)가 필요합니다."
+
+#: UserInfo
+msgid "Enter a latitude / longitude or a locator first."
+msgstr "먼저 위도 / 경도 또는 로케이터를 입력하세요."
+
+#. {0} = la, {1} = lo
+#: UserInfo
+msgid "The radio's position is now {0:0.00000}, {1:0.00000}."
+msgstr "무전기의 위치: {0:0.00000}, {1:0.00000}."
+
+#: UserInfo
+msgid "Setting the position failed: "
+msgstr "위치를 설정하지 못했습니다: "
+
+#: UserInfo
+msgid "Enter the latitude and longitude in degrees, e.g. 37.55 and 126.98 (south and west are negative)."
+msgstr "위도와 경도를 도 단위로 입력하세요. 예: 37.55와 126.98 (남위와 서경은 음수)."
+
+#: Voice
+msgid "The radio's two spoken languages: install a voice pack, back up, restore"
+msgstr "무전기의 두 음성 언어: 음성 팩 설치, 백업, 복원"
+
+#. {0} = B.Langs[0].Name, {1} = (B.Langs[0].Stock ? L.T(" (factory)") : ""), {2} = B.Langs[1].Name, {3} = (B.Langs[1].Stock ? L.T(" (factory)") : "")
+#: Voice
+msgid "Language 1: {0}{1}   ·   Language 2: {2}{3}"
+msgstr "언어 1: {0}{1}   ·   언어 2: {2}{3}"
+
+#: Voice
+msgid " (factory)"
+msgstr " (공장)"
+
+#: Voice
+msgid "Connect to the radio and press Read."
+msgstr "무전기에 연결하고 읽기를 누르세요."
+
+#: Voice
+msgid "No voice pack chosen"
+msgstr "선택한 음성 팩 없음"
+
+#: Voice
+msgid "Language 1 (factory English)"
+msgstr "언어 1 (공장 영어)"
+
+#: Voice
+msgid "Language 2 (factory Chinese)"
+msgstr "언어 2 (공장 중국어)"
+
+#: Voice
+msgid "Pick a speech engine and a language: its 60 prompts are filled in (edit them as you like), then a voice."
+msgstr "음성 엔진과 언어를 고르면 문구 60개가 채워집니다(자유롭게 수정). 그다음 음성을 고르세요."
+
+#: Voice
+msgid "  (Google speaks at one speed: Speed is not used)"
+msgstr "  (Google은 속도가 하나뿐이라 속도 설정을 쓰지 않습니다)"
+
+#. {0} = lang.Name, {1} = lang.Culture
+#: Voice
+msgid "No {0} voice in Windows: Settings > Time & language > Speech > Add voices ({1}), then Refresh voices - or use Google TTS."
+msgstr "Windows에 {0} 음성이 없습니다. 설정 > 시간 및 언어 > 음성 > 음성 추가({1})를 한 뒤 음성 새로 고침을 누르거나 Google TTS를 쓰세요."
+
+#. {0} = lang.Name
+#: Voice
+msgid "No {0} voice in this engine: all voices are listed (a voice reads the text in its own language)."
+msgstr "이 엔진에는 {0} 음성이 없어 모든 음성을 보여 줍니다 (음성은 자기 언어로 글을 읽습니다)."
+
+#: Voice
+msgid "The Windows voices exist only on Windows: pick Google TTS."
+msgstr "Windows 음성은 Windows에만 있습니다. Google TTS를 고르세요."
+
+#. {0} = Target + 1
+#: Voice
+msgid "the radio as read: room for language {0}"
+msgstr "읽은 무전기 기준: 언어 {0}의 공간"
+
+#: Voice
+msgid "a factory radio (press Read above for this radio's exact room)"
+msgstr "공장 상태 무전기 기준 (이 무전기의 정확한 공간은 위의 읽기를 누르세요)"
+
+#: Voice
+msgid "Pick a language first."
+msgstr "먼저 언어를 고르세요."
+
+#: Voice
+msgid "Pick a voice first (Refresh voices)."
+msgstr "먼저 음성을 고르세요 (음성 새로 고침)."
+
+#. {0} = lang.Name
+#: Voice
+msgid "Making the {0} voice pack"
+msgstr "{0} 음성 팩을 만드는 중"
+
+#. {0} = x.d, {1} = x.n / 2
+#: Voice
+msgid "speaking {0} / {1}"
+msgstr "읽는 중 {0} / {1}"
+
+#. {0} = x.d - x.n / 2, {1} = x.n / 2
+#: Voice
+msgid "converting {0} / {1}"
+msgstr "변환하는 중 {0} / {1}"
+
+#: Voice
+msgid "Too large - no voice pack was made. "
+msgstr "너무 커서 음성 팩을 만들지 않았습니다. "
+
+#: Voice
+msgid "Voice pack too large"
+msgstr "음성 팩이 너무 큼"
+
+#. {0} = why
+#: Voice
+msgid "\n\n(Room checked against {0}.)"
+msgstr "\n\n(공간 기준: {0}.)"
+
+#: Voice
+msgid "Save the voice pack"
+msgstr "음성 팩 저장"
+
+#: Voice
+msgid "Voice pack"
+msgstr "음성 팩"
+
+#. {0} = Pack.Name, {1} = Pack.Code, {2} = Pack.Native, {3} = VoicePack.Prompts, {4} = Pack.Bytes / 1024, {5} = room / 1024, {6} = Pack.Seconds
+#: Voice
+msgid "made: {0} ({1}, {2})  ·  {3} prompts  ·  {4} KB of {5} KB room  ·  {6:0.0} s - ready to install"
+msgstr "만듦: {0} ({1}, {2})  ·  문구 {3}개  ·  {5} KB 중 {4} KB  ·  {6:0.0}초 - 설치할 수 있습니다"
+
+#. {0} = voice.Name, {1} = Pack.Bytes / 1024, {2} = room / 1024, {3} = why
+#: Voice
+msgid "Made with {0}: {1} KB, fits ({2} KB room, {3})."
+msgstr "{0}(으)로 만듦: {1} KB, 들어갑니다 (공간 {2} KB, {3})."
+
+#. {0} = n
+#: Voice
+msgid "Voice pack saved: {0} - Install puts it into the radio."
+msgstr "음성 팩 저장됨: {0} - 설치를 누르면 무전기에 들어갑니다."
+
+#: Voice
+msgid "Voice pack made (not saved) - Install puts it into the radio."
+msgstr "음성 팩을 만들었습니다 (저장하지 않음) - 설치를 누르면 무전기에 들어갑니다."
+
+#. {0} = i + 1
+#: Voice
+msgid "Language {0}"
+msgstr "언어 {0}"
+
+#: Voice
+msgid "factory voice"
+msgstr "공장 음성"
+
+#. {0} = l.Code, {1} = l.Native
+#: Voice
+msgid "voice pack  ·  {0}  ·  {1}"
+msgstr "음성 팩  ·  {0}  ·  {1}"
+
+#. {0} = (st.HeaderPresent ? L.T("Voice pack header present") : L...., {1} = st.CapacityBytes / 1024, {2} = st.CapacityBytes * 2 / 7937
+#: Voice
+msgid "{0}  ·  room for both languages: {1} KB (≈ {2} s of speech)"
+msgstr "{0}  ·  두 언어의 전체 공간: {1} KB (음성 약 {2}초)"
+
+#: Voice
+msgid "Voice pack header present"
+msgstr "음성 팩 헤더 있음"
+
+#: Voice
+msgid "Factory voices (no voice pack installed yet)"
+msgstr "공장 음성 (설치한 음성 팩 없음)"
+
+#: Voice
+msgid "Connect to a radio with the CEC Dock firmware first."
+msgstr "먼저 CEC Dock 펌웨어가 있는 무전기에 연결하세요."
+
+#: Voice
+msgid "Reading the voice languages"
+msgstr "음성 언어를 읽는 중"
+
+#. {0} = Pack.Name, {1} = Pack.Code, {2} = Pack.Native, {3} = VoicePack.Prompts, {4} = Pack.Bytes / 1024, {5} = Pack.Seconds
+#: Voice
+msgid "included: {0} ({1}, {2})  ·  {3} prompts  ·  {4} KB  ·  {5:0.0} s - ready to install"
+msgstr "포함됨: {0} ({1}, {2})  ·  문구 {3}개  ·  {4} KB  ·  {5:0.0}초 - 설치할 수 있습니다"
+
+#: Voice
+msgid "Choose a voice pack"
+msgstr "음성 팩 선택"
+
+#. {0} = f.Name, {1} = Pack.Name, {2} = Pack.Code, {3} = Pack.Native, {4} = VoicePack.Prompts, {5} = Pack.Bytes / 1024, {6} = Pack.Seconds
+#: Voice
+msgid "{0}: {1} ({2}, {3})  ·  {4} prompts  ·  {5} KB  ·  {6:0.0} s"
+msgstr "{0}: {1} ({2}, {3})  ·  문구 {4}개  ·  {5} KB  ·  {6:0.0}초"
+
+#: Voice
+msgid "Backing up the voice area"
+msgstr "음성 영역을 백업하는 중"
+
+#. {0} = System.IO.Path.GetFileName(path)
+#: Voice
+msgid "Voice backup saved: {0}"
+msgstr "음성 백업 저장됨: {0}"
+
+#: Voice
+msgid "Choose a voice pack first."
+msgstr "먼저 음성 팩을 고르세요."
+
+#. {0} = pk.Name, {1} = pk.Bytes / 1024, {2} = 2 - t, {3} = st.Langs[1 - t].Name, {4} = st.LangBytes[1 - t] / 1024, {5} = st.RoomFor(t) / 1024, {6} = t + 1, {7} = st.CapacityBytes / 1024
+#: Voice
+msgid "'{0}' is {1} KB, but next to language {2} ({3}, {4} KB) the radio has room for {5} KB as language {6} (both languages share {7} KB).\n\nMake the pack again with shorter texts or a faster speed (Make a voice pack below checks the size), or replace the other language with a smaller pack first.\n\nNothing was written."
+msgstr "'{0}'은(는) {1} KB인데, 언어 {2}({3}, {4} KB)와 함께라면 언어 {6}에 쓸 수 있는 공간은 {5} KB입니다 (두 언어가 {7} KB를 나눠 씀).\n\n문구를 줄이거나 속도를 올려 팩을 다시 만들거나(아래의 음성 팩 만들기가 크기를 확인), 먼저 다른 언어를 더 작은 팩으로 바꾸세요.\n\n아무것도 쓰지 않았습니다."
+
+#: Voice
+msgid "Install voice pack"
+msgstr "음성 팩 설치"
+
+#. {0} = t + 1, {1} = pk.Name, {2} = pk.Name
+#: Voice
+msgid "Replace language {0} with '{1}'?\n\nThe whole voice area is backed up first (always - a new backup every time), then the pack is written and the radio restarts.\nThe radio's Language menu then shows '{2}'."
+msgstr "언어 {0}을(를) '{1}'(으)로 바꿀까요?\n\n먼저 음성 영역 전체를 백업하고(매번 새 백업), 팩을 쓴 뒤 무전기가 다시 시작됩니다.\n무전기의 Language 메뉴에는 '{2}'(으)로 나옵니다."
+
+#: Voice
+msgid "Installing the voice pack"
+msgstr "음성 팩을 설치하는 중"
+
+#. {0} = pk.Name, {1} = t + 1, {2} = System.IO.Path.GetFileName(bak)
+#: Voice
+msgid "'{0}' installed as language {1} - backup: {2}"
+msgstr "'{0}'을(를) 언어 {1}(으)로 설치했습니다 - 백업: {2}"
+
+#: Voice
+msgid "Pick a backup in the list first."
+msgstr "먼저 목록에서 백업을 고르세요."
+
+#: Voice
+msgid "Restore voice backup"
+msgstr "음성 백업 복원"
+
+#. {0} = b.Title, {1} = b.Detail
+#: Voice
+msgid "Put the voice area of {0} back?\n{1}\n\nThe current voices are backed up first. The radio restarts."
+msgstr "{0}의 음성 영역으로 되돌릴까요?\n{1}\n\n현재 음성을 먼저 백업합니다. 무전기가 다시 시작됩니다."
+
+#: Voice
+msgid "Restoring the voice backup"
+msgstr "음성 백업을 복원하는 중"
+
+#. {0} = System.IO.Path.GetFileName(bak)
+#: Voice
+msgid "Voice backup restored - the voices before it were saved as {0}"
+msgstr "음성 백업을 복원했습니다 - 이전 음성은 {0}(으)로 저장했습니다"
+
+#: Voice
+msgid "Choose a voice backup"
+msgstr "음성 백업 선택"
+
+#: Voice
+msgid "Voice backup"
+msgstr "음성 백업"
+
+#: FmStationsView
+msgid "Copied"
+msgstr "복사됨"
+
+#: MainView
+msgid "Connected"
+msgstr "연결됨"
+
+#: MainView
+msgid "This needs the CECRT950ProNew firmware"
+msgstr "CECRT950ProNew 펌웨어가 필요합니다"
+
+#: MainView
+msgid "Connect your radio first"
+msgstr "먼저 무전기를 연결하세요"
+
+#: MainView
+msgid "The radio answered, but not with the CEC extension - it runs the original firmware. Only the memory channels can be read and written."
+msgstr "무전기가 답했지만 CEC 확장이 없습니다. 원래 펌웨어로 동작 중입니다. 메모리 채널만 읽고 쓸 수 있습니다."
+
+#: MainView
+msgid "Plug in the programming cable (or pair Bluetooth), choose the serial port on the Radio page and press Connect."
+msgstr "프로그래밍 케이블을 꽂고(또는 블루투스를 페어링하고) 라디오 페이지에서 시리얼 포트를 고른 뒤 연결을 누르세요."
+
+#: UserMap
+msgid "Land / coast"
+msgstr "육지 / 해안선"
+
+#: UserMap
+msgid "Lakes"
+msgstr "호수"
+
+#: UserMap
+msgid "Borders"
+msgstr "국경"
+
+#: UserMap
+msgid "Rivers"
+msgstr "강"
+
+#: UserMap
+msgid "Railways"
+msgstr "철도"
+
+#: UserMap
+msgid "Motorways"
+msgstr "고속도로"
+
+#: UserMap
+msgid "Main roads"
+msgstr "주요 도로"
+
+#: UserMap
+msgid "Secondary roads"
+msgstr "보조 도로"
+
+#: UserMap
+msgid "Streets"
+msgstr "골목길"
+
+#: UserMap
+msgid "Place names"
+msgstr "지명"
+
+#: UserMap
+msgid "Coarse (~200 m)"
+msgstr "거칠게 (~200 m)"
+
+#: UserMap
+msgid "Normal (~50 m)"
+msgstr "보통 (~50 m)"
+
+#: UserMap
+msgid "Fine (~15 m)"
+msgstr "자세히 (~15 m)"
+
+#: UserMap
+msgid "Maximum (~5 m)"
+msgstr "최대 (~5 m)"
+
+#~ msgid "The list shows the first 400; all of them are uploaded."
+#~ msgstr "목록에는 처음 400개만 보이지만 모두 업로드됩니다."
+
+#~ msgid "Copy the selected channel to the next empty one"
+#~ msgstr "선택한 채널을 다음 빈 채널로 복사"
+
+#~ msgid "Write the changed channels to the radio?\nThe radio restarts afterwards. Make a backup first if you are unsure."
+#~ msgstr "바뀐 채널을 무전기에 쓸까요?\n끝나면 무전기가 다시 시작됩니다. 확실하지 않으면 먼저 백업하세요."
+
+#~ msgid "{0} channels imported{1}"
+#~ msgstr "채널 {0}개를 가져왔습니다{1}"
+
+#~ msgid ", {0} lines skipped"
+#~ msgstr ", {0}줄 건너뜀"
+
+#~ msgid "Clear channel"
+#~ msgstr "채널 지우기"
+
+#~ msgid "Clear channel {0} \"{1}\"?"
+#~ msgstr "채널 {0} \"{1}\" - 지울까요?"
+
+#~ msgid "{0} of {1} broadcasts picked"
+#~ msgstr "방송 {1}개 중 {0}개 선택"

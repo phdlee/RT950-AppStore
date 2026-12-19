@@ -5,12 +5,12 @@
  "versions": [
   {
    "version": "1.9",
-   "published": "2026-12-17T17:51:01Z",
+   "published": "2026-12-19T11:19:51Z",
    "issue": 0,
    "by": "phdlee",
    "size": 43564,
-   "crc": "74FD1639",
-   "sha256": "e8ccee3cd5a9e1b6a0ca9faff5a8646163a173c9d72427551cf6e38880b8f416",
+   "crc": "EE340754",
+   "sha256": "e9cbefbfe5483885044fdfe1887b814a2d6328c749c4b893d6c19345e081376b",
    "shots": [
     "shot1.png",
     "shot2.png",
@@ -19,8 +19,8 @@
     "shot5.png",
     "shot6.png"
    ],
-   "notes": "Update.",
-   "date": "2026-12-18"
+   "notes": "Rebuilt for CEC Dock 1.9.",
+   "date": "2026-12-19"
   },
   {
    "version": "1.6",
@@ -80,5 +80,5 @@
    "date": "2026-12-06"
   }
  ],
- "updated": "2026-12-17T17:51:01Z"
+ "updated": "2026-12-19T11:19:51Z"
 }

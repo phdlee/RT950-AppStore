@@ -4,6 +4,25 @@
  "created": "2026-12-05T17:13:12Z",
  "versions": [
   {
+   "version": "2.5",
+   "published": "2026-12-19T11:19:51Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 27804,
+   "crc": "89990B14",
+   "sha256": "79203b08aed2c8563c511ffb91bb324aa3fc7ef909e636553c61420c4012e7d4",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "Added CQ suffix words (POTA, SOTA, etc.), CQ/my-call filters, and worked-station markers.",
+   "date": "2026-12-19"
+  },
+  {
    "version": "2.4",
    "published": "2026-12-17T17:50:27Z",
    "issue": 0,
@@ -134,5 +153,5 @@
    "date": "2026-12-06"
   }
  ],
- "updated": "2026-12-17T17:50:27Z"
+ "updated": "2026-12-19T11:19:51Z"
 }

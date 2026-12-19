@@ -1,0 +1,20 @@
+{
+ "slug": "app-manager",
+ "owner": "phdlee",
+ "created": "2026-12-19T11:19:51Z",
+ "versions": [
+  {
+   "version": "1.4",
+   "published": "2026-12-19T11:19:51Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 22208,
+   "crc": "2950692C",
+   "sha256": "05397d5ac1069cdbe0a53577b2e8c24d9b9125671068cbf7b0f14d1a69921ef7",
+   "shots": [],
+   "notes": "Brightened bottom key legend for readability.",
+   "date": "2026-12-16"
+  }
+ ],
+ "updated": "2026-12-19T11:19:51Z"
+}

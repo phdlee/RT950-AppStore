@@ -4,6 +4,20 @@
  "created": "2026-12-14T16:21:48Z",
  "versions": [
   {
+   "version": "1.6",
+   "published": "2026-12-19T11:19:51Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 15944,
+   "crc": "5D21AA4D",
+   "sha256": "12cb479815a038e773bd415874e47b919208fae0283fce637ec2e860d8f197d3",
+   "shots": [
+    "shot1.png"
+   ],
+   "notes": "Enlarged bottom key legend and added mouse cursor display.",
+   "date": "2026-12-19"
+  },
+  {
    "version": "1.5",
    "published": "2026-12-15T02:04:23Z",
    "issue": 0,
@@ -30,5 +44,5 @@
    "date": "2026-12-15"
   }
  ],
- "updated": "2026-12-15T02:04:23Z"
+ "updated": "2026-12-19T11:19:51Z"
 }

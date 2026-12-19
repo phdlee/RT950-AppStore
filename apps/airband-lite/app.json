@@ -4,6 +4,25 @@
  "created": "2026-12-06T23:22:21Z",
  "versions": [
   {
+   "version": "1.3",
+   "published": "2026-12-19T11:19:51Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 32624,
+   "crc": "FF848261",
+   "sha256": "c58d8242749db93b94c56f2db7489bf19ae7b11c5f84fc3d577adbe574d31693",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "Added direct frequency entry.",
+   "date": "2026-12-19"
+  },
+  {
    "version": "1.2",
    "published": "2026-12-15T16:11:26Z",
    "issue": 0,
@@ -61,5 +80,5 @@
    "date": "2026-12-07"
   }
  ],
- "updated": "2026-12-15T16:11:26Z"
+ "updated": "2026-12-19T11:19:51Z"
 }

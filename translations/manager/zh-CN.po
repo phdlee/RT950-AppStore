@@ -1,0 +1,7128 @@
+# Simplified Chinese translation of the CEC RT-950 Manager.
+# Translator: BG4QL
+msgid ""
+msgstr ""
+"Project-Id-Version: CEC RT-950 Manager\n"
+"Last-Translator: BG4QL (0.6.1 base) + AI draft for 0.6.2 new strings\n"
+"Language: zh_CN\n"
+"X-Language-Name: 简体中文\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: AboutView
+msgid "by KD8CEC - for the CECRT950ProNew firmware"
+msgstr "作者 KD8CEC - 适用于 CECRT950ProNew 固件"
+
+#: AboutView
+msgid "How much fits in the radio"
+msgstr "电台的容量"
+
+#: AirbandView
+msgid "Airband Receiver data"
+msgstr "航空波段接收机数据"
+
+#: AirbandView
+msgid "Every airport of the world with its radio frequencies (ATIS, delivery, ground, tower, approach, departure, center ...) from OurAirports, updated daily. Download it, pick a region with the filters, and upload it to the radio: the Airband Receiver app shows the airports on its world map, the ones nearest to you, and listens to a frequency with one key. Without an upload the app uses its 160 built-in large airports."
+msgstr "全球所有机场及其无线电频率（ATIS、放行、地面、塔台、进近、离场、区调……），数据来自 OurAirports，每日更新。下载后用筛选器选一个地区，再上传到电台：航空波段接收机应用会在世界地图上显示这些机场、离你最近的机场，并可一键收听某个频率。未上传时，应用使用其内置的 160 个大型机场。"
+
+#: AirbandView
+msgid "Download the latest airport data"
+msgstr "下载最新机场数据"
+
+#: AirbandView MapsView
+msgid "Data folder"
+msgstr "数据文件夹"
+
+#: AirbandView
+msgid "Which airports"
+msgstr "选择机场"
+
+#: AirbandView
+msgid "Quick:"
+msgstr "快捷："
+
+#: AirbandView
+msgid "Major airports (scheduled, large)"
+msgstr "主要机场（定期航班、大型）"
+
+#: AirbandView
+msgid "Large + medium"
+msgstr "大型 + 中型"
+
+#: AirbandView
+msgid "Everything (incl. small, UNICOM)"
+msgstr "全部（含小型、UNICOM）"
+
+#: AirbandView
+msgid "Continents"
+msgstr "洲"
+
+#: AirbandView AppsView
+msgid "All"
+msgstr "全部"
+
+#: AirbandView BackupView
+msgid "None"
+msgstr "无"
+
+#: AirbandView
+msgid "Countries (none ticked = every country of the ticked continents)"
+msgstr "国家（不勾选 = 已勾选洲的全部国家）"
+
+#: AirbandView
+msgid "find a country"
+msgstr "查找国家"
+
+#: AirbandView
+msgid "Clear ticks"
+msgstr "清除勾选"
+
+#: AirbandView
+msgid "Airport size"
+msgstr "机场规模"
+
+#: AirbandView Airband
+msgid "Large"
+msgstr "大型"
+
+#: AirbandView Airband
+msgid "Medium"
+msgstr "中型"
+
+#: AirbandView
+msgid "Small (many, mostly UNICOM)"
+msgstr "小型（很多，多为 UNICOM）"
+
+#: AirbandView
+msgid "Only airports with scheduled airline service"
+msgstr "仅有定期航班服务的机场"
+
+#: AirbandView
+msgid "Only my own airports"
+msgstr "仅我自己的机场"
+
+#: AirbandView
+msgid "Frequencies"
+msgstr "频率"
+
+#: AirbandView
+msgid "VHF 118-137 MHz (civil, AM)"
+msgstr "VHF 118-137 MHz（民用，AM）"
+
+#: AirbandView
+msgid "UHF 225-400 MHz (military)"
+msgstr "UHF 225-400 MHz（军用）"
+
+#: AirbandView
+msgid "Around a place (optional)"
+msgstr "某地点周边（可选）"
+
+#: AirbandView
+msgid "latitude  37.46"
+msgstr "纬度  37.46"
+
+#: AirbandView
+msgid "longitude  126.44"
+msgstr "经度  126.44"
+
+#: AirbandView
+msgid "within km"
+msgstr "半径（km）内"
+
+#: AirbandView
+msgid "Search"
+msgstr "搜索"
+
+#: AirbandView
+msgid "ICAO / IATA code, name or city"
+msgstr "ICAO / IATA 代码、名称或城市"
+
+#: AirbandView
+msgid "To the radio"
+msgstr "发送到电台"
+
+#: AirbandView
+msgid "ICAO"
+msgstr "ICAO"
+
+#: AirbandView
+msgid "IATA"
+msgstr "IATA"
+
+#: AirbandView ChannelsView FmStationsView MapsView RecordingsView RepeatersView TleView
+msgid "Name"
+msgstr "名称"
+
+#: AirbandView
+msgid "City"
+msgstr "城市"
+
+#: AirbandView SharedDataView TleView
+msgid "Size"
+msgstr "大小"
+
+#: AirbandView
+msgid "The list shows the first 400; all of them are uploaded. Click an airport to correct its frequencies."
+msgstr "列表只显示前 400 个；上传时包含全部。点击机场可更正其频率。"
+
+#: AirbandView Airband
+msgid "My own airports"
+msgstr "我自己的机场"
+
+#: AirbandView
+msgid "Code, e.g. EGGD"
+msgstr "代码，例如 EGGD"
+
+#: AirbandView
+msgid "Edit or add"
+msgstr "编辑或添加"
+
+#: AirbandView ChannelsView RepeatersView
+msgid "Import CSV…"
+msgstr "导入 CSV…"
+
+#: AirbandView ChannelsView QsoView RepeatersView
+msgid "Export CSV…"
+msgstr "导出 CSV…"
+
+#: AirbandView
+msgid "Your own airports; without any, the airports of the list above"
+msgstr "你自己的机场；如果没有，则为上面列表中的机场"
+
+#: AirbandView
+msgid "Country, 2 letters"
+msgstr "国家，2 个字母"
+
+#: AirbandView CwMessagesView RepeatersView
+msgid "Save"
+msgstr "保存"
+
+#: AirbandView
+msgid "Close"
+msgstr "关闭"
+
+#: AirbandView
+msgid "Drop my version"
+msgstr "放弃我的版本"
+
+#: AirbandView
+msgid "One frequency per line: ATIS, DEL, GND, TWR, APP, DEP, CTR, INFO or UNICOM, then MHz, then a note"
+msgstr "每行一个频率：ATIS、DEL、GND、TWR、APP、DEP、CTR、INFO 或 UNICOM，然后是 MHz，再加备注"
+
+#: AirbandView
+msgid "Map of the area"
+msgstr "该区域地图"
+
+#: AirbandView
+msgid "at most"
+msgstr "最多"
+
+#: AirbandView Airband
+msgid "Upload to the radio"
+msgstr "上传到电台"
+
+#: AirbandView
+msgid "Save files…"
+msgstr "保存文件…"
+
+#: AirbandView TleView
+msgid "On the radio (disk0)"
+msgstr "电台上（disk0）"
+
+#: AirbandView DashboardView FirmwareView MonitorView PcAudioView SharedDataView SwListView TleView
+msgid "Refresh"
+msgstr "刷新"
+
+#: AirbandView
+msgid "Delete the Airband files"
+msgstr "删除航空波段文件"
+
+#: AppsView
+msgid "BasicApp"
+msgstr "BasicApp"
+
+#: AppsView
+msgid "The apps and data that belong to the radio itself: the main screen and the radio receiver of the compact firmware (Main Classic, CEC Radio), the voice recorder (service + Recordings screen) and the Si4732 SSB patch. Install them once with one button; a new app with the same role replaces the old one. Without the SSB patch the receiver works in FM / AM only."
+msgstr "属于电台本身的应用和数据：精简固件的主屏幕和电台接收机（Main Classic、CEC Radio）、录音机（服务 + 录音屏幕）以及 Si4732 SSB 补丁。一键安装一次即可；同角色的新应用会替换旧应用。没有 SSB 补丁，接收机只能工作在 FM / AM。"
+
+#: AppsView Apps
+msgid "Install BasicApp"
+msgstr "安装 BasicApp"
+
+#: AppsView
+msgid "Install SSB patch"
+msgstr "安装 SSB 补丁"
+
+#: AppsView
+msgid "Choose SSB patch file…"
+msgstr "选择 SSB 补丁文件…"
+
+#: AppsView
+msgid "Check standard fonts"
+msgstr "检查标准字体"
+
+#: AppsView
+msgid "Reads the 28 KB of fonts at SPI 0x038000 back from the radio, compares them with the Manager's set and shows the Dock's own font log line; writes them if they are missing or wrong"
+msgstr "从电台读回 SPI 0x038000 处的 28 KB 字体，与 Manager 的字体集比较，并显示 Dock 自己的字体日志行；若字体缺失或错误则写入"
+
+#: AppsView
+msgid "Restore default main screen"
+msgstr "恢复默认主屏幕"
+
+#: AppsView
+msgid "Restore default radio"
+msgstr "恢复默认电台"
+
+#: AppsView
+msgid "Catalogue"
+msgstr "目录"
+
+#: AppsView
+msgid "This PC"
+msgstr "本机"
+
+#: AppsView
+msgid "Apps in the Manager's apps folder and the files you added"
+msgstr "Manager 应用文件夹中的应用和你添加的文件"
+
+#: AppsView Apps
+msgid "App Store"
+msgstr "应用商店"
+
+#: AppsView
+msgid "The online App Store (internet): apps shared by hams"
+msgstr "在线应用商店（互联网）：火腿们分享的应用"
+
+#: AppsView
+msgid "Reload the catalogue from disk"
+msgstr "从磁盘重新加载目录"
+
+#: AppsView
+msgid "Load the App Store again"
+msgstr "重新加载应用商店"
+
+#: AppsView
+msgid "Add files…"
+msgstr "添加文件…"
+
+#: AppsView
+msgid "Web page"
+msgstr "网页"
+
+#: AppsView FreqDbView SharedDataView
+msgid "Category"
+msgstr "类别"
+
+#: AppsView
+msgid "Time"
+msgstr "时间"
+
+#: AppsView
+msgid "Find name…"
+msgstr "查找名称…"
+
+#: AppsView
+msgid "Install on the radio"
+msgstr "安装到电台"
+
+#: AppsView
+msgid "Uses: {0}"
+msgstr "使用：{0}"
+
+#: AppsView
+msgid "Install on the radio  →"
+msgstr "安装到电台  →"
+
+#: AppsView SwListView
+msgid "On the radio"
+msgstr "电台上"
+
+#: AppsView
+msgid "Read again"
+msgstr "重新读取"
+
+#: AppsView
+msgid "SVC"
+msgstr "SVC"
+
+#: AppsView
+msgid "Run / activate"
+msgstr "运行 / 启用"
+
+#: AppsView AssistantView PcAudioView RemoteView
+msgid "Stop"
+msgstr "停止"
+
+#: AppsView
+msgid "Menu shortcut on/off"
+msgstr "菜单快捷方式开/关"
+
+#: AppsView RecordingsView TleView
+msgid "Delete selected"
+msgstr "删除所选"
+
+#: AppsView
+msgid "Main screen and audio"
+msgstr "主屏幕与音频"
+
+#: AppsView
+msgid "A skin changes how the main screen looks, an audio app filters the received sound. Select one on the radio and press Run / activate. These go back to the radio's own:"
+msgstr "皮肤改变主屏幕外观，音频应用过滤接收声音。在电台上选一个并按运行 / 启用。以下恢复为电台自带："
+
+#: AppsView
+msgid "Main screen: built-in Classic"
+msgstr "主屏幕：内置 Classic"
+
+#: AppsView
+msgid "Audio app: off"
+msgstr "音频应用：关"
+
+#: AppsView
+msgid "Show the app log"
+msgstr "显示应用日志"
+
+#: AppsView
+msgid "MENU key layout"
+msgstr "MENU 键布局"
+
+#: AppsView
+msgid "The tiles of the radio's MENU screen: its own items and the installed apps. The main grid is what the MENU key shows first (6 per page, in this order); 'Advanced' is a last tile that opens the tiles of the Advanced list; 'Not shown' tiles stay out of the MENU (apps can still be started from the app list). Read the radio, move the tiles, then send."
+msgstr "电台 MENU 屏幕的磁贴：其自带项目和已安装应用。主网格是 MENU 键首先显示的内容（每页 6 个，按此顺序）；「Advanced」是最后一个磁贴，打开 Advanced 列表的磁贴；「Not shown」磁贴不出现在 MENU 中（应用仍可从应用列表启动）。读取电台，移动磁贴，然后发送。"
+
+#: AppsView
+msgid "Main grid"
+msgstr "主网格"
+
+#: AppsView
+msgid "→ Advanced"
+msgstr "→ 高级"
+
+#: AppsView
+msgid "Hide"
+msgstr "隐藏"
+
+#: AppsView
+msgid "Advanced"
+msgstr "高级"
+
+#: AppsView
+msgid "← Main"
+msgstr "← 主页面"
+
+#: AppsView
+msgid "Not shown"
+msgstr "不显示"
+
+#: AppsView
+msgid "→ Main"
+msgstr "→ 主页面"
+
+#: AppsView CwMessagesView FmStationsView FreqDbView RecordingsView UserInfoView
+msgid "Read from the radio"
+msgstr "从电台读取"
+
+#: AppsView
+msgid "Send to the radio"
+msgstr "发送到电台"
+
+#: AppsView
+msgid "Back to default"
+msgstr "恢复默认"
+
+#: AssistantView PrefsView
+msgid "AI assistant"
+msgstr "AI 助手"
+
+#: AssistantView
+msgid "Ask in your own words, in your language: find and install apps, FM lists and other shared data, change settings and channels, update satellites, make a backup, get help. Provider and API key are on the Settings page."
+msgstr "用你自己的话、你的语言提问：查找并安装应用、FM 列表和其他共享数据，更改设置和信道，更新卫星，做备份，获取帮助。服务商和 API 密钥在设置页面。"
+
+#: AssistantView
+msgid "Settings…"
+msgstr "设置…"
+
+#: AssistantView
+msgid "Send"
+msgstr "发送"
+
+#: AssistantView ChannelsView Channels FmStations
+msgid "Clear"
+msgstr "清除"
+
+#: AssistantView
+msgid "Ask the assistant…"
+msgstr "向助手提问…"
+
+#: BackupView
+msgid "SPI tool: initialize the Dock areas"
+msgstr "SPI 工具：初始化 Dock 区域"
+
+#: BackupView
+msgid "For a radio that ran another (third-party) firmware: its data in the Dock's places (fonts, packages ...) makes the Dock believe they are installed. Back up first, initialize, then write the Dock firmware."
+msgstr "适用于运行过其他（第三方）固件的电台：其在 Dock 位置（字体、软件包……）的数据会让 Dock 误以为已安装。先备份，再初始化，然后写入 Dock 固件。"
+
+#: BackupView
+msgid "CEC basic install (recommended)"
+msgstr "CEC 基本安装（推荐）"
+
+#: BackupView
+msgid "Erase, then the standard fonts and the SSB patch."
+msgstr "擦除，然后写入标准字体和 SSB 补丁。"
+
+#: BackupView
+msgid "Erase only"
+msgstr "仅擦除"
+
+#: BackupView
+msgid "The areas stay empty."
+msgstr "区域保持为空。"
+
+#: BackupView
+msgid "Both take the repeater shift out of the radio's VFOs (direction none, offset 0)."
+msgstr "两者都会移除电台 VFO 中的中继台频差（方向无，频差 0）。"
+
+#: BackupView Backup
+msgid "Initialize"
+msgstr "初始化"
+
+#: BackupView
+msgid "SPI tool: repair the factory data"
+msgstr "SPI 工具：修复出厂数据"
+
+#: BackupView
+msgid "Bars or garbage instead of letters (repeater page, frequency digits, Chinese text): another firmware, for example Ferrite, wrote its data over the factory fonts and the voice. This compares them with the factory image and writes back only what is different."
+msgstr "出现条纹或乱码而不是文字（中继台页面、频率数字、中文文字）：其他固件（例如 Ferrite）把自己的数据写到了出厂字体和语音上。此功能与出厂镜像比较，只写回不同的部分。"
+
+#: BackupView
+msgid "Also the voice (an own voice pack is replaced)"
+msgstr "同时修复语音（自己的语音包会被替换）"
+
+#: BackupView
+msgid "Check and repair"
+msgstr "检查并修复"
+
+#: BackupView
+msgid "Factory calibration (TX power, squelch, battery): only if it is lost or damaged, and only from a backup of this very radio. Open that backup below first."
+msgstr "出厂校准（发射功率、静噪、电池）：仅在其丢失或损坏时使用，并且只能来自这台电台自己的备份。请先在下面打开该备份。"
+
+#: BackupView
+msgid "Restore the calibration…"
+msgstr "恢复校准…"
+
+#: BackupView
+msgid "My data"
+msgstr "我的数据"
+
+#: BackupView
+msgid "Everything you put into the radio, with one button each way. Save it before a firmware update; afterwards Restore compares and writes back only what is different."
+msgstr "你存入电台的所有内容，保存和恢复各只需一个按钮。更新固件前先保存；之后「恢复」会进行比较，只写回不同的部分。"
+
+#: BackupView
+msgid "Not in it, because the Manager or the factory provides it: standard fonts, vector map, SSB patch, voice and the factory calibration."
+msgstr "不包含由管理器或出厂提供的内容：标准字体、矢量地图、SSB 补丁、语音和出厂校准。"
+
+#: BackupView
+msgid "Save my data"
+msgstr "保存我的数据"
+
+#: BackupView Backup
+msgid "Restore my data"
+msgstr "恢复我的数据"
+
+#: BackupView DashboardView
+msgid "Back up the radio"
+msgstr "备份电台"
+
+#: BackupView
+msgid "Quick backup"
+msgstr "快速备份"
+
+#: BackupView
+msgid "Everything you changed. Recommended."
+msgstr "你更改的全部内容。推荐。"
+
+#: BackupView
+msgid "Complete 4 MB"
+msgstr "完整 4 MB"
+
+#: BackupView
+msgid "The whole chip incl. fonts and voice."
+msgstr "整个芯片，含字体和语音。"
+
+#: BackupView
+msgid "A note for this backup (optional)"
+msgstr "此备份的备注（可选）"
+
+#: BackupView
+msgid "Start backup"
+msgstr "开始备份"
+
+#: BackupView
+msgid "Saved in {0}"
+msgstr "已保存在 {0}"
+
+#: BackupView
+msgid "Restore a backup"
+msgstr "恢复备份"
+
+#: BackupView
+msgid "Choose one of your backups, or open a file."
+msgstr "选择你的一个备份，或打开一个文件。"
+
+#: BackupView ChannelsView
+msgid "Open file…"
+msgstr "打开文件…"
+
+#: BackupView
+msgid "Show the backup folder"
+msgstr "显示备份文件夹"
+
+#: BackupView
+msgid "Open"
+msgstr "打开"
+
+#: BackupView
+msgid "Delete this backup"
+msgstr "删除此备份"
+
+#: BackupView
+msgid "Choose what to restore"
+msgstr "选择要恢复的内容"
+
+#: BackupView
+msgid "Select all"
+msgstr "全选"
+
+#: BackupView
+msgid "Only what differs"
+msgstr "仅不同项"
+
+#: BackupView
+msgid "Read back and verify"
+msgstr "读回并校验"
+
+#: BackupView
+msgid "Compare with the radio"
+msgstr "与电台比较"
+
+#: BackupView
+msgid "Export raw .bin"
+msgstr "导出原始 .bin"
+
+#: BackupView
+msgid "Restore to the radio"
+msgstr "恢复到电台"
+
+#: BackupView
+msgid "The factory calibration (TX power, squelch, battery) is never overwritten, even if it is in the backup. Do not switch the radio off or unplug the cable while a restore is running."
+msgstr "出厂校准（发射功率、静噪、电池）永不覆盖，即使它在备份中。恢复运行时不要关闭电台或拔掉线缆。"
+
+#: BootImageView BootImage
+msgid "Choose a picture"
+msgstr "选择图片"
+
+#: BootImageView
+msgid "Open a picture…"
+msgstr "打开图片…"
+
+#: BootImageView
+msgid "Read the one in the radio"
+msgstr "读取电台中的图片"
+
+#: BootImageView BootImage
+msgid "Black"
+msgstr "黑色"
+
+#: BootImageView
+msgid "Save as PNG…"
+msgstr "另存为 PNG…"
+
+#: BootImageView
+msgid "Adjust"
+msgstr "调整"
+
+#: BootImageView
+msgid "Zoom"
+msgstr "缩放"
+
+#: BootImageView
+msgid "Left / right"
+msgstr "左 / 右"
+
+#: BootImageView
+msgid "Up / down"
+msgstr "上 / 下"
+
+#: BootImageView
+msgid "Rotate"
+msgstr "旋转"
+
+#: BootImageView
+msgid "Mirror"
+msgstr "镜像"
+
+#: BootImageView
+msgid "Smooth colours (dither)"
+msgstr "平滑色彩（抖动）"
+
+#: BootImageView
+msgid "White bars"
+msgstr "白边"
+
+#: BootImageView
+msgid "Reset"
+msgstr "重置"
+
+#: BootImageView
+msgid "Text on the picture"
+msgstr "图片上的文字"
+
+#: BootImageView
+msgid "Use my callsign"
+msgstr "使用我的呼号"
+
+#: BootImageView
+msgid "Line 1, e.g. your callsign"
+msgstr "第 1 行，例如你的呼号"
+
+#: BootImageView
+msgid "Line 2 (optional)"
+msgstr "第 2 行（可选）"
+
+#: BootImageView
+msgid "Dark band"
+msgstr "深色底条"
+
+#: BootImageView
+msgid "Text size"
+msgstr "文字大小"
+
+#: BootImageView MapsView
+msgid "Write to the radio"
+msgstr "写入电台"
+
+#: BootImageView
+msgid "This firmware cannot replace the start-up picture yet. Update the CECRT950ProNew firmware to the newest version first."
+msgstr "此固件尚不能替换开机图片。请先将 CECRT950ProNew 固件更新到最新版本。"
+
+#: BootImageView
+msgid "The picture is 240 × 320 pixels. The radio's screen shows 65 536 colours - the preview on the left is exactly what it will show. If the radio is set to show the battery voltage at power on instead of the picture, change that in the radio's own menu."
+msgstr "图片为 240 × 320 像素。电台屏幕显示 65 536 种颜色 - 左侧预览正是它将显示的效果。如果电台设置为开机显示电池电压而非图片，请在电台自己的菜单中更改。"
+
+#: ChannelsView Channels
+msgid "Read from radio"
+msgstr "从电台读取"
+
+#: ChannelsView
+msgid "Write to radio"
+msgstr "写入电台"
+
+#: ChannelsView RecordingsView
+msgid "Save file…"
+msgstr "保存文件…"
+
+#: ChannelsView
+msgid "Zone name"
+msgstr "分区名称"
+
+#: ChannelsView
+msgid "The name of this zone on the radio, up to 12 characters"
+msgstr "此分区在电台上的名称，最多 12 个字符"
+
+#: ChannelsView
+msgid "Search name or frequency"
+msgstr "搜索名称或频率"
+
+#: ChannelsView
+msgid "Duplicates only"
+msgstr "仅显示重复项"
+
+#: ChannelsView
+msgid "Channels with the same frequencies, tones and mode"
+msgstr "频率、亚音和模式都相同的信道"
+
+#: ChannelsView
+msgid "Hide empty"
+msgstr "隐藏空信道"
+
+#: ChannelsView
+msgid "New channel"
+msgstr "新建信道"
+
+#: ChannelsView
+msgid "Copy"
+msgstr "复制"
+
+#: ChannelsView
+msgid "Ctrl+C: the selected channels, also for a spreadsheet"
+msgstr "Ctrl+C：所选信道，也可用于电子表格"
+
+#: ChannelsView
+msgid "Cut"
+msgstr "剪切"
+
+#: ChannelsView
+msgid "Paste"
+msgstr "粘贴"
+
+#: ChannelsView
+msgid "Ctrl+V: channels or spreadsheet lines, from the selected place on"
+msgstr "Ctrl+V：从所选位置开始粘贴信道或电子表格行"
+
+#: ChannelsView
+msgid "Duplicate"
+msgstr "复制"
+
+#: ChannelsView
+msgid "Copy the selected channels to the next empty places"
+msgstr "将所选信道复制到后面的空位"
+
+#: ChannelsView SettingsView
+msgid "Undo"
+msgstr "撤销"
+
+#: ChannelsView
+msgid "Redo"
+msgstr "重做"
+
+#: ChannelsView
+msgid "Insert"
+msgstr "插入"
+
+#: ChannelsView
+msgid "An empty place here: the channels below move down to the next gap"
+msgstr "在此处插入空位：下面的信道依次下移到下一个空位"
+
+#: ChannelsView
+msgid "Move up"
+msgstr "上移"
+
+#: ChannelsView
+msgid "Move down"
+msgstr "下移"
+
+#: ChannelsView
+msgid "Move to zone"
+msgstr "移动到分区"
+
+#: ChannelsView
+msgid "Sort"
+msgstr "排序"
+
+#: ChannelsView
+msgid "Each zone in itself; the empty places go to its end"
+msgstr "每个分区单独排序；空位移到分区末尾"
+
+#: ChannelsView
+msgid "By name"
+msgstr "按名称"
+
+#: ChannelsView
+msgid "By frequency"
+msgstr "按频率"
+
+#: ChannelsView
+msgid "Only close the gaps"
+msgstr "仅去除空位"
+
+#: ChannelsView
+msgid "Del: the selected channels"
+msgstr "Del：所选信道"
+
+#: ChannelsView
+msgid "Clear all…"
+msgstr "全部清除…"
+
+#: ChannelsView
+msgid "Every channel of the zone in the list"
+msgstr "列表中该分区的所有信道"
+
+#: ChannelsView
+msgid "Pos"
+msgstr "位置"
+
+#: ChannelsView RepeatersView
+msgid "RX MHz"
+msgstr "RX MHz"
+
+#: ChannelsView RepeatersView
+msgid "TX MHz"
+msgstr "TX MHz"
+
+#: ChannelsView RepeatersView Channels
+msgid "RX tone"
+msgstr "RX 亚音"
+
+#: ChannelsView RepeatersView Channels
+msgid "TX tone"
+msgstr "TX 亚音"
+
+#: ChannelsView RepeatersView
+msgid "Power"
+msgstr "功率"
+
+#: ChannelsView
+msgid "Mod"
+msgstr "模式"
+
+#: ChannelsView
+msgid "Filter"
+msgstr "滤波器"
+
+#: ChannelsView
+msgid "Narrow"
+msgstr "窄带"
+
+#: ChannelsView
+msgid "Busy"
+msgstr "忙碌"
+
+#: ChannelsView
+msgid "Scan"
+msgstr "扫描"
+
+#: ChannelsView Channels
+msgid "RX only"
+msgstr "仅接收"
+
+#: ChannelsView
+msgid "The radio never transmits on this channel"
+msgstr "电台在此信道上绝不发射"
+
+#: ChannelsView
+msgid "No channels loaded yet"
+msgstr "尚未加载信道"
+
+#: ChannelsView
+msgid "Read them from the radio, or open a saved channel file or a CSV."
+msgstr "从电台读取，或打开已保存的信道文件或 CSV。"
+
+#: CwMessagesView About CwMessages
+msgid "CW messages"
+msgstr "CW 消息"
+
+#: CwMessagesView
+msgid "Messages for the Dock's CW mode (Setting > Mode & CW > Main Mode = CW). The radio lists them under the VFO (key + title); holding the digit sends the text, holding a digit again stops it. Up to 10 messages on the keys 1..9 and 0. Title: up to 10 characters. Text: up to 63 characters, letters, digits and / ? . , = (sent in upper case)."
+msgstr "Dock 的 CW 模式消息（Setting > Mode & CW > Main Mode = CW）。电台在 VFO 下列出它们（按键 + 标题）；长按数字键发送文本，再次长按数字键停止。最多 10 条消息，位于按键 1..9 和 0 上。标题：最多 10 个字符。文本：最多 63 个字符，字母、数字和 / ? . , =（以大写发送）。"
+
+#: CwMessagesView FmStationsView FreqDbView RepeatersView SettingsView
+msgid "Add"
+msgstr "添加"
+
+#: CwMessagesView FmStationsView FreqDbView MapsView RepeatersView Airband Apps Backup Maps Recordings Tle
+msgid "Delete"
+msgstr "删除"
+
+#: CwMessagesView FmStationsView FreqDbView
+msgid "Import…"
+msgstr "导入…"
+
+#: CwMessagesView FmStationsView FreqDbView
+msgid "Export…"
+msgstr "导出…"
+
+#: CwMessagesView
+msgid "Key"
+msgstr "按键"
+
+#: CwMessagesView SharedDataView
+msgid "Title"
+msgstr "标题"
+
+#: CwMessagesView
+msgid "Text"
+msgstr "文本"
+
+#: CwMessagesView
+msgid "File name on the radio"
+msgstr "电台上的文件名"
+
+#: CwMessagesView FmStationsView FreqDbView
+msgid "Upload to the radio (disk0)"
+msgstr "上传到电台（disk0）"
+
+#: DashboardView
+msgid "Radio connection"
+msgstr "电台连接"
+
+#: DashboardView
+msgid "Serial port"
+msgstr "串口"
+
+#: DashboardView
+msgid "Look for ports again"
+msgstr "重新查找串口"
+
+#: DashboardView Dashboard
+msgid "Connect"
+msgstr "连接"
+
+#: DashboardView
+msgid "Emulator (headless)"
+msgstr "模拟器（无界面）"
+
+#: DashboardView
+msgid "Spawn Rt950Cli --mcp (no window). Same as the old Try the emulator."
+msgstr "启动 Rt950Cli --mcp（无窗口）。与旧版「试用模拟器」相同。"
+
+#: DashboardView
+msgid "Emulator + GUI"
+msgstr "模拟器 + GUI"
+
+#: DashboardView
+msgid "Spawn Rt950Cli --mcp --gui: interactive WinForms emulator while Manager uses the MCP pipe."
+msgstr "启动 Rt950Cli --mcp --gui：交互式 WinForms 模拟器，同时 Manager 使用 MCP 管道。"
+
+#: DashboardView Dashboard
+msgid "Disconnect"
+msgstr "断开连接"
+
+#: DashboardView
+msgid "No serial port found. Plug in the programming cable (or pair the radio's Bluetooth) and press the refresh button."
+msgstr "未找到串口。请插入写频线（或配对电台的蓝牙），然后按刷新按钮。"
+
+#: DashboardView
+msgid "LIVE"
+msgstr "实时"
+
+#: DashboardView
+msgid "App space"
+msgstr "应用空间"
+
+#: DashboardView
+msgid "This firmware can"
+msgstr "此固件可以"
+
+#: DashboardView
+msgid "read and write the whole flash (backup / restore)"
+msgstr "读写整个闪存（备份 / 恢复）"
+
+#: DashboardView
+msgid "install apps, skins and audio filters"
+msgstr "安装应用、皮肤和音频滤波器"
+
+#: DashboardView
+msgid "replace the start-up picture"
+msgstr "更换开机画面"
+
+#: DashboardView
+msgid "What do you want to do?"
+msgstr "你想做什么？"
+
+#: DashboardView
+msgid "Save everything in one file, or restore it."
+msgstr "将所有内容保存到一个文件中，或将其恢复。"
+
+#: DashboardView About Channels
+msgid "Memory channels"
+msgstr "存储信道"
+
+#: DashboardView
+msgid "Edit, import and export the 990 channels."
+msgstr "编辑、导入和导出 990 个信道。"
+
+#: DashboardView Apps
+msgid "Apps"
+msgstr "应用"
+
+#: DashboardView
+msgid "Install and remove apps and skins."
+msgstr "安装和移除应用与皮肤。"
+
+#: DashboardView UserInfo
+msgid "My information"
+msgstr "我的信息"
+
+#: DashboardView
+msgid "Callsign and locator for FT8."
+msgstr "用于 FT8 的呼号和定位器。"
+
+#: DashboardView Backup BootImage
+msgid "Start-up picture"
+msgstr "开机画面"
+
+#: DashboardView
+msgid "Show your own picture at power on."
+msgstr "开机时显示你自己的图片。"
+
+#: DashboardView FlashMap
+msgid "Flash map"
+msgstr "闪存映射图"
+
+#: DashboardView
+msgid "See what is stored where."
+msgstr "查看各处存储了什么。"
+
+#: FirmwareView Firmware
+msgid "Firmware"
+msgstr "固件"
+
+#: FirmwareView
+msgid "Writes a firmware (.BTF) to the radio with the radio's own bootloader, over the programming cable - the same protocol as the OEM updater. The bootloader is never changed, so a failed update can always be repeated. When it is done the Manager connects again by itself and offers to install the BasicApp (main screen, radio, voice recorder, SSB patch) if the radio lacks them."
+msgstr "通过写频线，使用电台自身的引导程序将固件（.BTF）写入电台——与原厂更新程序使用相同协议。引导程序永不更改，因此更新失败后总可重试。完成后 Manager 会自行重新连接；如果电台缺少 BasicApp（主屏幕、电台、录音机、SSB 补丁），会提议安装。"
+
+#: FirmwareView
+msgid "Choose another .BTF file…"
+msgstr "选择另一个 .BTF 文件…"
+
+#: FirmwareView
+msgid "Connection"
+msgstr "连接"
+
+#: FirmwareView
+msgid "Port"
+msgstr "串口"
+
+#: FirmwareView
+msgid "The radio is connected on the Radio page: the same port is used and opened again after the update."
+msgstr "电台已在「电台」页面连接：使用同一串口，更新后会重新打开。"
+
+#: FirmwareView
+msgid "The radio is in the Update screen (flashing mode: switched on with the side keys PF1 + PF2 held; also for the first install and to recover a radio that does not start)"
+msgstr "电台处于更新屏幕（刷机模式：按住侧键 PF1 + PF2 开机；首次安装以及恢复无法开机的电台时也用此模式）"
+
+#: FirmwareView Firmware
+msgid "Update the firmware"
+msgstr "更新固件"
+
+#: FlashMapView
+msgid "4 MB flash, sector by sector"
+msgstr "4 MB 闪存，逐扇区显示"
+
+#: FlashMapView
+msgid "each square = 4 KB, each row = 256 KB"
+msgstr "每个方块 = 4 KB，每行 = 256 KB"
+
+#: FlashMapView
+msgid "channels"
+msgstr "信道"
+
+#: FlashMapView
+msgid "radio settings"
+msgstr "电台设置"
+
+#: FlashMapView
+msgid "my information"
+msgstr "我的信息"
+
+#: FlashMapView
+msgid "SW stations"
+msgstr "短波电台"
+
+#: FlashMapView
+msgid "CEC settings"
+msgstr "CEC 设置"
+
+#: FlashMapView Qso
+msgid "QSO log"
+msgstr "QSO 日志"
+
+#: FlashMapView
+msgid "app space"
+msgstr "应用空间"
+
+#: FlashMapView
+msgid "start-up picture"
+msgstr "开机画面"
+
+#: FlashMapView
+msgid "calibration"
+msgstr "校准"
+
+#: FlashMapView
+msgid "fonts and voice"
+msgstr "字体和语音"
+
+#: FlashMapView
+msgid "reserved"
+msgstr "保留"
+
+#: FlashMapView
+msgid "Areas"
+msgstr "区域"
+
+#: FmStationsView About FmStations SharedData
+msgid "FM stations"
+msgstr "FM 电台"
+
+#: FmStationsView
+msgid "The FM stations and their programme guide for the radio apps (CEC Radio: STATIONS in FM mode; CEC FM: station names, LIST, the programme on air). Make them with an AI, Import a shared file, a preset or Wikidata; Export saves stations and programmes in one file to share; Upload writes both to the radio."
+msgstr "供电台应用使用的 FM 电台及其节目指南（CEC Radio：FM 模式下的 STATIONS；CEC FM：电台名称、LIST、正在播出的节目）。可用 AI 制作、导入共享文件、预设或 Wikidata；导出会将电台和节目保存在一个文件中以便分享；上传会将两者写入电台。"
+
+#: FmStationsView
+msgid "Generate stations + programme guide with AI"
+msgstr "用 AI 生成电台 + 节目指南"
+
+#: FmStationsView
+msgid "1. Where do you listen? Country and city or region (any language), and the language of the names and titles (English for the standard apps)"
+msgstr "1. 你在哪里收听？国家和城市或地区（任意语言），以及名称和标题的语言（标准应用用英文）"
+
+#: FmStationsView
+msgid "e.g. London, UK / Tokyo, Japan / Bavaria, Germany"
+msgstr "例如 London, UK / Tokyo, Japan / Bavaria, Germany"
+
+#: FmStationsView
+msgid "The language of the station names and programme titles. English = ASCII for the standard apps; others are UTF-8 for a language version of the radio app (it needs that language's font)."
+msgstr "电台名称和节目标题的语言。英文 = 标准应用用的 ASCII；其他语言为电台应用语言版用的 UTF-8（需要该语言的字体）。"
+
+#: FmStationsView
+msgid "Make the prompt"
+msgstr "生成提示词"
+
+#: FmStationsView
+msgid "2. Copy the prompt, paste it into Gemini, ChatGPT, Claude ... and run it"
+msgstr "2. 复制提示词，粘贴到 Gemini、ChatGPT、Claude ... 中并运行"
+
+#: FmStationsView
+msgid "The prompt appears here"
+msgstr "提示词将显示在这里"
+
+#: FmStationsView
+msgid "Copy prompt"
+msgstr "复制提示词"
+
+#: FmStationsView
+msgid "3. Copy the AI's whole answer and paste it here"
+msgstr "3. 复制 AI 的完整回答并粘贴到这里"
+
+#: FmStationsView
+msgid "Paste the AI's answer here"
+msgstr "将 AI 的回答粘贴到这里"
+
+#: FmStationsView
+msgid "Apply to FM stations"
+msgstr "应用到 FM 电台"
+
+#: FmStationsView
+msgid "4. Check the list below, then Upload to the radio. Export saves it to share with others (they Import it)."
+msgstr "4. 检查下面的列表，然后上传到电台。导出会保存它以便与他人分享（他们可导入）。"
+
+#: FmStationsView
+msgid "Built-in preset (offline)"
+msgstr "内置预设（离线）"
+
+#: FmStationsView SwListView UserInfoView
+msgid "Country"
+msgstr "国家"
+
+#: FmStationsView FmStations
+msgid "Load preset"
+msgstr "加载预设"
+
+#: FmStationsView
+msgid "Wikidata (SPARQL)"
+msgstr "Wikidata (SPARQL)"
+
+#: FmStationsView PrefsView SwListView VoiceView
+msgid "Language"
+msgstr "语言"
+
+#: FmStationsView
+msgid "Download from Wikidata"
+msgstr "从 Wikidata 下载"
+
+#: FmStationsView SharedDataView
+msgid "Share on the App Store…"
+msgstr "在 App Store 上分享…"
+
+#: FmStationsView
+msgid "Stations and programme guide together, for other RT-950 users"
+msgstr "电台和节目指南一同分享，供其他 RT-950 用户使用"
+
+#: FmStationsView FmStations
+msgid "Clear list"
+msgstr "清空列表"
+
+#: FmStationsView FreqDbView
+msgid "Save / sort"
+msgstr "保存 / 排序"
+
+#: FmStationsView
+msgid "Info"
+msgstr "信息"
+
+#: FreqDbView About FreqDb
+msgid "Frequency DB"
+msgstr "频率数据库"
+
+#: FreqDbView
+msgid "What a frequency is used for: band plan segments (CW, phone, digital), FT8 / FT4 / JT65 / WSPR dial frequencies, time signals, weather fax and more. The Basic Skin shows the category and mode of the frequency a VFO is on (for example FT8 USB). Start / End in MHz, kHz resolution; leave End empty for a spot (a dial frequency, it matches 1 kHz below to 3 kHz above). Category: up to 11 characters, at most 255 different ones. The list starts with a built-in set (IARU Region 3 band plan, simplified) - edit it to your needs."
+msgstr "某个频率的用途：波段规划分段（CW、话音、数字）、FT8 / FT4 / JT65 / WSPR 拨号频率、时间信号、气象传真等。Basic Skin 会显示 VFO 当前频率的类别和模式（例如 FT8 USB）。Start / End 以 MHz 为单位，kHz 分辨率；End 留空表示单点（拨号频率，匹配范围为低 1 kHz 至高 3 kHz）。Category：最多 11 个字符，最多 255 种不同类别。列表以内置集（IARU 3 区波段规划，简化版）开始——可按需要编辑。"
+
+#: FreqDbView FreqDb
+msgid "Built-in list"
+msgstr "内置列表"
+
+#: FreqDbView
+msgid "Start (MHz)"
+msgstr "起始 (MHz)"
+
+#: FreqDbView
+msgid "End (MHz)"
+msgstr "结束 (MHz)"
+
+#: FreqDbView
+msgid "Mode (AM FM LSB USB CW Any)"
+msgstr "模式 (AM FM LSB USB CW Any)"
+
+#: HamClockView
+msgid "HamClock on the radio shows space weather, DX cluster and POTA spots, contests and news. The radio has no Internet: while the relay runs, the Manager fetches the data and answers HamClock's requests over the programming cable. Start it, then leave HamClock running on the radio."
+msgstr "HamClock 在电台上显示空间天气、DX 集群和 POTA 点、竞赛和新闻。电台没有互联网：中继运行期间，Manager 会获取数据并通过写频线回应 HamClock 的请求。启动它，然后让 HamClock 在电台上持续运行。"
+
+#: HamClockView
+msgid "Start relay"
+msgstr "启动中继"
+
+#: HamClockView
+msgid "Stop relay"
+msgstr "停止中继"
+
+#: HamClockView
+msgid "Fetch the data now"
+msgstr "立即获取数据"
+
+#: HamClockView
+msgid "Space weather"
+msgstr "空间天气"
+
+#: HamClockView
+msgid "Bands"
+msgstr "波段"
+
+#: HamClockView
+msgid "Lists"
+msgstr "列表"
+
+#: HamClockView
+msgid "Prefixes"
+msgstr "前缀"
+
+#: HamClockView RemoteView
+msgid "Log"
+msgstr "日志"
+
+#: HamClockView
+msgid "How it works"
+msgstr "工作原理"
+
+#: HamClockView
+msgid ""
+"1  Install HamClock (hamclock.cpk) on the radio (page Apps) and connect the programming cable here.\n"
+"2  Start relay: the Manager starts HamClock on the radio with its relay link open. The cable carries the relay while it runs (no CAT: the Radio page's live frequency pauses).\n"
+"3  Stop relay: HamClock keeps running and keeps the data; the cable is CAT again.\n"
+"Without a connection: start HamClock on the radio, press V/M there (the cable becomes HamClock's), then Start relay here - it opens the port chosen on the Radio page."
+msgstr ""
+"1  在电台上安装 HamClock (hamclock.cpk)（应用页面）并在此连接写频线。\n"
+"2  启动中继：Manager 启动电台上的 HamClock 并打开其中继链路。运行期间写频线承载中继（无 CAT：电台页面的实时频率暂停）。\n"
+"3  停止中继：HamClock 继续运行并保留数据；写频线恢复为 CAT。\n"
+"无连接时：在电台上启动 HamClock，在那里按 V/M（写频线变为 HamClock 的），然后在此启动中继——它会打开电台页面所选的串口。"
+
+#: HamClockView
+msgid "Sources"
+msgstr "来源"
+
+#: MainView
+msgid "CEC RT-950"
+msgstr "CEC RT-950"
+
+#: MainView
+msgid "MANAGER"
+msgstr "MANAGER"
+
+#: MainView
+msgid "© KD8CEC  ·  for CECRT950ProNew"
+msgstr "© KD8CEC  ·  适用于 CECRT950ProNew"
+
+#: MainView
+msgid "SPI tool firmware"
+msgstr "SPI 工具固件"
+
+#: MainView
+msgid "The radio runs the SPI tool: only Backup & Restore (back up, restore, initialize the Dock areas), the flash map and the Firmware page work. Write the Dock firmware afterwards."
+msgstr "电台运行 SPI 工具：只有备份与恢复（备份、恢复、初始化 Dock 区域）、闪存映射图和固件页面可用。之后再写入 Dock 固件。"
+
+#: MainView
+msgid "Go to Radio"
+msgstr "前往电台"
+
+#: MainView
+msgid "Keep the cable connected and do not switch the radio off."
+msgstr "保持写频线连接，不要关闭电台。"
+
+#: MainView Session Backup Channels
+msgid "Cancel"
+msgstr "取消"
+
+#: MainView
+msgid "Continue in the background"
+msgstr "在后台继续"
+
+#: MainView
+msgid "Type {0} to continue"
+msgstr "输入 {0} 以继续"
+
+#: MapsView
+msgid "Your own maps"
+msgstr "你自己的地图"
+
+#: MapsView
+msgid "The apps show the Dock's world map up to 32x. Zoom in further only where you put a map of your own: select an area, pick the detail and the layers, look at the preview and the size, and write it to the radio (disk0, folder maps). Land, lakes and borders come from Natural Earth; roads, rivers, railways and place names of small areas from OpenStreetMap (© OpenStreetMap contributors, ODbL)."
+msgstr "应用显示 Dock 的世界地图，最高 32x。仅在你放置自有地图处可进一步放大：选择区域、选择细节和图层、查看预览和大小，并写入电台（disk0，maps 文件夹）。陆地、湖泊和边界来自 Natural Earth；小区域的道路、河流、铁路和地名来自 OpenStreetMap（© OpenStreetMap contributors，ODbL）。"
+
+#: MapsView
+msgid "Whole world"
+msgstr "整个世界"
+
+#: MapsView
+msgid "Zoom to the selection"
+msgstr "缩放到选区"
+
+#: MapsView
+msgid "Clear the selection"
+msgstr "清除选区"
+
+#: MapsView
+msgid "Detail"
+msgstr "细节"
+
+#: MapsView
+msgid "Layers"
+msgstr "图层"
+
+#: MapsView
+msgid "Preview (download and build)"
+msgstr "预览（下载并构建）"
+
+#: MapsView
+msgid "Estimated size"
+msgstr "估计大小"
+
+#: MapsView
+msgid "Save as a file"
+msgstr "另存为文件"
+
+#: MapsView
+msgid "Maps on the radio"
+msgstr "电台上的地图"
+
+#: MapsView SharedDataView
+msgid "Read disk0"
+msgstr "读取 disk0"
+
+#: MapsView
+msgid "Show"
+msgstr "显示"
+
+#: MonitorView
+msgid "The radio becomes a small screen of the PC: a virtual monitor of Windows (an extra screen, not a mirror) is sent to the app PC Monitor on the radio over the programming cable."
+msgstr "电台成为 PC 的小屏幕：Windows 的虚拟显示器（额外屏幕，不是镜像）通过写频线发送到电台上的 PC Monitor 应用。"
+
+#: MonitorView
+msgid "Screen capture needs Windows."
+msgstr "屏幕捕获需要 Windows。"
+
+#: MonitorView
+msgid "Monitor"
+msgstr "显示器"
+
+#: MonitorView PcAudioView RemoteView
+msgid "Link"
+msgstr "链路"
+
+#: MonitorView PcAudioView RemoteView
+msgid "Fast link: 921600 baud after the handshake (else 460800 / 230400 / 115200)"
+msgstr "快速链路：握手后 921600 波特（否则 460800 / 230400 / 115200）"
+
+#: MonitorView
+msgid "Picture"
+msgstr "画面"
+
+#: MonitorView
+msgid "Half resolution (about 4x faster, softer)"
+msgstr "半分辨率（约快 4 倍，较柔和）"
+
+#: MonitorView
+msgid "12-bit colour (smaller)"
+msgstr "12 位颜色（更小）"
+
+#: MonitorView
+msgid "Max fps"
+msgstr "最大 fps"
+
+#: MonitorView
+msgid "Connect as a monitor"
+msgstr "作为显示器连接"
+
+#: MonitorView
+msgid "Stop transfer"
+msgstr "停止传输"
+
+#: MonitorView
+msgid "Setup (once)"
+msgstr "设置（一次）"
+
+#: PcAudioView
+msgid "The radio becomes a sound card of the PC: a Windows sound device is sent to the app PC Audio on the radio over the programming cable (the radio plays it, or sends it ON AIR), and the radio's receiver audio comes back to a playback device of the PC."
+msgstr "电台成为 PC 的声卡：Windows 声音设备通过写频线发送到电台上的 PC Audio 应用（电台播放它，或将其 ON AIR 发射），电台的接收音频返回到 PC 的播放设备。"
+
+#: PcAudioView
+msgid "Sound devices need Windows."
+msgstr "声音设备需要 Windows。"
+
+#: PcAudioView
+msgid "Source"
+msgstr "来源"
+
+#: PcAudioView
+msgid "Quality"
+msgstr "质量"
+
+#: PcAudioView
+msgid "Radio audio to"
+msgstr "电台音频输出到"
+
+#: PcAudioView
+msgid "Gain"
+msgstr "增益"
+
+#: PcAudioView RemoteView
+msgid "The radio's CAT (FT-817) on TCP port"
+msgstr "电台的 CAT (FT-817) 位于 TCP 端口"
+
+#: PcAudioView
+msgid "while live (remote transceiver programs, hamlib 127.0.0.1:port)"
+msgstr "实时期间（远程收发信机程序，hamlib 127.0.0.1:port）"
+
+#: PcAudioView
+msgid "Connect as a sound card"
+msgstr "作为声卡连接"
+
+#: PcAudioView
+msgid "ON AIR"
+msgstr "ON AIR"
+
+#: PcAudioView
+msgid "FM on the radio's selected VFO (the radio must allow it: App Settings > PC Audio > PC may key ON AIR)"
+msgstr "电台所选 VFO 上的 FM（电台必须允许：App Settings > PC Audio > PC may key ON AIR）"
+
+#: PcAudioView
+msgid "PC → radio"
+msgstr "PC → 电台"
+
+#: PcAudioView
+msgid "Radio → PC"
+msgstr "电台 → PC"
+
+#: PcAudioView
+msgid "Radio buffer"
+msgstr "电台缓冲区"
+
+#: PcAudioView RemoteView
+msgid "Setup"
+msgstr "设置"
+
+#: PrefsView
+msgid "Restart the Manager"
+msgstr "重启 Manager"
+
+#: PrefsView
+msgid "Reload the language files"
+msgstr "重新加载语言文件"
+
+#: PrefsView
+msgid "For translators: closes and opens the Manager, so a changed .po file is read again."
+msgstr "供译者：关闭并重新打开 Manager，以便再次读取已更改的 .po 文件。"
+
+#: PrefsView
+msgid "Open the language folder"
+msgstr "打开语言文件夹"
+
+#: PrefsView
+msgid "Developer"
+msgstr "开发者"
+
+#: PrefsView
+msgid "Developer Mode"
+msgstr "开发者模式"
+
+#: PrefsView
+msgid "Show emulator path settings and Radio emulator connect buttons. Stored in manager.json."
+msgstr "显示模拟器路径设置和电台模拟器连接按钮。存储在 manager.json 中。"
+
+#: PrefsView
+msgid "Off by default. Turn on only when you need the RT-950 emulator from this PC."
+msgstr "默认关闭。仅当你需要此 PC 上的 RT-950 模拟器时才开启。"
+
+#: PrefsView
+msgid "SWPC 27-day HF forecast"
+msgstr "SWPC 27 天 HF 预报"
+
+#: PrefsView
+msgid "While the Manager runs it downloads the NOAA SWPC 27-day outlook in the background and builds the HF forecast for your locator (User information). On connecting (Dock 10 or later) it is sent when the radio's copy is this many days old or more - connecting never downloads. The radio shows it in the status bar (a small Yagi for the active VFO; Setting > SWPC Scroll, default every 3 min) and in the HF Forecast app."
+msgstr "Manager 运行期间，它会在后台下载 NOAA SWPC 27 天展望，并为你的定位器（用户信息）构建 HF 预报。连接时（Dock 10 或更高版本），如果电台上的副本已达到或超过这么多天，就会发送——连接时从不下载。电台在状态栏（活动 VFO 的小八木天线；Setting > SWPC Scroll，默认每 3 分钟）和 HF Forecast 应用中显示它。"
+
+#: PrefsView
+msgid "Send every (days)"
+msgstr "每隔多少天发送"
+
+#: PrefsView
+msgid "Rebuild now"
+msgstr "立即重建"
+
+#: PrefsView
+msgid "Provider, API key and model for the Assistant tab. The key stays on this PC only (assistant.cfg in the Manager folder of your user profile)."
+msgstr "助手选项卡的提供商、API 密钥和模型。密钥仅保留在此 PC 上（用户配置文件 Manager 文件夹中的 assistant.cfg）。"
+
+#: PrefsView
+msgid "API key"
+msgstr "API 密钥"
+
+#: PrefsView
+msgid "Load models"
+msgstr "加载模型"
+
+#: PrefsView
+msgid "Forget key"
+msgstr "忘记密钥"
+
+#: PrefsView
+msgid "Emulator"
+msgstr "模拟器"
+
+#: PrefsView
+msgid "Paths used when you press Emulator on the Radio tab. Stored in manager.json."
+msgstr "在电台选项卡按「模拟器」时使用的路径。存储在 manager.json 中。"
+
+#: PrefsView
+msgid "Choose..."
+msgstr "选择..."
+
+#: PrefsView
+msgid "Pick the .BTF the emulator starts with"
+msgstr "选择模拟器启动时使用的 .BTF"
+
+#: PrefsView
+msgid "Newest Dock"
+msgstr "最新 Dock"
+
+#: PrefsView
+msgid "Always use the newest Dock firmware build"
+msgstr "始终使用最新的 Dock 固件构建"
+
+#: PrefsView
+msgid "CLI..."
+msgstr "CLI..."
+
+#: PrefsView
+msgid "Pick Rt950Cli.exe (headless MCP)"
+msgstr "选择 Rt950Cli.exe（无界面 MCP）"
+
+#: PrefsView
+msgid "Auto"
+msgstr "自动"
+
+#: PrefsView
+msgid "Auto-discover under EmulatorCS"
+msgstr "在 EmulatorCS 下自动发现"
+
+#: PrefsView
+msgid "GUI..."
+msgstr "GUI..."
+
+#: PrefsView
+msgid "Pick Rt950Emu.exe (Emulator + GUI)"
+msgstr "选择 Rt950Emu.exe（模拟器 + GUI）"
+
+#: PrefsView
+msgid "Auto-discover under EmulatorCS\\Rt950Emu"
+msgstr "在 EmulatorCS\\Rt950Emu 下自动发现"
+
+#: PrefsView
+msgid "Apps catalogue"
+msgstr "应用目录"
+
+#: PrefsView
+msgid "Folder scanned for the Apps tab (.cpk under build/, and flat .cap/.cpk)."
+msgstr "为应用选项卡扫描的文件夹（build/ 下的 .cpk，以及扁平的 .cap/.cpk）。"
+
+#: PrefsView
+msgid "Apps..."
+msgstr "应用..."
+
+#: PrefsView
+msgid "Use the manager exe directory (default)"
+msgstr "使用 Manager exe 目录（默认）"
+
+#: QsoView
+msgid "Save the log and clear the radio…"
+msgstr "保存日志并清空电台…"
+
+#: QsoView
+msgid "Read the log"
+msgstr "读取日志"
+
+#: QsoView
+msgid "Export ADIF…"
+msgstr "导出 ADIF…"
+
+#: QsoView
+msgid "Date"
+msgstr "日期"
+
+#: QsoView RepeatersView
+msgid "Mode"
+msgstr "模式"
+
+#: QsoView UserInfoView
+msgid "Callsign"
+msgstr "呼号"
+
+#: QsoView
+msgid "Grid"
+msgstr "网格"
+
+#: QsoView
+msgid "Sent"
+msgstr "发出"
+
+#: QsoView
+msgid "Rcvd"
+msgstr "收到"
+
+#: RecordingsView Maps
+msgid "disk0"
+msgstr "disk0"
+
+#: RecordingsView
+msgid "400 KB of flash for files (548 KB with Dock 9 or later): recordings, music, Game Boy ROMs for PeanutGB, Sat Track TLE (*.tle / *.txt — or use the Satellites page), data of your own apps. Apps read and write it with api->tmp_* (DISK0.md). .gb uploads are checked first (ROM-only cart type 0x00, valid header; no size cap beyond disk0 free space); MBC carts are refused. Voice recorder: hold EXIT on the main screen (needs the Voice Recorder service from the BasicApp); the Recordings app lists and plays them."
+msgstr "400 KB 闪存空间供文件使用（Dock 9 或更高版本为 548 KB）：录音、音乐、PeanutGB 的 Game Boy ROM、Sat Track 的 TLE（*.tle / *.txt — 或使用 Satellites 页面）、你自己应用的数据。应用通过 api->tmp_* 读写它（DISK0.md）。上传 .gb 前会先检查（仅 ROM 卡带类型 0x00、有效文件头；除 disk0 剩余空间外无大小上限）；MBC 卡带会被拒绝。录音机：在主屏幕按住 EXIT（需要 BasicApp 中的 Voice Recorder 服务）；Recordings 应用可列出并播放它们。"
+
+#: RecordingsView
+msgid "Save as WAV…"
+msgstr "另存为 WAV…"
+
+#: RecordingsView
+msgid "Save raw (.cecrec)…"
+msgstr "保存原始文件 (.cecrec)…"
+
+#: RecordingsView
+msgid "Folder"
+msgstr "文件夹"
+
+#: RecordingsView
+msgid "Upload files…"
+msgstr "上传文件…"
+
+#: RecordingsView
+msgid "new folder"
+msgstr "新文件夹"
+
+#: RecordingsView
+msgid "Create folder"
+msgstr "创建文件夹"
+
+#: RecordingsView Recordings
+msgid "Delete folder"
+msgstr "删除文件夹"
+
+#: RecordingsView
+msgid "Compress (LZ4)"
+msgstr "压缩 (LZ4)"
+
+#: RecordingsView
+msgid "Store uploaded files compressed in chunks: saves space, apps read them as the original. Best for files an app loads once (ROMs); leave off for files read in many small pieces."
+msgstr "将上传的文件分块压缩存储：节省空间，应用读取时与原文件无异。最适合应用一次性加载的文件（ROM）；频繁小块读取的文件请关闭此选项。"
+
+#: RecordingsView
+msgid "Import WAV / MP3 / .cecrec…"
+msgstr "导入 WAV / MP3 / .cecrec…"
+
+#: RecordingsView
+msgid "Bit rate"
+msgstr "比特率"
+
+#: RecordingsView
+msgid "Normalize volume"
+msgstr "音量归一化"
+
+#: RecordingsView
+msgid "Music"
+msgstr "音乐"
+
+#: RecordingsView
+msgid "Recorded"
+msgstr "录音"
+
+#: RecordingsView
+msgid "Length"
+msgstr "时长"
+
+#: RecordingsView
+msgid "Size (read as)"
+msgstr "大小（读取时）"
+
+#: RecordingsView
+msgid "Stored"
+msgstr "存储占用"
+
+#: RecordingsView
+msgid "Type"
+msgstr "类型"
+
+#: RemoteView
+msgid "The radio as a remote transceiver: CEC Remote runs on the radio over the programming cable, and this Manager runs a web server - open its address on a PC or a smartphone in your network and you get a web transceiver (frequency, mode, VFOs, S-meter, band scope and waterfall, memories, the receiver audio and PTT)."
+msgstr "将电台用作远程收发机：CEC Remote 通过编程线在电台上运行，本 Manager 运行一个网页服务器 — 在你的网络中用电脑或智能手机打开其地址，即可得到一台网页收发机（频率、模式、VFO、S 表、波段频谱与瀑布图、存储信道、接收音频和 PTT）。"
+
+#: RemoteView
+msgid "Web server"
+msgstr "网页服务器"
+
+#: RemoteView
+msgid "HTTP port"
+msgstr "HTTP 端口"
+
+#: RemoteView
+msgid "HTTPS port"
+msgstr "HTTPS 端口"
+
+#: RemoteView
+msgid "Access code"
+msgstr "访问码"
+
+#: RemoteView
+msgid "none (open in the network)"
+msgstr "无（在网络内开放）"
+
+#: RemoteView
+msgid "the browser asks for it once"
+msgstr "浏览器会要求输入一次"
+
+#: RemoteView
+msgid "Transmit"
+msgstr "发射"
+
+#: RemoteView
+msgid "Allow TX from the web (PTT with the browser's microphone)"
+msgstr "允许从网页发射（用浏览器麦克风进行 PTT）"
+
+#: RemoteView
+msgid "your call"
+msgstr "你的呼号"
+
+#: RemoteView
+msgid "grid"
+msgstr "网格"
+
+#: RemoteView
+msgid "decoded on this PC, sent by the radio; QSOs to remote_ft8.adi"
+msgstr "在本电脑上解码，由电台发送；QSO 保存到 remote_ft8.adi"
+
+#: RemoteView
+msgid "Start the web transceiver"
+msgstr "启动网页收发机"
+
+#: RemoteView
+msgid "Open in a browser"
+msgstr "在浏览器中打开"
+
+#: RepeatersView
+msgid "Repeaters"
+msgstr "中继台"
+
+#: RepeatersView
+msgid "The Dock's repeater mode (Setting > Repeater Mode, or hold 0 on the main screen) sets the radio to a repeater from this list, nearest first when the position is known, and puts the old frequency back afterwards. With a position the 'Repeater Near' alert shows a repeater in range. RX = what the radio receives (the repeater's output), TX = what it transmits. Tones: 88.5 or D023."
+msgstr "Dock 的中继台模式（Setting > Repeater Mode，或在主屏幕按住 0）会将电台设置为此列表中的一个中继台，位置已知时最近的排在最前，之后恢复原来的频率。有位置信息时，「Repeater Near」提醒会显示范围内的中继台。RX = 电台接收的频率（中继台的输出），TX = 电台发射的频率。亚音：88.5 或 D023。"
+
+#: RepeatersView
+msgid "Lat"
+msgstr "纬度"
+
+#: RepeatersView
+msgid "Lon"
+msgstr "经度"
+
+#: RepeatersView UserInfoView
+msgid "Note"
+msgstr "备注"
+
+#: RepeatersView
+msgid "Places"
+msgstr "地点"
+
+#: RepeatersView
+msgid "SOTA summits, POTA parks, clubs, repeater sites, events: map apps on the radio can show them, and the 'Places Near' alert tells you when you are within the radius. Kind: other, sota, pota, club, repeater, event."
+msgstr "SOTA 山峰、POTA 公园、俱乐部、中继台站点、活动：电台上的地图应用可以显示它们，「Places Near」提醒会在你进入其半径范围时通知你。类型：other、sota、pota、club、repeater、event。"
+
+#: RepeatersView
+msgid "Kind"
+msgstr "类型"
+
+#: RepeatersView
+msgid "Radius m"
+msgstr "半径 m"
+
+#: RepeatersView
+msgid "Ref"
+msgstr "参考"
+
+#: RepeatersView
+msgid "No alert"
+msgstr "无提醒"
+
+#: RepeatersView
+msgid "Upload both to the radio (disk0)"
+msgstr "将两者都上传到电台 (disk0)"
+
+#: SettingsView
+msgid "As on the radio's menu. A choice is set on the radio at once; editors take the value with Set; items marked 'on the radio' open their screen there."
+msgstr "与电台菜单中相同。选择后立即在电台上生效；编辑器用「设置」按钮取值；标有「在电台上」的项目会在电台上打开其屏幕。"
+
+#: SettingsView
+msgid "Reload"
+msgstr "重新加载"
+
+#: SettingsView Settings
+msgid "Open on the radio"
+msgstr "在电台上打开"
+
+#: SettingsView
+msgid "Set"
+msgstr "设置"
+
+#: SettingsView
+msgid "Settings the radio's menu does not have. Change them, then Write and save. The callsign and locator are on the 'My information' page; after a new cable speed connect again with that speed."
+msgstr "电台菜单中没有的设置。修改后点击「写入并保存」。呼号和定位网格在「My information」页面；更改线缆速度后，请用新速度重新连接。"
+
+#: SettingsView VoiceView Channels
+msgid "Read"
+msgstr "读取"
+
+#: SettingsView
+msgid "Write and save"
+msgstr "写入并保存"
+
+#: SettingsView Settings
+msgid "TX bands"
+msgstr "TX 频段"
+
+#: SettingsView
+msgid "Green = the radio may transmit. Drag across a row to paint TX in; drag with the right button (or Shift, or Erase on) to cut it out; a click on a faint stripe takes that whole band. The country presets stay as they were - add one, then change it by hand. Apply sends at most 8 ranges."
+msgstr "绿色 = 电台可以发射。在一行上拖动可涂入 TX；用右键拖动（或按住 Shift，或开启「擦除」）可将其切除；点击一条浅色条纹可选中整个频段。国家预设保持原样 — 先添加一个，再手动修改。「应用」最多发送 8 个范围。"
+
+#: SettingsView
+msgid "All TX"
+msgstr "全部 TX"
+
+#: SettingsView
+msgid "15-1400 MHz (the airband stays receive only)"
+msgstr "15-1400 MHz（航空波段保持仅接收）"
+
+#: SettingsView
+msgid "Invert"
+msgstr "反选"
+
+#: SettingsView
+msgid "TX where it is not, none where it is"
+msgstr "在没有 TX 处设 TX，在有 TX 处取消"
+
+#: SettingsView
+msgid "No TX"
+msgstr "无 TX"
+
+#: SettingsView
+msgid "Block TX everywhere"
+msgstr "在所有位置禁止 TX"
+
+#: SettingsView
+msgid "Factory limits"
+msgstr "出厂限制"
+
+#: SettingsView
+msgid "Nothing painted: the radio's own limits"
+msgstr "未涂任何区域：使用电台自身的限制"
+
+#: SettingsView SwList
+msgid "Erase"
+msgstr "擦除"
+
+#: SettingsView
+msgid "A drag cuts TX out (as the right button)"
+msgstr "拖动可切除 TX（如右键一样）"
+
+#: SettingsView
+msgid "More than 8 ranges: the radio keeps 8 - join neighbours or erase some before Apply."
+msgstr "超过 8 个范围：电台只保留 8 个 — 请在「应用」前合并相邻范围或擦除一些。"
+
+#: SettingsView
+msgid "Amateur bands of a country"
+msgstr "某国家的业余频段"
+
+#: SettingsView
+msgid "Add country"
+msgstr "添加国家"
+
+#: SettingsView
+msgid "27 MHz CB 40CH"
+msgstr "27 MHz CB 40CH"
+
+#: SettingsView
+msgid "FRS / PMR / UHF CB"
+msgstr "FRS / PMR / UHF CB"
+
+#: SettingsView
+msgid "Add FRS"
+msgstr "添加 FRS"
+
+#: SettingsView
+msgid "from MHz"
+msgstr "起始 MHz"
+
+#: SettingsView
+msgid "to MHz"
+msgstr "结束 MHz"
+
+#: SettingsView
+msgid "Add range"
+msgstr "添加范围"
+
+#: SettingsView
+msgid "Cut range"
+msgstr "切除范围"
+
+#: SettingsView Settings
+msgid "Apply"
+msgstr "应用"
+
+#: SharedDataView SharedData
+msgid "Shared data"
+msgstr "共享数据"
+
+#: SharedDataView
+msgid "Open on the store page"
+msgstr "在商店页面打开"
+
+#: SharedDataView
+msgid "Data files RT-950 users shared on the App Store: FM station lists, satellite TLE sets and channels, shortwave schedules by region, maps made on the Maps page and more. Pick one and write it into your radio's disk0 - as a new file, or over the file you have (that one is backed up to the PC first). Every download is checked against the store's SHA-256; every write is checked by reading the whole file back."
+msgstr "RT-950 用户在 App Store 上共享的数据文件：FM 电台列表、卫星 TLE 集与信道、按地区划分的短波时刻表、在 Maps 页面制作的地图等。选择一个并将其写入电台的 disk0 — 作为新文件，或覆盖你已有的文件（该文件会先备份到电脑）。每次下载都会对照商店的 SHA-256 进行校验；每次写入都会通过读回整个文件进行校验。"
+
+#: SharedDataView
+msgid "Search (title, region, satellite ...)"
+msgstr "搜索（标题、地区、卫星 ...）"
+
+#: SharedDataView
+msgid "Region"
+msgstr "地区"
+
+#: SharedDataView
+msgid "disk0 file"
+msgstr "disk0 文件"
+
+#: SharedDataView
+msgid "Version"
+msgstr "版本"
+
+#: SharedDataView
+msgid "Uploader"
+msgstr "上传者"
+
+#: SharedDataView
+msgid "Updated"
+msgstr "更新时间"
+
+#: SharedDataView
+msgid "Write into the radio's disk0"
+msgstr "写入电台的 disk0"
+
+#: SharedDataView
+msgid "Add as a new file named"
+msgstr "作为新文件添加，命名为"
+
+#: SharedDataView
+msgid "Free name"
+msgstr "空闲名称"
+
+#: SharedDataView
+msgid "A name not used on the radio yet (fmlist_2.db ...)"
+msgstr "电台上尚未使用的名称 (fmlist_2.db ...)"
+
+#: SharedDataView
+msgid "Overwrite"
+msgstr "覆盖"
+
+#: SharedDataView
+msgid "the disk0 file to replace"
+msgstr "要替换的 disk0 文件"
+
+#: SharedDataView SharedData
+msgid "Write to disk0"
+msgstr "写入 disk0"
+
+#: SharedDataView
+msgid "Open in FM stations"
+msgstr "在 FM 电台中打开"
+
+#: SharedDataView
+msgid "Into the FM stations page: edit the stations and the programme guide there, then upload"
+msgstr "进入 FM 电台页面：在那里编辑电台和节目指南，然后上传"
+
+#: SharedDataView
+msgid "Save to PC…"
+msgstr "保存到电脑…"
+
+#: SharedDataView
+msgid "Open the backups folder"
+msgstr "打开备份文件夹"
+
+#: SharedDataView
+msgid "Share a file"
+msgstr "分享文件"
+
+#: SharedDataView
+msgid "Share a disk0 file of your radio (or a file on this PC) with other RT-950 users. The Manager zips it, shows the zip in a folder and opens the store's GitHub form already filled in: sign in to GitHub in your browser, drag the zip into the File field and submit. Nothing is uploaded by the Manager itself and no GitHub password or token is stored anywhere. The store checks the file and lists it a minute later."
+msgstr "与其他 RT-950 用户分享电台的 disk0 文件（或本电脑上的文件）。Manager 会将其打包为 zip，在文件夹中显示该 zip，并打开商店的 GitHub 表单且已填好内容：在浏览器中登录 GitHub，将 zip 拖入 File 字段并提交。Manager 本身不会上传任何内容，也不会在任何地方存储 GitHub 密码或令牌。商店会检查该文件，并在一分钟后将其列出。"
+
+#: SharedDataView
+msgid "a disk0 file (Read disk0 first)"
+msgstr "一个 disk0 文件（先读取 disk0）"
+
+#: SharedDataView
+msgid "Use this disk0 file"
+msgstr "使用此 disk0 文件"
+
+#: SharedDataView
+msgid "Or a file on this PC…"
+msgstr "或本电脑上的文件…"
+
+#: SharedDataView
+msgid "e.g. London FM stations, Amateur satellites (FM), Europe shortwave A26"
+msgstr "例如 London FM stations、Amateur satellites (FM)、Europe shortwave A26"
+
+#: SharedDataView
+msgid "e.g. UK - London, Europe, Worldwide"
+msgstr "例如 UK - London、Europe、Worldwide"
+
+#: SharedDataView
+msgid "Description"
+msgstr "描述"
+
+#: SharedDataView
+msgid "What is in it, where the data comes from, how up to date it is"
+msgstr "其中包含什么、数据来自何处、更新程度如何"
+
+#: SharedDataView
+msgid "disk0 name"
+msgstr "disk0 名称"
+
+#: SharedDataView
+msgid "empty = automatic"
+msgstr "空 = 自动"
+
+#: SwListView SwList
+msgid "Shortwave stations"
+msgstr "短波电台"
+
+#: SwListView
+msgid "Download the current EiBi broadcast schedule (eibispace.de) or open your own CSV, filter, pick the stations, and upload them. The radio's broadcast receiver lists them by frequency and time and shows them on its world map (the transmitter's coordinates where EiBi knows them, else a place inside its country); the Dock keeps the list LZ4 compressed on disk0 (swlist.db). Your list and picks are remembered on this PC."
+msgstr "下载当前的 EiBi 广播时刻表 (eibispace.de) 或打开你自己的 CSV，筛选、选择电台，然后上传它们。电台的广播接收机会按频率和时间列出它们，并在其世界地图上显示（EiBi 知道发射台坐标时用该坐标，否则用其国家内的一个地点）；Dock 将列表以 LZ4 压缩形式保存在 disk0 上 (swlist.db)。你的列表和选择会保存在本电脑上。"
+
+#: SwListView
+msgid "Download latest (EiBi)"
+msgstr "下载最新版 (EiBi)"
+
+#: SwListView
+msgid "Open a CSV…"
+msgstr "打开 CSV…"
+
+#: SwListView
+msgid "Save picked as CSV…"
+msgstr "将所选另存为 CSV…"
+
+#: SwListView
+msgid "Save a template…"
+msgstr "保存模板…"
+
+#: SwListView
+msgid "station or kHz"
+msgstr "电台或 kHz"
+
+#: SwListView
+msgid "Band"
+msgstr "波段"
+
+#: SwListView
+msgid "from"
+msgstr "从"
+
+#: SwListView
+msgid "Picked only"
+msgstr "仅所选"
+
+#: SwListView
+msgid "With a country only"
+msgstr "仅有国家的"
+
+#: SwListView
+msgid "Only stations whose transmitter country is known (the radio app's map shows them)"
+msgstr "仅发射台国家已知的电台（电台应用的地图会显示它们）"
+
+#: SwListView
+msgid "With coordinates only"
+msgstr "仅有坐标的"
+
+#: SwListView
+msgid "Only stations whose transmitter coordinates are known (EiBi's site list, or lat / lon in your CSV). The others are placed inside their country, a little apart (~)"
+msgstr "仅发射台坐标已知的电台（EiBi 的站点列表，或你的 CSV 中的 lat / lon）。其他电台会被放置在其国家内，彼此略微分开 (~)"
+
+#: SwListView
+msgid "Clear filter"
+msgstr "清除筛选"
+
+#: SwListView
+msgid "Select shown"
+msgstr "选择已显示的"
+
+#: SwListView
+msgid "Unselect shown"
+msgstr "取消选择已显示的"
+
+#: SwListView
+msgid "Select none"
+msgstr "全不选"
+
+#: SwListView
+msgid "Days"
+msgstr "星期"
+
+#: SwListView UserInfoView
+msgid "Station"
+msgstr "电台"
+
+#: SwListView
+msgid "Place (~ approx.)"
+msgstr "地点 (~ 大致)"
+
+#: SwListView
+msgid "Upload picked to the radio"
+msgstr "将所选上传到电台"
+
+#: SwListView
+msgid "Use the built-in list"
+msgstr "使用内置列表"
+
+#: SwListView
+msgid "CSV columns: {0}"
+msgstr "CSV 列：{0}"
+
+#: TleView About Tle
+msgid "Satellites"
+msgstr "卫星"
+
+#: TleView
+msgid "Download a public TLE catalogue (or open a local .tle / .txt), pick satellites, and upload one file to disk0. Sat Track scans disk0 for *.tle / *.txt (Dock: sats.tle with up to 160 satellites, plus satinfo.db with their uplink / downlink / mode / beacon frequencies from SatNOGS). Popular FM birds used by Sat Track are pre-selected when you fetch."
+msgstr "下载公开的 TLE 目录（或打开本地 .tle / .txt），选择卫星，并将一个文件上传到 disk0。Sat Track 扫描 disk0 中的 *.tle / *.txt（Dock：sats.tle 最多包含 160 颗卫星，外加 satinfo.db，其中包含来自 SatNOGS 的上行 / 下行 / 模式 / 信标频率）。获取时，Sat Track 使用的热门 FM 卫星会被预先选中。"
+
+#: TleView
+msgid "Fetch catalogue"
+msgstr "获取目录"
+
+#: TleView
+msgid "Open .tle…"
+msgstr "打开 .tle…"
+
+#: TleView
+msgid "With frequencies (up / down / mode / beacon)"
+msgstr "带频率（上行 / 下行 / 模式 / 信标）"
+
+#: TleView
+msgid "Choose the satellites"
+msgstr "选择卫星"
+
+#: TleView
+msgid "Tick the satellites you want on the radio. The upload replaces the radio's list by the ticked ones; they are remembered for next time."
+msgstr "勾选你想放到电台上的卫星。上传会用已勾选的卫星替换电台的列表；下次会记住这些选择。"
+
+#: TleView
+msgid "Search name, number, mode or frequency"
+msgstr "搜索名称、编号、模式或频率"
+
+#: TleView
+msgid "Only the ticked ones"
+msgstr "仅显示已勾选的"
+
+#: TleView
+msgid "Popular FM"
+msgstr "热门 FM"
+
+#: TleView
+msgid "Tick all shown"
+msgstr "勾选所有已显示的"
+
+#: TleView
+msgid "Untick all"
+msgstr "取消全部勾选"
+
+#: TleView
+msgid "Your own list: 25544, SO-50, 43017 …"
+msgstr "你自己的列表：25544, SO-50, 43017 …"
+
+#: TleView
+msgid "Tick this list"
+msgstr "勾选此列表"
+
+#: TleView
+msgid "NORAD"
+msgstr "NORAD"
+
+#: TleView
+msgid "Radio channels (SatNOGS)"
+msgstr "电台信道 (SatNOGS)"
+
+#: TleView
+msgid "disk0 file name"
+msgstr "disk0 文件名"
+
+#: TleView
+msgid "Upload to disk0"
+msgstr "上传到 disk0"
+
+#: TleView
+msgid "Save .tle…"
+msgstr "保存 .tle…"
+
+#: UserInfoView
+msgid "Locator (grid square)"
+msgstr "定位符（网格）"
+
+#: UserInfoView
+msgid "My exact position (saved in the radio with the rest: HamClock uses it when the GPS has no fix; Get: the locator from it)"
+msgstr "我的确切位置（与其余信息一起保存在电台中：GPS 无定位时 HamClock 使用它；「获取」：由此得出定位网格）"
+
+#: UserInfoView
+msgid "Latitude 37.55"
+msgstr "纬度 37.55"
+
+#: UserInfoView
+msgid "Longitude 126.98"
+msgstr "经度 126.98"
+
+#: UserInfoView
+msgid "Get"
+msgstr "获取"
+
+#: UserInfoView
+msgid "CQ zone"
+msgstr "CQ 分区"
+
+#: UserInfoView
+msgid "ITU zone"
+msgstr "ITU 分区"
+
+#: UserInfoView
+msgid "Operator"
+msgstr "操作员"
+
+#: UserInfoView
+msgid "Your name"
+msgstr "名称"
+
+#: UserInfoView
+msgid "City / QTH"
+msgstr "城市 / QTH"
+
+#: UserInfoView
+msgid "Licence class"
+msgstr "执照等级"
+
+#: UserInfoView
+msgid "E-mail"
+msgstr "电子邮箱"
+
+#: UserInfoView
+msgid "Also set the callsign and locator used by FT8 / FT4 (recommended)"
+msgstr "同时设置 FT8 / FT4 使用的呼号和定位网格（推荐）"
+
+#: UserInfoView
+msgid "Save in the radio"
+msgstr "保存在电台中"
+
+#: UserInfoView
+msgid "The radio's own clock and position (every app uses them, also without GPS)"
+msgstr "电台自身的时钟和位置（每个应用都使用它们，即使没有 GPS）"
+
+#: UserInfoView
+msgid "Set radio position now"
+msgstr "立即设置电台位置"
+
+#: UserInfoView
+msgid "Sends the latitude / longitude above (or the locator's centre) to the radio at once, without a restart. A GPS fix replaces it while the GPS has one."
+msgstr "立即将上方的纬度 / 经度（或定位网格的中心）发送到电台，无需重启。GPS 有定位时，GPS 定位会取代它。"
+
+#: UserInfoView
+msgid "Your information is kept in a spare sector of the radio's flash memory that the original firmware never uses. New versions of this program and of the firmware can add more fields later; fields it does not know yet are kept when you save. The radio restarts after saving."
+msgstr "你的信息保存在电台闪存的一个备用扇区中，原厂固件从不使用该扇区。本程序和固件的新版本以后可以添加更多字段；保存时，它尚不认识的字段会被保留。保存后电台会重启。"
+
+#: VoiceView
+msgid "Languages in the radio"
+msgstr "电台中的语言"
+
+#: VoiceView
+msgid "Install a voice pack"
+msgstr "安装语音包"
+
+#: VoiceView
+msgid "Included packs"
+msgstr "内置语音包"
+
+#: VoiceView
+msgid "Pick a language that comes with the program (natural voices)"
+msgstr "选择一个随程序提供的语言（自然语音）"
+
+#: VoiceView
+msgid "Open a voice pack (.cvp)…"
+msgstr "打开语音包 (.cvp)…"
+
+#: VoiceView Channels FmStations FreqDb
+msgid "Replace"
+msgstr "替换"
+
+#: VoiceView
+msgid "Install (backs up first)"
+msgstr "安装（先备份）"
+
+#: VoiceView
+msgid "Before every install the whole voice area (both languages, their names and whether each is the factory voice) is saved as a new backup - also when an older backup exists. The included packs (Japanese, Spanish, French, ... - natural neural voices) fit next to the factory English. Other packs are made below or with sdk/tools/mkvoice.py (docs/VOICE_PACK.md); sample packs are in CECDockerApp/languagepack."
+msgstr "每次安装前，整个语音区域（两种语言、它们的名称以及每种是否为出厂语音）都会保存为一份新备份 — 即使已有较旧的备份也是如此。内置语音包（日语、西班牙语、法语、... — 自然神经语音）可与出厂英语并存。其他语音包在下方制作，或用 sdk/tools/mkvoice.py 制作（docs/VOICE_PACK.md）；示例语音包在 CECDockerApp/languagepack 中。"
+
+#: VoiceView
+msgid "Make a voice pack (free voices)"
+msgstr "制作语音包（免费语音）"
+
+#: VoiceView
+msgid "Pick a speech engine and a language: the 60 prompts are filled in (number words, menu names - edit any of them). Windows voices work offline; Google TTS is a free online voice without an account (natural, one voice per language) - both built in, nothing else to install. The sound is converted for the radio (7937 Hz, its ADPCM) and saved as a .cvp, ready for Install above. Both languages share about 447 KB in the radio: a pack that does not fit next to the other language is not made - shorten the texts or raise Speed."
+msgstr "选择一个语音引擎和一种语言：60 条提示会被填入（数字词、菜单名称 — 可编辑其中任何一条）。Windows 语音可离线工作；Google TTS 是无需账户的免费在线语音（自然，每种语言一种语音）— 两者均已内置，无需再安装其他东西。声音会为电台转换（7937 Hz，其 ADPCM）并保存为 .cvp，可用于上方的安装。两种语言在电台中共用约 447 KB：无法与另一种语言并存的语音包不会被制作 — 请缩短文本或提高速度。"
+
+#: VoiceView
+msgid "Engine"
+msgstr "引擎"
+
+#: VoiceView Voice
+msgid "Voice"
+msgstr "语音"
+
+#: VoiceView
+msgid "Refresh voices"
+msgstr "刷新语音"
+
+#: VoiceView
+msgid "Speed"
+msgstr "速度"
+
+#: VoiceView
+msgid "Prompt"
+msgstr "提示"
+
+#: VoiceView
+msgid "Text spoken"
+msgstr "朗读文本"
+
+#: VoiceView
+msgid "Make the voice pack (.cvp)"
+msgstr "制作语音包 (.cvp)"
+
+#: VoiceView
+msgid "Backups"
+msgstr "备份"
+
+#: VoiceView
+msgid "Back up now"
+msgstr "立即备份"
+
+#: VoiceView
+msgid "Add a backup file…"
+msgstr "添加备份文件…"
+
+#: VoiceView
+msgid "Open folder"
+msgstr "打开文件夹"
+
+#: VoiceView
+msgid "Restore the selected backup"
+msgstr "恢复所选备份"
+
+#. {0} = e.Exception.Message, {1} = log
+#: App
+msgid "Unexpected error: {0} (details: {1})"
+msgstr "意外错误：{0}（详细信息：{1}）"
+
+#: TxBandMap
+msgid "AIR - RX only"
+msgstr "AIR - 仅 RX"
+
+#. {0} = name, {1} = ex.Message
+#: FileService
+msgid "{0}: {1}"
+msgstr "{0}：{1}"
+
+#: FileService
+msgid "CEC backup"
+msgstr "CEC 备份"
+
+#: FileService
+msgid "Raw 4 MB image"
+msgstr "原始 4 MB 镜像"
+
+#: FileService
+msgid "CEC app / Dock package"
+msgstr "CEC 应用 / Dock 软件包"
+
+#: FileService
+msgid "Pictures"
+msgstr "图片"
+
+#: FileService
+msgid "PNG picture"
+msgstr "PNG 图片"
+
+#: FileService
+msgid "RT-950 channels"
+msgstr "RT-950 信道"
+
+#: FileService
+msgid "WAV audio"
+msgstr "WAV 音频"
+
+#: FileService
+msgid "WAV / MP3 audio"
+msgstr "WAV / MP3 音频"
+
+#: FileService
+msgid "CEC recording"
+msgstr "CEC 录音"
+
+#: FileService
+msgid "Firmware or Dock release"
+msgstr "固件或 Dock 发布包"
+
+#: FileService Apps
+msgid "SSB patch"
+msgstr "SSB 补丁"
+
+#: FileService
+msgid "WAV / MP3 / CEC recordings"
+msgstr "WAV / MP3 / CEC 录音"
+
+#: FileService
+msgid "TLE / text"
+msgstr "TLE / 文本"
+
+#: FileService
+msgid "Executable"
+msgstr "可执行文件"
+
+#: FileService
+msgid "All files"
+msgstr "所有文件"
+
+#: ScreenCapture
+msgid "  (main screen)"
+msgstr "  （主屏幕）"
+
+#: Session MainView
+msgid "Not connected"
+msgstr "未连接"
+
+#: Session
+msgid "Connected - official firmware (channels only)"
+msgstr "已连接 - 官方固件（仅信道）"
+
+#: Session
+msgid "Connecting"
+msgstr "连接中"
+
+#: Session
+msgid "The cable is reserved for APRS (KISS TNC)"
+msgstr "线缆已被 APRS（KISS TNC）占用"
+
+#: Session
+msgid ""
+"The radio's APRS setting \"TNC Type\" is KISS(UART). With it the CEC Dock does not answer the Manager on the cable, so the radio looks like one with the official firmware.\n"
+"\n"
+"Set TNC Type to OFF now? The radio restarts; all other settings stay as they are."
+msgstr ""
+"电台的 APRS 设置 \"TNC Type\" 为 KISS(UART)。在此设置下，CEC Dock 不会通过线缆响应 Manager，因此电台看起来像是运行官方固件。\n"
+"\n"
+"现在将 TNC Type 设为 OFF 吗？电台将重启；其他所有设置保持不变。"
+
+#: Session
+msgid "Set it to OFF"
+msgstr "设为 OFF"
+
+#: Session
+msgid "Setting TNC Type to OFF"
+msgstr "正在将 TNC Type 设为 OFF"
+
+#: Session
+msgid "Reconnecting to the radio"
+msgstr "正在重新连接电台"
+
+#: Session
+msgid "the radio did not answer after the restart"
+msgstr "重启后电台未响应"
+
+#: Session
+msgid "the radio is not ready yet"
+msgstr "电台尚未就绪"
+
+#. {0} = e
+#: Session
+msgid ", clock set (was {0:+0.0;-0.0} s)"
+msgstr "，时钟已设置（偏差 {0:+0.0;-0.0} s）"
+
+#: Session
+msgid ", clock set"
+msgstr "，时钟已设置"
+
+#: Session
+msgid ", clock not set: "
+msgstr "，时钟未设置： "
+
+#. {0} = r.FirmwareText, {1} = clock
+#: Session
+msgid "Connected: {0}{1}"
+msgstr "已连接：{0}{1}"
+
+#: Session
+msgid "Connected, but the radio did not answer the CEC extension - official firmware? Only channel programming is available."
+msgstr "已连接，但电台未响应 CEC 扩展——是官方固件吗？仅可编程信道。"
+
+#: Session
+msgid "The radio restarted: its clock was set again from this PC."
+msgstr "电台已重启：其时钟已再次由本电脑设置。"
+
+#: Session
+msgid "The connection to the radio was lost (cable unplugged?)."
+msgstr "与电台的连接已断开（线缆拔出了？）。"
+
+#: Session
+msgid "Connected. The Manager is reading what is on the radio; the pages fill in when it is done."
+msgstr "已连接。Manager 正在读取电台上的内容；完成后各页面将填充。"
+
+#: Session Prefs
+msgid "Another operation is still running."
+msgstr "另一个操作仍在运行。"
+
+#. {0} = title
+#: Session
+msgid "{0}: cancelled"
+msgstr "{0}：已取消"
+
+#. {0} = title, {1} = ex.Message
+#: Session
+msgid "{0} failed: {1}"
+msgstr "{0} 失败：{1}"
+
+#. {0} = FormatSpan((p.Total - p.Done) / _ema)
+#: Session
+msgid "  about {0} left"
+msgstr "  约还剩 {0}"
+
+#. {0} = Math.Max(1, (int)sec)
+#: Session
+msgid "{0} s"
+msgstr "{0} s"
+
+#. {0} = (int)(sec / 60), {1} = (int)(sec % 60)
+#: Session
+msgid "{0} min {1} s"
+msgstr "{0} 分钟 {1} 秒"
+
+#. {0} = (Default ? "★ " : ""), {1} = Name
+#: SoundDevices
+msgid "{0}{1}  —  what it plays"
+msgstr "{0}{1}  —  它播放的内容"
+
+#. {0} = (Default ? "★ " : ""), {1} = Name
+#: SoundDevices
+msgid "{0}{1}  —  input"
+msgstr "{0}{1}  —  输入"
+
+#: SoundDevices
+msgid "PC Audio capture"
+msgstr "PC Audio 采集"
+
+#: SoundDevices
+msgid "PC Audio render"
+msgstr "PC Audio 渲染"
+
+#: SwpcService
+msgid "No forecast yet."
+msgstr "尚无预报。"
+
+#. {0} = i.Built, {1} = i.Grid, {2} = i.Days, {3} = i.Day0
+#: SwpcService
+msgid "Forecast built {0:yyyy-MM-dd HH:mm} UTC for {1}, {2} days from {3:MMM dd}."
+msgstr "预报于 {0:yyyy-MM-dd HH:mm} UTC 为 {1} 生成，自 {3:MMM dd} 起 {2} 天。"
+
+#: SwpcService
+msgid "Set your locator in User information to build the SWPC forecast."
+msgstr "在用户信息中设置你的网格定位以生成 SWPC 预报。"
+
+#: SwpcService
+msgid "The SWPC outlook could not be read."
+msgstr "无法读取 SWPC 展望。"
+
+#: SwpcService
+msgid "SWPC outlook: no internet ("
+msgstr "SWPC 展望：无网络（"
+
+#: About
+msgid "About & help"
+msgstr "关于与帮助"
+
+#: About
+msgid "RT950 Manager"
+msgstr "RT950 Manager"
+
+#. {0} = Channel.Count, {1} = Channel.Zones, {2} = Channel.ZoneSize, {3} = ZoneNames.Len
+#: About
+msgid "{0} ({1} zones of {2}); names of 12 characters, zone names of {3}"
+msgstr "{0}（{1} 个分区，每个 {2} 个）；名称 12 个字符，分区名称 {3} 个字符"
+
+#: About
+msgid "disk0 (all files together)"
+msgstr "disk0（所有文件合计）"
+
+#. {0} = TempFs.Size / 1024, {1} = TempFs.MainSectors * 4
+#: About
+msgid "{0} KB; {1} KB with a Dock before version 9"
+msgstr "{0} KB；Dock 9 之前的版本为 {1} KB"
+
+#: About Backup
+msgid "Apps and skins"
+msgstr "应用与皮肤"
+
+#: About
+msgid "1052 KB together"
+msgstr "合计 1052 KB"
+
+#. {0} = Cec.Core.Sat.Tle.MaxSatsDock
+#: About
+msgid "{0} (with their frequencies)"
+msgstr "{0}（含其频率）"
+
+#: About
+msgid "Airports"
+msgstr "机场"
+
+#: About
+msgid "65535, in practice what fits in 330 KB of disk0 (compressed)"
+msgstr "65535，实际上以 disk0 的 330 KB（压缩后）能容纳的为准"
+
+#. {0} = FmList.MaxStations, {1} = FmPrograms.MaxPrograms
+#: About
+msgid "{0}, and {1} programmes"
+msgstr "{0}，以及 {1} 个节目"
+
+#. {0} = FreqDb.MaxRec, {1} = FreqDb.MaxCat
+#: About
+msgid "{0} frequencies in {1} categories"
+msgstr "{0} 个频率，分为 {1} 个类别"
+
+#: About SwList
+msgid "Shortwave station list"
+msgstr "短波电台列表"
+
+#: About
+msgid "128 KB"
+msgstr "128 KB"
+
+#: About
+msgid "Waypoints"
+msgstr "航点"
+
+#: About
+msgid "FT8 / FT4 log"
+msgstr "FT8 / FT4 日志"
+
+#. {0} = 0xF000 / 32
+#. {0} = list.Count
+#: About Qso
+msgid "{0} contacts"
+msgstr "{0} 条通联记录"
+
+#. {0} = CwMessages.MaxText
+#: About
+msgid "{0} characters each"
+msgstr "每条 {0} 个字符"
+
+#: About
+msgid ""
+"CONNECTING\n"
+"Plug the programming cable into the radio and the PC, choose its serial port and press Connect. Bluetooth works too: pair the radio, choose its serial (SPP) port. The cable speed is 115200 unless you changed it in the radio settings; this program switches the radio to 115200 by itself when it has to program.\n"
+"\n"
+msgstr ""
+"连接\n"
+"将编程线插入电台和电脑，选择其串口并按连接。蓝牙也可以：配对电台，选择其串口（SPP）。线缆速度为 115200，除非你在电台设置中更改过；本程序在需要编程时会自动将电台切换到 115200。\n"
+"\n"
+
+#: About
+msgid ""
+"BACKUP FIRST\n"
+"Backup & Restore reads the radio's 4 MB flash (quick: about 2 minutes, whole chip: about 7 minutes) into one .cecbak file. Keep a copy before you write channels, apps or pictures. A restore never touches the factory calibration (TX power, squelch, battery) - no program can lose it by accident.\n"
+"\n"
+msgstr ""
+"先备份\n"
+"备份与恢复将电台的 4 MB 闪存读取（快速：约 2 分钟，整个芯片：约 7 分钟）到一个 .cecbak 文件中。在写入信道、应用或图片之前保留一份副本。恢复绝不会触及出厂校准（TX 功率、静噪、电池）- 任何程序都不会意外丢失它。\n"
+"\n"
+
+#: About
+msgid ""
+"OTHER PROGRAMS\n"
+"For WSJT-X, flrig or logging software use 8 data bits, handshake none, PTT method CAT. hamlib accepts at most 38400 baud - set that in Radio settings first. Close this program (or disconnect) while another program uses the port.\n"
+"\n"
+msgstr ""
+"其他程序\n"
+"对于 WSJT-X、flrig 或日志软件，使用 8 个数据位、无握手、PTT 方法 CAT。hamlib 最多接受 38400 波特 - 先在电台设置中设置该值。其他程序使用该端口时，关闭本程序（或断开连接）。\n"
+"\n"
+
+#: About
+msgid ""
+"OFFICIAL FIRMWARE\n"
+"With the original firmware only the memory channels can be read and written. Everything else needs the CECRT950ProNew firmware."
+msgstr "官方固件\n使用原厂固件时，仅可读取和写入存储信道。其他一切都需要 CECRT950ProNew 固件。"
+
+#: Airband
+msgid "Airband"
+msgstr "航空波段"
+
+#: Airband
+msgid "World airports and their frequencies for the Airband Receiver app"
+msgstr "世界机场及其频率，供 Airband Receiver 应用使用"
+
+#: Airband
+msgid "No detail map (the built-in world map only)"
+msgstr "无详细地图（仅内置世界地图）"
+
+#: Airband
+msgid "Detail map 1:50m (Natural Earth)"
+msgstr "详细地图 1:50m（Natural Earth）"
+
+#: Airband
+msgid "Detail map 1:10m (Natural Earth, finest)"
+msgstr "详细地图 1:10m（Natural Earth，最精细）"
+
+#: Airband
+msgid "No airport data yet: press Download."
+msgstr "尚无机场数据：按下载。"
+
+#: Airband
+msgid "Read disk0 to see the Airband files on the radio."
+msgstr "读取 disk0 以查看电台上的航空波段文件。"
+
+#: Airband
+msgid "Reading the airport data"
+msgstr "正在读取机场数据"
+
+#. {0} = when, {1} = all.Count, {2} = _all.Count, {3} = _all.Sum(a => a.Freqs.Count)
+#: Airband
+msgid "OurAirports, downloaded {0:yyyy-MM-dd HH:mm}: {1:N0} airports, {2:N0} of them with airband frequencies ({3:N0} frequencies, 118-137 / 225-400 MHz)."
+msgstr "OurAirports，下载于 {0:yyyy-MM-dd HH:mm}：{1:N0} 个机场，其中 {2:N0} 个有航空波段频率（{3:N0} 个频率，118-137 / 225-400 MHz）。"
+
+#: Airband
+msgid "No own airports yet."
+msgstr "还没有自己的机场。"
+
+#. {0} = _mine.Count
+#: Airband
+msgid "{0} own airports: they replace those of the download and stay when you download again."
+msgstr "{0} 个自己的机场：它们会替换下载数据中的相应机场，再次下载时也会保留。"
+
+#: Airband
+msgid "Small"
+msgstr "小型"
+
+#: Airband
+msgid "Type the code of the airport (ICAO, for example EGGD)."
+msgstr "输入机场代码（ICAO，例如 EGGD）。"
+
+#. {0} = id
+#: Airband
+msgid "{0} is not in the download: fill in the name, the position and the frequencies."
+msgstr "下载数据中没有 {0}：请填写名称、位置和频率。"
+
+#: Airband
+msgid "The code and the position (latitude, longitude in degrees) are needed."
+msgstr "需要代码和位置（纬度、经度，单位为度）。"
+
+#: Airband
+msgid "Not a frequency line (example: TWR 118.300 Tower; 118-137 or 225-400 MHz). Line "
+msgstr "不是频率行（示例：TWR 118.300 Tower；118-137 或 225-400 MHz）。行 "
+
+#: Airband
+msgid "Enter at least one frequency."
+msgstr "请至少输入一个频率。"
+
+#. {0} = id
+#: Airband
+msgid "{0} saved. Upload to bring it to the radio."
+msgstr "{0} 已保存。上传后即可在电台上使用。"
+
+#. {0} = id
+#: Airband
+msgid "Drop your version of {0} and use the one of OurAirports again?"
+msgstr "放弃你的 {0} 版本，重新使用 OurAirports 的版本吗？"
+
+#. {0} = id
+#: Airband
+msgid "Delete your airport {0}?"
+msgstr "删除你的机场 {0} 吗？"
+
+#: Airband
+msgid "Saving failed: "
+msgstr "保存失败："
+
+#: Airband
+msgid "Import airports (CSV)"
+msgstr "导入机场（CSV）"
+
+#. {0} = l.Count
+#: Airband
+msgid "{0} airports imported"
+msgstr "已导入 {0} 个机场"
+
+#. {0} = bad.Count
+#: Airband
+msgid "{0} lines left out:"
+msgstr "已略过 {0} 行："
+
+#: Airband
+msgid "No airports selected."
+msgstr "未选择机场。"
+
+#: Airband
+msgid "Export airports (CSV)"
+msgstr "导出机场（CSV）"
+
+#. {0} = l.Count, {1} = n
+#: Airband
+msgid "{0} airports saved as {1}"
+msgstr "{0} 个机场已保存为 {1}"
+
+#: Airband
+msgid "Downloading the world's airports (OurAirports)"
+msgstr "正在下载世界机场（OurAirports）"
+
+#: Airband
+msgid "Reading ..."
+msgstr "读取中 ..."
+
+#: Airband
+msgid "Airport data downloaded"
+msgstr "机场数据已下载"
+
+#: Airband
+msgid "No airport passes these filters."
+msgstr "没有机场通过这些筛选条件。"
+
+#. {0} = free / 1024
+#: Airband
+msgid "  ·  disk0 has {0} KB for it: too big, narrow the filters"
+msgstr "  ·  disk0 有 {0} KB 可用：太大，请缩小筛选范围"
+
+#. {0} = free / 1024
+#: Airband
+msgid "  ·  disk0: {0} KB available"
+msgstr "  ·  disk0：{0} KB 可用"
+
+#. {0} = _sel.Count, {1} = large, {2} = med, {3} = sm, {4} = nf, {5} = stored / 1024 + 1, {6} = fit
+#: Airband
+msgid "{0:N0} airports ({1} large, {2} medium, {3} small), {4:N0} frequencies  ·  airports.db {5} KB on disk0 (compressed){6}"
+msgstr "{0:N0} 个机场（{1} 个大型，{2} 个中型，{3} 个小型），{4:N0} 个频率  ·  airports.db 在 disk0 上 {5} KB（已压缩）{6}"
+
+#: Airband
+msgid "  ·  more than disk0 can hold"
+msgstr "  ·  超过 disk0 可容纳的大小"
+
+#: Airband
+msgid "The app draws its built-in world map (1:110m)."
+msgstr "该应用绘制其内置世界地图（1:110m）。"
+
+#. {0} = b.Lat0, {1} = b.Lat1, {2} = b.Lon0, {3} = b.Lon1, {4} = w, {5} = h, {6} = MapBudget
+#: Airband
+msgid "Area {0:0.0}..{1:0.0}° N, {2:0.0}..{3:0.0}° E ({4:0}° x {5:0}°), up to {6} KB."
+msgstr "区域 {0:0.0}..{1:0.0}° N，{2:0.0}..{3:0.0}° E（{4:0}° x {5:0}°），最大 {6} KB。"
+
+#: Airband
+msgid "  A large area: the coasts get simplified to fit; pick fewer countries for a sharper map."
+msgstr "  区域较大：海岸线将被简化以适应；选择较少国家可获得更清晰的地图。"
+
+#. {0} = lv.Name
+#: Airband
+msgid "Building the {0} map ..."
+msgstr "正在构建 {0} 地图 ..."
+
+#: Airband Apps Backup BootImage Maps Qso Recordings SharedData SwList Tle UserInfo
+msgid "Connect to a radio with the CEC firmware first."
+msgstr "先连接一台装有 CEC 固件的电台。"
+
+#: Airband
+msgid "Preparing the map"
+msgstr "正在准备地图"
+
+#: Airband Recordings Tle
+msgid "disk0 full"
+msgstr "disk0 已满"
+
+#. {0} = need / 1024, {1} = free / 1024
+#: Airband
+msgid ""
+"Need {0} KB, disk0 has {1} KB for it.\n"
+"Narrow the filters, pick a smaller map, or free disk0 (Recordings)."
+msgstr ""
+"需要 {0} KB，disk0 有 {1} KB 可用。\n"
+"缩小筛选范围、选择较小的地图，或释放 disk0 空间（录音）。"
+
+#. {0} = _sel.Count, {1} = files[0].Payload.Length / 1024 + 1
+#: Airband
+msgid "{0:N0} airports ({1} KB)"
+msgstr "{0:N0} 个机场（{1} KB）"
+
+#. {0} = AirMap.Levels[MapLevel == 1 ? 1 : 2].Name, {1} = files[1].Payload.Length / 1024 + 1
+#: Airband
+msgid " and the {0} map ({1} KB)"
+msgstr " 和 {0} 地图（{1} KB）"
+
+#. {0} = what, {1} = (old.Count > 0 ? L.T("\nThe Airband files on the radio ar...
+#. {0} = what, {1} = rep
+#: Airband Recordings
+msgid "Write {0} to disk0?{1}\nThe radio restarts afterwards."
+msgstr "将 {0} 写入 disk0？{1}\n电台随后重启。"
+
+#: Airband
+msgid "\nThe Airband files on the radio are replaced."
+msgstr "\n电台上的航空波段文件将被替换。"
+
+#: Airband CwMessages FmStations FreqDb Recordings Repeaters SwList Tle
+msgid "Upload"
+msgstr "上传"
+
+#: Airband
+msgid "Writing the Airband data to disk0"
+msgstr "正在将航空波段数据写入 disk0"
+
+#. {0} = what
+#: Airband
+msgid "Airband data uploaded: {0}"
+msgstr "航空波段数据已上传：{0}"
+
+#: Airband Recordings SharedData Tle
+msgid "Reading disk0"
+msgstr "正在读取 disk0"
+
+#: Airband
+msgid "airports.db: not on the radio (the app uses its 160 built-in airports)"
+msgstr "airports.db：不在电台上（应用使用其 160 个内置机场）"
+
+#. {0} = a.Size / 1024 + 1, {1} = a.Utc
+#: Airband
+msgid "airports.db: {0} KB, {1:yyyy-MM-dd}"
+msgstr "airports.db：{0} KB，{1:yyyy-MM-dd}"
+
+#: Airband
+msgid "airmap.db: none"
+msgstr "airmap.db：无"
+
+#. {0} = m.Size / 1024 + 1
+#: Airband
+msgid "airmap.db: {0} KB"
+msgstr "airmap.db：{0} KB"
+
+#. {0} = l!.FreeBytes / 1024
+#: Airband
+msgid "disk0: {0} KB free"
+msgstr "disk0：{0} KB 空闲"
+
+#: Airband
+msgid "No Airband files on the radio."
+msgstr "电台上无航空波段文件。"
+
+#: Airband
+msgid ""
+"Delete airports.db / airmap.db from disk0?\n"
+"The app goes back to its built-in airports. The radio restarts afterwards."
+msgstr "从 disk0 删除 airports.db / airmap.db？\n应用将恢复使用其内置机场。电台随后重启。"
+
+#: Airband Apps Recordings Tle
+msgid "Deleting"
+msgstr "正在删除"
+
+#: Airband
+msgid "Save airports.db"
+msgstr "保存 airports.db"
+
+#: Airband
+msgid "Save airmap.db"
+msgstr "保存 airmap.db"
+
+#. {0} = n
+#. {0} = pn
+#: Airband BootImage Channels CwMessages FmStations FreqDb Maps Qso Recordings Repeaters SharedData SwList Tle
+msgid "Saved {0}"
+msgstr "已保存 {0}"
+
+#: Apps
+msgid "  ·  NEW"
+msgstr "  ·  新"
+
+#. {0} = (App.RawSize + 1023) / 1024
+#: Apps
+msgid "  ·  packed (unpacks to {0} KB)"
+msgstr "  ·  已打包（解包为 {0} KB）"
+
+#: Apps
+msgid "today"
+msgstr "今天"
+
+#: Apps
+msgid "yesterday"
+msgstr "昨天"
+
+#. {0} = (int)d
+#: Apps
+msgid "{0} days ago"
+msgstr "{0} 天前"
+
+#. {0} = R.App?.Version, {1} = Newer.App.Version
+#: Apps
+msgid "Update: {0} → {1}"
+msgstr "更新：{0} → {1}"
+
+#. {0} = s.Version
+#: Apps
+msgid "What is new in {0}:"
+msgstr "{0} 的新内容："
+
+#: Apps
+msgid "A newer version is on this PC."
+msgstr "此电脑上有更新的版本。"
+
+#: Apps
+msgid "● menu shortcut"
+msgstr "● 菜单快捷方式"
+
+#: Apps
+msgid "● ACTIVE"
+msgstr "● 活跃"
+
+#: Apps
+msgid "● running"
+msgstr "● 运行中"
+
+#: Apps
+msgid "Read the radio to see the installed apps."
+msgstr "读取电台以查看已安装的应用。"
+
+#. {0} = _store.Count
+#: Apps
+msgid "The online App Store: {0} apps shared by hams. Select and Install: the package is downloaded (checked against the store's checksum) and installed. New apps appear here as they are uploaded."
+msgstr "在线应用商店：{0} 个由业余无线电爱好者分享的应用。选择并安装：软件包将被下载（根据商店的校验和检查）并安装。新应用上传后会出现在这里。"
+
+#: Apps
+msgid "Apps on this PC. All A–Z · Category groups by package categories (multi-tag apps appear in each) · Time newest first. Filter and Find narrow the list. Select (Ctrl / Shift, Ctrl+A) and Install, or right-click → Install."
+msgstr "本电脑上的应用。全部 A–Z · 类别按软件包类别分组（多标签应用出现在每个类别中）· 时间最新优先。筛选和查找可缩小列表。选择（Ctrl / Shift，Ctrl+A）并安装，或右键 → 安装。"
+
+#: Apps
+msgid "Loading the App Store …"
+msgstr "正在加载应用商店 …"
+
+#. {0} = i, {1} = n
+#: Apps
+msgid "Loading the App Store … {0} / {1}"
+msgstr "正在加载应用商店 … {0} / {1}"
+
+#. {0} = ex.Message
+#: Apps
+msgid "The App Store could not be reached ({0}). Check the internet connection, then press refresh."
+msgstr "无法连接应用商店（{0}）。检查网络连接，然后按刷新。"
+
+#: Apps
+msgid "All categories"
+msgstr "所有类别"
+
+#: Apps
+msgid "Install, remove and manage apps, skins and audio filters"
+msgstr "安装、删除和管理应用、皮肤和音频滤波器"
+
+#: Apps
+msgid "Installed apps, the main menu and the SSB patch"
+msgstr "已安装的应用、主菜单和 SSB 补丁"
+
+#: Apps
+msgid "Main screen (skin) and the SSB patch"
+msgstr "主屏幕（皮肤）和 SSB 补丁"
+
+#: Apps
+msgid "Checking the main screen and the radio apps failed: "
+msgstr "检查主屏幕和电台应用失败： "
+
+#: Apps
+msgid "Reading the installed apps"
+msgstr "正在读取已安装的应用"
+
+#: Apps
+msgid "Installed apps"
+msgstr "已安装的应用"
+
+#: Apps
+msgid "Main menu"
+msgstr "主菜单"
+
+#: Apps
+msgid "The Manager is getting the installed apps from the radio. Apps it has seen before come from its cache, so later reads are quick."
+msgstr "Manager 正在从电台获取已安装的应用。它以前见过的应用来自其缓存，因此后续读取很快。"
+
+#: Apps
+msgid "Getting the information of the installed apps from the radio ..."
+msgstr "正在从电台获取已安装应用的信息 ..."
+
+#: Apps Main
+msgid "Ready"
+msgstr "就绪"
+
+#: Apps
+msgid "main screen"
+msgstr "主屏幕"
+
+#: Apps
+msgid "radio receiver"
+msgstr "电台接收机"
+
+#: Apps
+msgid "voice recorder"
+msgstr "录音机"
+
+#: Apps
+msgid "SSB patch (SSB and CW modes of the receiver)"
+msgstr "SSB 补丁（接收机的 SSB 和 CW 模式）"
+
+#. {0} = x.App.Name, {1} = x.App.Version
+#: Apps
+msgid "{0} {1} (newer)"
+msgstr "{0} {1}（较新）"
+
+#: Apps
+msgid "This radio runs the Dock firmware: its main screen and broadcast receiver come from the default skin pack (Basic Skin)."
+msgstr "此电台运行 Dock 固件：其主屏幕和广播接收机来自默认皮肤包（Basic Skin）。"
+
+#: Apps
+msgid "This radio runs the compact firmware: its main screen and radio receiver are apps."
+msgstr "此电台运行紧凑型固件：其主屏幕和广播接收机是应用。"
+
+#: Apps
+msgid "The BasicApp adds what the firmware itself does not contain."
+msgstr "BasicApp 增加了固件本身不包含的内容。"
+
+#: Apps
+msgid "default skin pack (main screen + radio)"
+msgstr "默认皮肤包（主屏幕 + 广播）"
+
+#: Apps
+msgid "\nMissing or older on this radio: "
+msgstr "\n此电台上缺失或版本较旧： "
+
+#: Apps
+msgid ".\nInstall now? One button; the radio restarts a few times."
+msgstr "。\n现在安装？一个按钮；电台会重启几次。"
+
+#: Apps Voice
+msgid "Install"
+msgstr "安装"
+
+#: Apps
+msgid "Vector map: could not read ("
+msgstr "矢量地图：无法读取（"
+
+#: Apps
+msgid "Standard fonts (header): "
+msgstr "标准字体（头部）： "
+
+#: Apps
+msgid "Standard fonts: in the radio (header and end checked; the button compares all 28 KB)"
+msgstr "标准字体：在电台中（头部和尾部已检查；按钮比较全部 28 KB）"
+
+#: Apps
+msgid "Standard fonts: the end does not match - damaged, they are written again"
+msgstr "标准字体：尾部不匹配 - 已损坏，将重新写入"
+
+#: Apps
+msgid "Standard fonts: could not read ("
+msgstr "标准字体：无法读取（"
+
+#: Apps
+msgid "Connect a radio with the Dock firmware first."
+msgstr "先连接一台装有 Dock 固件的电台。"
+
+#: Apps
+msgid "Checking the standard fonts"
+msgstr "正在检查标准字体"
+
+#: Apps
+msgid "Standard fonts"
+msgstr "标准字体"
+
+#: Apps
+msgid ""
+"\n"
+"Write the Manager's standard fonts (28 KB at SPI 0x038000) now? The radio restarts."
+msgstr "\n现在写入 Manager 的标准字体（SPI 0x038000 处 28 KB）？电台将重启。"
+
+#: Apps Backup Channels Maps SharedData
+msgid "Write"
+msgstr "写入"
+
+#: Apps
+msgid "Writing the standard fonts"
+msgstr "正在写入标准字体"
+
+#: Apps
+msgid "Standard fonts written."
+msgstr "标准字体已写入。"
+
+#: Apps
+msgid "After writing: "
+msgstr "写入后： "
+
+#: Apps
+msgid "Standard fonts: could not read back ("
+msgstr "标准字体：无法回读（"
+
+#: Apps
+msgid "the SSB patch"
+msgstr "SSB 补丁"
+
+#: Apps
+msgid "the vector map"
+msgstr "矢量地图"
+
+#: Apps
+msgid "the standard fonts"
+msgstr "标准字体"
+
+#: Apps
+msgid "the SWPC forecast"
+msgstr "SWPC 预报"
+
+#: Apps
+msgid " and "
+msgstr " 和 "
+
+#: Apps
+msgid "Writing "
+msgstr "正在写入 "
+
+#: Apps
+msgid " written."
+msgstr " 已写入。"
+
+#: Apps
+msgid "The standard fonts did not verify after writing: "
+msgstr "标准字体写入后未通过验证： "
+
+#. {0} = Updates
+#: Apps
+msgid "Update all ({0})"
+msgstr "全部更新（{0}）"
+
+#. {0} = Catalog.Count
+#: Apps
+msgid "Catalogue refreshed ({0} apps)"
+msgstr "目录已刷新（{0} 个应用）"
+
+#: Apps
+msgid "Add apps (.cap)"
+msgstr "添加应用（.cap）"
+
+#. {0} = f.Name
+#: Apps
+msgid "{0} is not a CEC app."
+msgstr "{0} 不是 CEC 应用。"
+
+#. {0} = n
+#: Apps
+msgid "{0} app(s) added to the catalogue"
+msgstr "{0} 个应用已添加到目录"
+
+#. {0} = i, {1} = n, {2} = (name != "" ? ": " + name : "")
+#: Apps
+msgid "App {0} of {1}{2}"
+msgstr "第 {0} 个应用，共 {1} 个{2}"
+
+#: Apps
+msgid "Reading the apps failed: "
+msgstr "读取应用失败： "
+
+#. {0} = sum.Count, {1} = used, {2} = sum.TotalKb, {3} = sum.FreeKb
+#: Apps
+msgid "{0} installed · {1} KB of {2} KB used · {3} KB free"
+msgstr "已安装 {0} 个 · 已用 {1} KB / {2} KB · 空闲 {3} KB"
+
+#: Apps
+msgid "The main menu"
+msgstr "主菜单"
+
+#: Apps
+msgid "Select one or more apps in the catalogue first."
+msgstr "先在目录中选择一个或多个应用。"
+
+#: Apps
+msgid "Update apps"
+msgstr "更新应用"
+
+#. {0} = sel.Count - 8
+#. {0} = diff.Count - 14
+#: Apps Channels
+msgid "… and {0} more"
+msgstr "… 以及另外 {0} 个"
+
+#: Apps
+msgid "The data of the apps is kept. The radio restarts once when all are installed."
+msgstr "应用的数据会保留。全部安装完成后电台会重新启动一次。"
+
+#: Apps Firmware
+msgid "Update"
+msgstr "更新"
+
+#. {0} = sel[0].App.Name
+#. {0} = d.Title
+#: Apps SharedData Tle
+msgid "Downloading {0}"
+msgstr "正在下载 {0}"
+
+#. {0} = sel.Count
+#: Apps
+msgid "Downloading {0} apps"
+msgstr "正在下载 {0} 个应用"
+
+#. {0} = it.App.Name, {1} = it.App.Version
+#: Apps
+msgid "downloading {0} {1}"
+msgstr "正在下载 {0} {1}"
+
+#: Apps
+msgid "Downloaded from the App Store"
+msgstr "已从应用商店下载"
+
+#. {0} = bad.App.Name, {1} = bad.App.Fits()
+#: Apps
+msgid "{0} cannot be installed: {1}"
+msgstr "{0} 无法安装：{1}"
+
+#. {0} = sel.Count, {1} = string.Join(", ", sel.Take(6).Select(x => x.App.Name)), {2} = (sel.Count > 6 ? ", …" : "")
+#. {0} = sel.Count, {1} = string.Join(", ", sel.Take(6).Select(x => x.Title)), {2} = (sel.Count > 6 ? ", …" : "")
+#: Apps
+msgid "{0} apps ({1}{2})"
+msgstr "{0} 个应用（{1}{2}）"
+
+#: Apps
+msgid "Install app"
+msgstr "安装应用"
+
+#. {0} = what
+#: Apps
+msgid ""
+"Install {0}?\n"
+"An installed version is replaced (its data is kept). The radio restarts once when all are installed."
+msgstr "安装 {0}？\n已安装版本将被替换（其数据保留）。全部安装后电台重启一次。"
+
+#. {0} = sel[0].App.Name
+#: Apps
+msgid "Installing {0}"
+msgstr "正在安装 {0}"
+
+#. {0} = sel.Count
+#: Apps
+msgid "Installing {0} apps"
+msgstr "正在安装 {0} 个应用"
+
+#. {0} = sel.Count
+#: Apps
+msgid "{0} apps installed"
+msgstr "已安装 {0} 个应用"
+
+#: Apps
+msgid "The default app is not part of this copy of the manager."
+msgstr "默认应用不是此 Manager 副本的一部分。"
+
+#: Apps
+msgid "Restore the default"
+msgstr "恢复默认"
+
+#. {0} = def.RoleName.ToLowerInvariant(), {1} = def.Name, {2} = def.Version
+#: Apps
+msgid ""
+"Replace the current {0} app with the default {1} {2}?\n"
+"The radio restarts."
+msgstr "用默认 {1} {2} 替换当前 {0} 应用？\n电台将重启。"
+
+#: Apps Backup Voice
+msgid "Restore"
+msgstr "恢复"
+
+#: Apps
+msgid "Restoring "
+msgstr "正在恢复 "
+
+#: Apps BootImage SwList UserInfo
+msgid "waiting for the radio to restart"
+msgstr "等待电台重启"
+
+#: Apps
+msgid "SSB patch: could not read ("
+msgstr "SSB 补丁：无法读取（"
+
+#: Apps
+msgid "Writing the SSB patch"
+msgstr "正在写入 SSB 补丁"
+
+#: Apps
+msgid "SSB patch written."
+msgstr "SSB 补丁已写入。"
+
+#: Apps
+msgid "Choose the SSB patch (.cecpatch or the raw 15832 byte patch)"
+msgstr "选择 SSB 补丁（.cecpatch 或原始 15832 字节补丁）"
+
+#: Apps
+msgid "This copy of the Manager has no SSB patch file. Use 'Choose SSB patch file…'."
+msgstr "此 Manager 副本没有 SSB 补丁文件。请使用「选择 SSB 补丁文件…」。"
+
+#: Apps
+msgid "Nothing to install: the apps are not in the catalogue (add them with 'Add files…') and the SSB patch is in place."
+msgstr "没有可安装的内容：应用不在目录中（用「添加文件…」添加），且 SSB 补丁已就位。"
+
+#: Apps
+msgid "Install "
+msgstr "安装 "
+
+#: Apps
+msgid ""
+"?\n"
+"An app replaces the app with the same role. The radio restarts after each part."
+msgstr "？\n应用会替换同角色的应用。每个部分完成后电台都会重启。"
+
+#: Apps
+msgid "Installing BasicApp"
+msgstr "正在安装 BasicApp"
+
+#: Apps
+msgid "SSB patch written"
+msgstr "SSB 补丁已写入"
+
+#: Apps
+msgid "Select one or more apps on the radio first."
+msgstr "请先在电台上选择一个或多个应用。"
+
+#. {0} = what
+#: Apps
+msgid "Delete {0} from the radio, including the data of the app(s)?"
+msgstr "从电台删除 {0}，包括应用的数据？"
+
+#: Apps
+msgid "the radio refused (is the app running?)"
+msgstr "电台拒绝了（应用正在运行？）"
+
+#. {0} = what
+#: Apps
+msgid "{0} deleted"
+msgstr "{0} 已删除"
+
+#. {0} = sel.Count - failed.Count, {1} = string.Join(", ", failed)
+#: Apps
+msgid "{0} deleted, refused: {1}"
+msgstr "{0} 个已删除，被拒绝：{1}"
+
+#: Apps
+msgid "Menu shortcut"
+msgstr "菜单快捷方式"
+
+#: Apps
+msgid "Starting"
+msgstr "正在启动"
+
+#. {0} = it.Title
+#: Apps
+msgid "{0} started (skins and audio apps become active)"
+msgstr "{0} 已启动（皮肤和音频应用将生效）"
+
+#: Apps
+msgid "the radio refused"
+msgstr "电台拒绝了"
+
+#: Apps
+msgid "Stopping"
+msgstr "正在停止"
+
+#: Apps
+msgid "Stop sent"
+msgstr "已发送停止指令"
+
+#: Apps
+msgid "Main screen"
+msgstr "主屏幕"
+
+#: Apps
+msgid "Main screen: built-in Classic skin"
+msgstr "主屏幕：内置 Classic 皮肤"
+
+#: Apps PcAudio
+msgid "no answer"
+msgstr "无应答"
+
+#: Apps
+msgid "Audio app"
+msgstr "音频应用"
+
+#: Apps
+msgid "Audio app switched off"
+msgstr "音频应用已关闭"
+
+#: Apps
+msgid "Dock firmware: every package entry is an icon (shown here as the package declares it). Move an entry on the radio: Apps > # > 0."
+msgstr "Dock 固件：每个软件包条目都是一个图标（此处按软件包声明显示）。在电台上移动条目：Apps > # > 0。"
+
+#: Apps
+msgid "No answer."
+msgstr "无应答。"
+
+#: Apps
+msgid "radio menu item"
+msgstr "电台菜单项"
+
+#: Apps
+msgid "Your own arrangement is in the radio."
+msgstr "你自己的排列已在电台中。"
+
+#: Apps
+msgid "Default arrangement (favourites and shortcut apps in the main grid, all items in Advanced)."
+msgstr "默认排列（收藏和快捷方式应用在主网格中，所有项目在 Advanced 中）。"
+
+#: Apps
+msgid "MENU layout read"
+msgstr "MENU 布局已读取"
+
+#: Apps
+msgid "Put at least one tile in the main grid or in Advanced."
+msgstr "请在主网格或 Advanced 中至少放入一个磁贴。"
+
+#: Apps
+msgid "MENU layout"
+msgstr "MENU 布局"
+
+#: Apps
+msgid "MENU layout saved on the radio"
+msgstr "MENU 布局已保存在电台上"
+
+#: Apps
+msgid "MENU layout: default"
+msgstr "MENU 布局：默认"
+
+#: AssistantTools Assistant
+msgid "Assistant"
+msgstr "助手"
+
+#: AssistantTools
+msgid "Yes"
+msgstr "是"
+
+#: Assistant
+msgid "You"
+msgstr "你"
+
+#: Assistant
+msgid "Ask in your own words: it operates the Manager for you"
+msgstr "用你自己的话提问：它会为你操作 Manager"
+
+#: Assistant
+msgid "Thinking…"
+msgstr "思考中…"
+
+#: Assistant
+msgid "Connecting to the radio…"
+msgstr "正在连接电台…"
+
+#: Assistant
+msgid "Checking the radio…"
+msgstr "正在检查电台…"
+
+#: Assistant
+msgid "Reading installed apps…"
+msgstr "正在读取已安装的应用…"
+
+#: Assistant
+msgid "Searching the app catalogue…"
+msgstr "正在搜索应用目录…"
+
+#: Assistant
+msgid "Installing apps…"
+msgstr "正在安装应用…"
+
+#: Assistant
+msgid "Removing apps…"
+msgstr "正在移除应用…"
+
+#: Assistant
+msgid "Looking up transmit regions…"
+msgstr "正在查询发射区域…"
+
+#: Assistant
+msgid "Updating transmit region…"
+msgstr "正在更新发射区域…"
+
+#: Assistant
+msgid "Starting an app…"
+msgstr "正在启动应用…"
+
+#: Assistant
+msgid "Reading settings…"
+msgstr "正在读取设置…"
+
+#: Assistant
+msgid "Changing a setting…"
+msgstr "正在更改设置…"
+
+#: Assistant
+msgid "Tuning the radio…"
+msgstr "正在调谐电台…"
+
+#: Assistant
+msgid "Reading the radio log…"
+msgstr "正在读取电台日志…"
+
+#: Assistant
+msgid "Searching the shared data…"
+msgstr "正在搜索共享数据…"
+
+#: Assistant
+msgid "Writing data to the radio…"
+msgstr "正在将数据写入电台…"
+
+#: Assistant
+msgid "Reading disk0…"
+msgstr "正在读取 disk0…"
+
+#: Assistant
+msgid "Deleting files…"
+msgstr "正在删除文件…"
+
+#: Assistant
+msgid "Reading the channels…"
+msgstr "正在读取信道…"
+
+#: Assistant
+msgid "Writing the channels…"
+msgstr "正在写入信道…"
+
+#: Assistant
+msgid "Reading your station data…"
+msgstr "正在读取你的电台数据…"
+
+#: Assistant
+msgid "Working…"
+msgstr "处理中…"
+
+#: Assistant
+msgid "Set up the AI provider, key and model on the Settings page first."
+msgstr "请先在设置页面配置 AI 提供商、密钥和模型。"
+
+#: Assistant
+msgid "Switching model…"
+msgstr "正在切换模型…"
+
+#: Assistant
+msgid "(stopped)"
+msgstr "（已停止）"
+
+#: Assistant
+msgid "Today's free amount of this AI model is used up."
+msgstr "此 AI 模型今天的免费额度已用完。"
+
+#. {0} = wait
+#: Assistant
+msgid "Try again in {0}."
+msgstr "{0} 后再试。"
+
+#: Assistant
+msgid "Or choose another model on the Settings page: each model has its own amount."
+msgstr "或在设置页面选择另一个模型：每个模型都有各自的额度。"
+
+#: Assistant
+msgid "The AI provider's account has no credit left. Check the billing page of the provider, or use a free Groq key."
+msgstr "AI 提供商账户余额不足。请检查提供商的账单页面，或使用免费的 Groq 密钥。"
+
+#: Assistant
+msgid "The AI provider does not accept the API key. Check it on the Settings page."
+msgstr "AI 提供商不接受该 API 密钥。请在设置页面检查。"
+
+#: Assistant
+msgid "The AI provider is busy or its limit per minute is reached. Wait a minute, then ask again."
+msgstr "AI 提供商繁忙或已达到每分钟限额。请等一分钟再提问。"
+
+#: Assistant
+msgid "No internet connection: the assistant needs it."
+msgstr "无互联网连接：助手需要联网。"
+
+#: Assistant
+msgid "Error: "
+msgstr "错误： "
+
+#: Assistant
+msgid "Set up my new radio step by step"
+msgstr "一步步设置我的新电台"
+
+#: Assistant
+msgid "Find an FM station list with programme guide for my city and put it on the radio"
+msgstr "为我的城市找一份带节目单的 FM 电台列表并放到电台上"
+
+#: Assistant
+msgid "Which of my apps have updates? Install them"
+msgstr "我的应用哪些有更新？安装它们"
+
+#: Assistant
+msgid "Update the satellites"
+msgstr "更新卫星数据"
+
+#: Assistant
+msgid "What can I do with this radio?"
+msgstr "这台电台能做什么？"
+
+#: Assistant
+msgid "Make a backup"
+msgstr "做一次备份"
+
+#: Backup
+msgid "differs from the radio"
+msgstr "与电台不同"
+
+#: Backup
+msgid "same as the radio"
+msgstr "与电台相同"
+
+#: Backup
+msgid "can be restored"
+msgstr "可恢复"
+
+#: Backup
+msgid "Backup & Restore"
+msgstr "备份与恢复"
+
+#: Backup
+msgid "Save and restore the radio's 4 MB flash"
+msgstr "保存和恢复电台的 4 MB 闪存"
+
+#. {0} = bytes / 1024, {1} = Session.FormatSpan(sec)
+#: Backup
+msgid "{0} KB · about {1}  -  channels, settings, apps, user info, start-up picture, APRS, SW list, QSO log, calibration"
+msgstr "{0} KB · 约 {1}  -  信道、设置、应用、用户信息、开机图片、APRS、SW 列表、QSO 日志、校准"
+
+#. {0} = bytes / 1048576, {1} = Session.FormatSpan(sec)
+#: Backup
+msgid "{0} MB · about {1}  -  the whole chip, including the factory fonts and voice data"
+msgstr "{0} MB · 约 {1}  -  整个芯片，包括出厂字体和语音数据"
+
+#: Backup
+msgid "Channels and radio settings"
+msgstr "信道和电台设置"
+
+#: Backup
+msgid "the 990 channels, zone names, VFOs, scan lists, DTMF, APRS"
+msgstr "990 个信道、分区名称、VFO、扫描列表、DTMF、APRS"
+
+#: Backup
+msgid "My information, settings and logs"
+msgstr "我的信息、设置和日志"
+
+#: Backup
+msgid "callsign, position, CEC settings, FT8 log, waypoints, satellites, shortwave list"
+msgstr "呼号、位置、CEC 设置、FT8 日志、航点、卫星、短波列表"
+
+#: Backup
+msgid "Files on disk0"
+msgstr "disk0 上的文件"
+
+#: Backup
+msgid "airband, maps, FM stations, satellites, repeaters, recordings, the files of the apps"
+msgstr "航空波段、地图、FM 电台、卫星、中继台、录音以及应用的文件"
+
+#: Backup
+msgid "the installed apps with their settings"
+msgstr "已安装的应用及其设置"
+
+#: Backup
+msgid "the picture shown at power on"
+msgstr "开机时显示的图片"
+
+#: Backup
+msgid "Not saved yet."
+msgstr "尚未保存。"
+
+#. {0} = f.Info.Modified
+#: Backup
+msgid "Last saved: {0:yyyy-MM-dd HH:mm}"
+msgstr "上次保存：{0:yyyy-MM-dd HH:mm}"
+
+#. {0} = Session.FormatSpan(sec)
+#: Backup
+msgid "saving takes about {0}"
+msgstr "保存大约需要 {0}"
+
+#: Backup
+msgid "Saving my data"
+msgstr "正在保存我的数据"
+
+#: Backup
+msgid "Comparing with the radio"
+msgstr "正在与电台比较"
+
+#: Backup
+msgid "There is no saved data of this radio yet. Press \"Save my data\" first."
+msgstr "还没有这台电台的已保存数据。请先按「保存我的数据」。"
+
+#. {0} = other
+#: Backup
+msgid "The saved data ({0}) comes from another radio. To copy it here, open the file below under \"Restore a backup\" and choose the areas."
+msgstr "已保存的数据（{0}）来自另一台电台。若要复制到这台电台，请在下面的「恢复备份」中打开该文件并选择区域。"
+
+#. {0} = name
+#: Backup
+msgid "The radio has everything of {0} already."
+msgstr "电台已经包含 {0} 的全部内容。"
+
+#. {0} = name
+#: Backup
+msgid "{0} differs from the radio here:"
+msgstr "{0} 与电台的不同之处："
+
+#: Backup
+msgid "These are replaced as a whole by the saved ones: what was added on the radio since then is lost. The radio restarts afterwards."
+msgstr "这些内容会整体替换为已保存的内容：此后在电台上添加的内容会丢失。完成后电台会重新启动。"
+
+#: Backup
+msgid "The saved apps may be older than the ones on the radio now."
+msgstr "已保存的应用可能比电台上现有的旧。"
+
+#: Backup
+msgid "All without the apps"
+msgstr "除应用外的全部内容"
+
+#: Backup
+msgid "Everything"
+msgstr "全部内容"
+
+#: Backup
+msgid "Restoring my data"
+msgstr "正在恢复我的数据"
+
+#: Backup
+msgid "Backing up (quick)"
+msgstr "正在备份（快速）"
+
+#: Backup
+msgid "Backing up the whole flash"
+msgstr "正在备份整个闪存"
+
+#: Backup
+msgid "Save backup"
+msgstr "保存备份"
+
+#. {0} = saved
+#: Backup
+msgid "Backup saved: {0}"
+msgstr "备份已保存：{0}"
+
+#: Backup
+msgid "Delete backup"
+msgstr "删除备份"
+
+#. {0} = f.Name
+#: Backup
+msgid "Delete {0}?"
+msgstr "删除 {0}？"
+
+#. {0} = (string.IsNullOrEmpty(h.Created) ? L.T("raw image") : h.C..., {1} = Cec.Core.Radio.RadioConnection.ShownIdent(h.Ident ?? ""), {2} = img.TotalBytes / 1024, {3} = img.Segments.Count(), {4} = (string.IsNullOrEmpty(h.Note) ? "" : " · " + h.Note)
+#: Backup
+msgid "{0}  ·  {1}  ·  {2} KB in {3} part(s){4}"
+msgstr "{0}  ·  {1}  ·  {2} KB，共 {3} 个部分{4}"
+
+#: Backup
+msgid "raw image"
+msgstr "原始镜像"
+
+#: Backup
+msgid "Connect the radio to check that this backup belongs to it."
+msgstr "连接电台以检查此备份是否属于它。"
+
+#: Backup
+msgid "This backup has no calibration data, so the radio cannot be identified."
+msgstr "此备份没有校准数据，因此无法识别电台。"
+
+#: Backup
+msgid "✓ This backup comes from the connected radio."
+msgstr "✓ 此备份来自已连接的电台。"
+
+#: Backup
+msgid "⚠ This backup comes from a different radio (its calibration is not the same). Channels and settings can still be copied, but check the apps and the settings carefully."
+msgstr "⚠ 此备份来自另一台电台（校准数据不同）。信道和设置仍可复制，但请仔细检查应用和设置。"
+
+#: Backup
+msgid "Open backup"
+msgstr "打开备份"
+
+#: Backup
+msgid "a raw image is at most 4 MB"
+msgstr "原始镜像最大为 4 MB"
+
+#: Backup
+msgid "Export raw 4 MB image"
+msgstr "导出原始 4 MB 镜像"
+
+#. {0} = n
+#: Backup
+msgid "Exported {0} (blank 0xFF where the backup has no data)"
+msgstr "已导出 {0}（备份中无数据处填充 0xFF）"
+
+#: Backup
+msgid "Connect the radio and open a backup first."
+msgstr "请先连接电台并打开一个备份。"
+
+#: Backup
+msgid "The radio already matches this backup."
+msgstr "电台已与此备份一致。"
+
+#. {0} = n
+#: Backup
+msgid "{0} area(s) differ from the backup."
+msgstr "{0} 个区域与备份不同。"
+
+#: Backup
+msgid "Select at least one area to restore."
+msgstr "请至少选择一个要恢复的区域。"
+
+#. {0} = sel.Count - 12
+#: Backup
+msgid "\n  … and {0} more"
+msgstr "\n  … 还有 {0} 个"
+
+#: Backup
+msgid "\n\n⚠ This backup is from a different radio."
+msgstr "\n\n⚠ 此备份来自另一台电台。"
+
+#: Backup
+msgid "Restore from backup"
+msgstr "从备份恢复"
+
+#. {0} = list, {1} = warn
+#: Backup
+msgid ""
+"These areas of the radio will be ERASED and replaced with the backup:\n"
+"\n"
+"{0}{1}\n"
+"\n"
+"The factory calibration is never touched. The radio restarts afterwards."
+msgstr "电台的以下区域将被擦除并替换为备份内容：\n\n{0}{1}\n\n出厂校准永远不会被触碰。之后电台会重启。"
+
+#: Backup
+msgid "Restoring"
+msgstr "正在恢复"
+
+#. {0} = SpiTool.DockAreas.Length, {1} = SpiTool.DockAreaBytes / 1024
+#: Backup
+msgid "Erases only the {0} areas the Dock and this Manager write ({1} KB: apps and skins, standard fonts, vector map, SSB patch, disk0, Dock settings, user information, QSO log, SW list). Never touched: the factory calibration, fonts and voice, the update header, the channels, the radio's settings, APRS and the start-up picture."
+msgstr "仅擦除 Dock 和此 Manager 写入的 {0} 个区域（{1} KB：应用和皮肤、标准字体、矢量地图、SSB 补丁、disk0、Dock 设置、用户信息、QSO 日志、SW 列表）。永不触碰：出厂校准、字体和语音、更新头、信道、电台设置、APRS 和开机图片。"
+
+#: Backup
+msgid "Connect a radio running the SPI tool firmware (CECSpiTool.BTF) first."
+msgstr "请先连接运行 SPI 工具固件（CECSpiTool.BTF）的电台。"
+
+#: Backup
+msgid "CEC basic install: the areas erased, then the standard fonts and the SSB patch written by the radio itself."
+msgstr "CEC 基础安装：擦除这些区域，然后由电台本身写入标准字体和 SSB 补丁。"
+
+#: Backup
+msgid "Erase only: the areas stay empty (the Manager writes the fonts and the SSB patch when the Dock connects)."
+msgstr "仅擦除：这些区域保持为空（Dock 连接时 Manager 会写入字体和 SSB 补丁）。"
+
+#: Backup
+msgid "Initialize the Dock areas"
+msgstr "初始化 Dock 区域"
+
+#: Backup
+msgid ""
+"\n"
+"\n"
+"Both: the repeater shift of the VFOs off (direction none, offset 0).\n"
+"\n"
+"Back up the radio first if you may need anything in these areas. Afterwards write the Dock firmware (+ Basic Skin + CEC Radio)."
+msgstr ""
+"\n"
+"\n"
+"两者都：关闭 VFO 的中继台频差（方向为无，频差为 0）。\n"
+"\n"
+"如果你可能需要这些区域中的任何内容，请先备份电台。之后写入 Dock 固件（+ Basic Skin + CEC Radio）。"
+
+#: Backup
+msgid "CEC basic install"
+msgstr "CEC 基础安装"
+
+#: Backup
+msgid "Initializing the Dock areas"
+msgstr "正在初始化 Dock 区域"
+
+#: Backup
+msgid "Comparing with the factory image"
+msgstr "正在与出厂镜像比较"
+
+#: Backup
+msgid "The fonts and the voice are as the factory wrote them."
+msgstr "字体和语音与出厂时一致。"
+
+#: Backup
+msgid "The fonts are as the factory wrote them."
+msgstr "字体与出厂时一致。"
+
+#. {0} = rep.Fonts.Count * 4
+#: Backup
+msgid "Different from the factory: {0} KB of the fonts and digits"
+msgstr "与出厂不同：字体和数字 {0} KB"
+
+#. {0} = rep.Voice.Count * 4
+#: Backup
+msgid ", {0} KB of the voice"
+msgstr "，语音 {0} KB"
+
+#: Backup
+msgid "These places are written again from the factory image and read back. Nothing else is touched. Keep the cable connected and the radio on."
+msgstr "这些位置会从出厂镜像重新写入并回读验证。不会改动其他任何内容。请保持线缆连接并保持电台开机。"
+
+#: Backup
+msgid "⚠ This radio has a voice pack of your own: it is replaced by the factory voice. The Voice page can write it again."
+msgstr "⚠ 此电台装有你自己的语音包：它会被出厂语音替换。之后可在「语音」页面重新写入。"
+
+#: Backup
+msgid "Repair the factory data"
+msgstr "修复出厂数据"
+
+#: Backup
+msgid "Repair"
+msgstr "修复"
+
+#. {0} = todo.Count * 4
+#: Backup
+msgid "{0} KB differ from the factory; nothing was written."
+msgstr "{0} KB 与出厂不同；未写入任何内容。"
+
+#: Backup
+msgid "Writing the factory data"
+msgstr "正在写入出厂数据"
+
+#: Backup
+msgid "The repair did not finish. Connect again and repeat it: only what is still different is written."
+msgstr "修复未完成。请重新连接并再次执行：只会写入仍然不同的部分。"
+
+#. {0} = todo.Count * 4
+#: Backup
+msgid "Repaired: {0} KB written and read back."
+msgstr "已修复：{0} KB 已写入并回读验证。"
+
+#. {0} = bad.Count, {1} = bad[0]
+#: Backup
+msgid "{0} places did not read back right (the first: 0x{1:X6}). Repeat the repair; if it stays, the flash chip may be worn."
+msgstr "{0} 处回读不正确（第一处：0x{1:X6}）。请重复修复；如果仍然如此，闪存芯片可能已老化。"
+
+#: Backup
+msgid "Restore the calibration"
+msgstr "恢复校准"
+
+#: Backup
+msgid "Open a quick or complete backup of this radio first (below, \"Restore a backup\"). \"My data\" holds no calibration."
+msgstr "请先打开这台电台的快速或完整备份（在下面的「恢复备份」中）。「我的数据」不包含校准。"
+
+#: Backup
+msgid "The calibration in this backup cannot be used: "
+msgstr "此备份中的校准无法使用："
+
+#: Backup
+msgid "Reading the calibration"
+msgstr "正在读取校准"
+
+#: Backup
+msgid "The radio has this calibration already."
+msgstr "电台已经是此校准。"
+
+#. {0} = LoadedTitle
+#: Backup
+msgid "Write the calibration of {0} to this radio? It sets the TX power, the squelch and the battery gauge, and every radio has its own."
+msgstr "将 {0} 的校准写入这台电台吗？它决定发射功率、静噪和电量显示，每台电台都有自己的校准。"
+
+#: Backup
+msgid "⚠ The radio holds a calibration that looks right but is another one. Most likely this backup is from a DIFFERENT radio. Go on only if you are sure it is of this very radio."
+msgstr "⚠ 电台中有一份看起来正常但不同的校准。此备份很可能来自另一台电台。只有在确定它属于这台电台时才继续。"
+
+#. {0} = FactoryData.CalProblem(now)
+#: Backup
+msgid "The calibration in the radio is damaged ({0})."
+msgstr "电台中的校准已损坏（{0}）。"
+
+#: Backup
+msgid "The one in the radio now is saved to the backup folder first."
+msgstr "电台中现有的校准会先保存到备份文件夹。"
+
+#: Backup
+msgid "Writing the calibration"
+msgstr "正在写入校准"
+
+#: Backup
+msgid "Calibration written and read back."
+msgstr "校准已写入并回读验证。"
+
+#: BootImage
+msgid "The picture shown when the radio is switched on"
+msgstr "电台开机时显示的图片"
+
+#: BootImage
+msgid "No picture chosen"
+msgstr "未选择图片"
+
+#: BootImage
+msgid "Fill (crop the edges)"
+msgstr "填充（裁剪边缘）"
+
+#: BootImage
+msgid "Fit (show everything)"
+msgstr "适应（显示全部）"
+
+#: BootImage
+msgid "Stretch"
+msgstr "拉伸"
+
+#: BootImage
+msgid "Top"
+msgstr "顶部"
+
+#: BootImage
+msgid "Middle"
+msgstr "中间"
+
+#: BootImage
+msgid "Bottom"
+msgstr "底部"
+
+#: BootImage
+msgid "White"
+msgstr "白色"
+
+#: BootImage
+msgid "Yellow"
+msgstr "黄色"
+
+#: BootImage
+msgid "Cyan"
+msgstr "青色"
+
+#: BootImage
+msgid "Green"
+msgstr "绿色"
+
+#: BootImage
+msgid "Orange"
+msgstr "橙色"
+
+#: BootImage
+msgid "240 × 320 pixels"
+msgstr "240 × 320 像素"
+
+#: BootImage
+msgid "Cannot read this picture: "
+msgstr "无法读取此图片： "
+
+#: BootImage
+msgid "Reading the start-up picture"
+msgstr "正在读取开机图片"
+
+#: BootImage
+msgid "The radio has no start-up picture (blank)."
+msgstr "电台没有开机图片（空白）。"
+
+#: BootImage
+msgid "Picture read from the radio"
+msgstr "已从电台读取图片"
+
+#: BootImage
+msgid "This firmware cannot replace the start-up picture. Update the CECRT950ProNew firmware."
+msgstr "此固件无法替换开机图片。请更新 CECRT950ProNew 固件。"
+
+#: BootImage
+msgid "Write start-up picture"
+msgstr "写入开机图片"
+
+#: BootImage
+msgid ""
+"Replace the radio's start-up picture with this one?\n"
+"The radio restarts and shows it at the next power on.\n"
+"\n"
+"Tip: make a backup first (Backup & Restore) - the old picture is part of it."
+msgstr ""
+"用这张图片替换电台的开机图片？\n"
+"电台会重启，并在下次开机时显示它。\n"
+"\n"
+"提示：先做一次备份（备份与恢复）——旧图片包含在备份中。"
+
+#: BootImage
+msgid "Write picture"
+msgstr "写入图片"
+
+#: BootImage
+msgid "Writing the start-up picture"
+msgstr "正在写入开机图片"
+
+#: BootImage
+msgid "Start-up picture written - switch the radio off and on to see it"
+msgstr "开机图片已写入——将电台关机再开机即可看到"
+
+#: BootImage
+msgid "Save picture"
+msgstr "保存图片"
+
+#: BootImage
+msgid "Connect to a radio with the CEC firmware first (or type the text)."
+msgstr "请先连接装有 CEC 固件的电台（或输入文本）。"
+
+#: BootImage
+msgid "No callsign stored in the radio yet - set it on the 'My information' page."
+msgstr "电台中尚未存储呼号——请在「我的信息」页面设置。"
+
+#: BootImage
+msgid "Black screen"
+msgstr "黑屏"
+
+#: Channels
+msgid "Enter the RX frequency first: it makes the channel."
+msgstr "请先输入接收频率：有了它才成为信道。"
+
+#. {0} = No, {1} = what, {2} = ex.Message
+#: Channels
+msgid "Channel {0}: {1}: {2}"
+msgstr "信道 {0}：{1}：{2}"
+
+#: Channels
+msgid "RX frequency"
+msgstr "RX 频率"
+
+#: Channels
+msgid "TX frequency"
+msgstr "TX 频率"
+
+#: Channels
+msgid "busy lock"
+msgstr "忙碌锁定"
+
+#. {0} = z
+#: Channels
+msgid "Zone {0}"
+msgstr "分区 {0}"
+
+#: Channels
+msgid "All zones"
+msgstr "所有分区"
+
+#: Channels
+msgid "No channels loaded - read them from the radio or open a file."
+msgstr "未加载信道——从电台读取或打开文件。"
+
+#: Channels
+msgid "990 channels in 10 zones"
+msgstr "10 个分区共 990 个信道"
+
+#. {0} = _all.Count(r => !r.IsEmpty), {1} = Channel.Count, {2} = (Dirty ? L.T(" - changed, not yet written") : "")
+#: Channels
+msgid "{0} channels in use of {1}{2}"
+msgstr "{1} 个信道中已用 {0} 个{2}"
+
+#: Channels
+msgid " - changed, not yet written"
+msgstr " - 已更改，尚未写入"
+
+#. {0} = _sel.Count
+#: Channels
+msgid "{0} selected"
+msgstr "已选择 {0} 个"
+
+#: Channels Voice
+msgid "Connect to the radio first."
+msgstr "请先连接电台。"
+
+#: Channels
+msgid "The list has changes that are not on the radio and not in a file. Reading replaces them."
+msgstr "列表中有尚未写入电台也未保存到文件的更改。读取会替换它们。"
+
+#: Channels
+msgid "Reading channels"
+msgstr "正在读取信道"
+
+#: Channels
+msgid "Channels read from the radio"
+msgstr "已从电台读取信道"
+
+#: Channels
+msgid "Reading the radio's channels to compare"
+msgstr "正在读取电台的信道以进行比较"
+
+#: Channels
+msgid "The radio has this list already: nothing to write."
+msgstr "电台已有此列表：无需写入。"
+
+#. {0} = diff.Count(d => d.Kind == '+'), {1} = diff.Count(d => d.Kind == '*'), {2} = diff.Count(d => d.Kind == '-')
+#: Channels
+msgid "{0} new, {1} changed, {2} cleared."
+msgstr "新增 {0} 个，更改 {1} 个，清除 {2} 个。"
+
+#: Channels
+msgid "The zone names change."
+msgstr "分区名称会更改。"
+
+#: Channels
+msgid "The radio restarts afterwards. Make a backup first if you are unsure."
+msgstr "完成后电台会重新启动。如果不确定，请先备份。"
+
+#: Channels
+msgid "Write channels"
+msgstr "写入信道"
+
+#: Channels
+msgid "Writing channels"
+msgstr "正在写入信道"
+
+#: Channels Settings
+msgid "Nothing changed"
+msgstr "无更改"
+
+#. {0} = n
+#: Channels
+msgid "{0} blocks written - the radio is restarting"
+msgstr "已写入 {0} 个块——电台正在重启"
+
+#: Channels
+msgid "Open channels"
+msgstr "打开信道"
+
+#: Channels
+msgid "This file is not a channel file (too short)."
+msgstr "此文件不是信道文件（太短）。"
+
+#: Channels
+msgid "Save channels"
+msgstr "保存信道"
+
+#: Channels
+msgid "Export channels as CSV"
+msgstr "将信道导出为 CSV"
+
+#. {0} = n
+#: Channels Qso
+msgid "Exported {0}"
+msgstr "已导出 {0}"
+
+#: Channels
+msgid "Import channels from CSV"
+msgstr "从 CSV 导入信道"
+
+#: Channels
+msgid "No channel could be read from this file."
+msgstr "无法从此文件读取任何信道。"
+
+#. {0} = over
+#: Channels
+msgid ""
+"{0} channels of the list are replaced by the file.\n"
+"To add a CHIRP file without replacing anything, pick a zone first: its free places are used."
+msgstr "文件会替换列表中的 {0} 个信道。\n若要添加 CHIRP 文件而不替换任何内容，请先选择一个分区：将使用其空位。"
+
+#: Channels FreqDb
+msgid "Import"
+msgstr "导入"
+
+#. {0} = n, {1} = bad
+#: Channels
+msgid "{0} channels imported, {1} lines skipped"
+msgstr "已导入 {0} 个信道，跳过 {1} 行"
+
+#. {0} = n
+#: Channels
+msgid "{0} channels imported"
+msgstr "已导入 {0} 个信道"
+
+#. {0} = zone
+#: Channels
+msgid "Zone {0} has no empty channel left."
+msgstr "分区 {0} 没有剩余的空信道。"
+
+#: Channels
+msgid "No empty channel left."
+msgstr "没有空信道了。"
+
+#. {0} = _all[no - 1].Ch.Zone
+#: Channels
+msgid "Zone {0} is full from here to its end: no channel can move down."
+msgstr "分区 {0} 从这里到末尾已满：没有信道可以下移。"
+
+#: Channels
+msgid "Clear channels"
+msgstr "清除信道"
+
+#. {0} = nos.Count
+#: Channels
+msgid "Clear {0} channels?"
+msgstr "清除 {0} 个信道吗？"
+
+#. {0} = n, {1} = ZoneIndex
+#: Channels
+msgid "Clear all {0} channels of zone {1}?"
+msgstr "清除分区 {1} 的全部 {0} 个信道吗？"
+
+#. {0} = n
+#: Channels
+msgid "Clear all {0} channels of all zones?"
+msgstr "清除所有分区的全部 {0} 个信道吗？"
+
+#. {0} = _all[to[0] - 1].Pos
+#: Channels
+msgid "Copied to channel {0}"
+msgstr "已复制到信道 {0}"
+
+#. {0} = to.Count, {1} = want, {2} = zone + 1
+#: Channels
+msgid "{0} of {1} channels moved: zone {2} is full."
+msgstr "已移动 {1} 个信道中的 {0} 个：分区 {2} 已满。"
+
+#. {0} = to.Count, {1} = zone + 1
+#: Channels
+msgid "{0} channels moved to zone {1}"
+msgstr "已将 {0} 个信道移动到分区 {1}"
+
+#: Channels
+msgid "The clipboard holds no channels (copied channels, or lines from a spreadsheet: name, RX, TX, tones …)."
+msgstr "剪贴板中没有信道（复制的信道，或电子表格中的行：名称、接收、发射、亚音 …）。"
+
+#: Channels
+msgid "Paste channels"
+msgstr "粘贴信道"
+
+#. {0} = over, {1} = _all[at - 1].Pos, {2} = ch.Count
+#: Channels
+msgid "{0} channels from {1} on are in use. Replace them, or put the {2} channels into free places of the zone?"
+msgstr "从 {1} 开始有 {0} 个信道已被使用。是替换它们，还是把这 {2} 个信道放到该分区的空位？"
+
+#: Channels
+msgid "Free places"
+msgstr "空位"
+
+#. {0} = to.Count
+#: Channels
+msgid "{0} channels pasted"
+msgstr "已粘贴 {0} 个信道"
+
+#. {0} = ch.Count - to.Count
+#: Channels
+msgid "{0} channels found no place."
+msgstr "{0} 个信道没有位置。"
+
+#: CwMessages
+msgid "Messages the radio sends in CW mode (hold a digit)"
+msgstr "电台在 CW 模式下发送的消息（长按数字键）"
+
+#. {0} = Messages.Count, {1} = CwMessages.CleanName(SetName)
+#: CwMessages
+msgid "{0} messages, file \"{1}.cw\" (kept on this PC)"
+msgstr "{0} 条消息，文件「{1}.cw」（保存在此电脑上）"
+
+#: CwMessages
+msgid "All 10 keys are used."
+msgstr "10 个按键已全部使用。"
+
+#: CwMessages
+msgid "Import CW messages (.cw / .txt)"
+msgstr "导入 CW 消息（.cw / .txt）"
+
+#: CwMessages
+msgid "No messages in that file. One per line: key|title|text"
+msgstr "该文件中没有消息。每行一条：key|title|text"
+
+#. {0} = l.Count
+#: CwMessages
+msgid "{0} messages imported."
+msgstr "已导入 {0} 条消息。"
+
+#: CwMessages
+msgid "Export CW messages"
+msgstr "导出 CW 消息"
+
+#: CwMessages FmStations FreqDb Repeaters Settings
+msgid "Connect to a radio with the Dock firmware first."
+msgstr "请先连接装有 Dock 固件的电台。"
+
+#: CwMessages
+msgid "Reading the CW messages"
+msgstr "正在读取 CW 消息"
+
+#: CwMessages
+msgid "no CW messages on the radio"
+msgstr "电台上没有 CW 消息"
+
+#. {0} = got.Count, {1} = f.Name
+#: CwMessages
+msgid "{0} messages read ({1})"
+msgstr "已读取 {0} 条消息（{1}）"
+
+#: CwMessages FmStations FreqDb
+msgid "Not uploaded: "
+msgstr "未上传： "
+
+#. {0} = Messages.Count, {1} = name
+#: CwMessages
+msgid "Write {0} CW messages to disk0 as {1}? The radio restarts."
+msgstr "将 {0} 条 CW 信息以 {1} 写入 disk0？电台将重启。"
+
+#: CwMessages
+msgid "Uploading the CW messages"
+msgstr "正在上传 CW 信息"
+
+#. {0} = Messages.Count, {1} = name
+#: CwMessages
+msgid "{0} CW messages uploaded ({1})"
+msgstr "已上传 {0} 条 CW 信息（{1}）"
+
+#: Dashboard
+msgid "Radio"
+msgstr "电台"
+
+#: Dashboard
+msgid "Connection and status"
+msgstr "连接与状态"
+
+#: Dashboard
+msgid "Choose the serial port of the programming cable (or the Bluetooth port)."
+msgstr "选择编程线的串口（或蓝牙串口）。"
+
+#: Dashboard
+msgid "Flash memory and app pool"
+msgstr "闪存与应用池"
+
+#. {0} = sum.Count, {1} = used, {2} = sum.TotalKb, {3} = sum.FreeKb
+#: Dashboard
+msgid "{0} installed, {1} KB of {2} KB used - {3} KB free"
+msgstr "已安装 {0} 个，已用 {1} KB / {2} KB - 空闲 {3} KB"
+
+#. {0} = sum.TotalKb, {1} = sum.ReservedKb
+#: Dashboard
+msgid "4 MB flash: {0} KB for apps, {1} KB held back for future features"
+msgstr "4 MB 闪存：{0} KB 用于应用，{1} KB 预留给未来功能"
+
+#. {0} = Detail, {1} = Info.Problem
+#: Firmware
+msgid "{0}  ·  not usable: {1}"
+msgstr "{0}  ·  不可用：{1}"
+
+#: Firmware
+msgid "Update the radio's firmware over the cable"
+msgstr "通过线缆更新电台固件"
+
+#: Firmware
+msgid "Dock release + CEC Radio (first install)"
+msgstr "Dock 发布版 + CEC Radio（首次安装）"
+
+#: Firmware
+msgid "Dock release"
+msgstr "Dock 发布版"
+
+#: Firmware
+msgid " (skin and patch only where missing or older)"
+msgstr " （仅在缺失或版本较旧时处理皮肤和补丁）"
+
+#: Firmware
+msgid "CEC SPI Tool"
+msgstr "CEC SPI Tool"
+
+#: Firmware
+msgid "no radio function: back up, restore and initialize the SPI flash (then write a Dock release)"
+msgstr "无电台功能：备份、恢复和初始化 SPI 闪存（然后写入 Dock 发布版）"
+
+#: Firmware
+msgid "Dock firmware"
+msgstr "Dock 固件"
+
+#: Firmware
+msgid "Compact firmware"
+msgstr "精简固件"
+
+#: Firmware
+msgid "Standard firmware"
+msgstr "标准固件"
+
+#: Firmware
+msgid "then the Basic Skin and the SSB patch of this Manager (only what is missing or older)"
+msgstr "然后是此 Manager 的 Basic Skin 和 SSB 补丁（仅缺失或版本较旧的）"
+
+#: Firmware
+msgid "main screen and radio receiver are apps (install BasicApp afterwards)"
+msgstr "主屏幕和电台接收机都是应用（之后安装 BasicApp）"
+
+#: Firmware
+msgid "everything built in"
+msgstr "全部内置"
+
+#: Firmware
+msgid "Choose a firmware file (.BTF) or a Dock release (.zip)"
+msgstr "选择固件文件（.BTF）或 Dock 发布版（.zip）"
+
+#: Firmware
+msgid "your file"
+msgstr "你的文件"
+
+#: Firmware
+msgid "Choose a firmware first."
+msgstr "请先选择固件。"
+
+#. {0} = c.Info.Problem
+#: Firmware
+msgid "This file cannot be written: {0}"
+msgstr "此文件无法写入：{0}"
+
+#: Firmware
+msgid "Choose the serial port of the programming cable."
+msgstr "选择编程线的串口。"
+
+#: Firmware
+msgid "The radio must show the Update screen (switched on with the side keys PF1 + PF2 held)."
+msgstr "电台必须显示 Update 屏幕（按住侧键 PF1 + PF2 开机）。"
+
+#: Firmware
+msgid "The radio must be on and running its normal firmware."
+msgstr "电台必须开机并运行正常固件。"
+
+#. {0} = c.Name, {1} = c.Info.Size / 1024, {2} = how
+#: Firmware
+msgid ""
+"Write {0} ({1} KB) to the radio?\n"
+"\n"
+"{2}\n"
+"• Keep the cable connected and the battery charged for the next minute; do not switch the radio off.\n"
+"• The bootloader is never touched. If an update is interrupted the radio can always be recovered with the flashing mode.\n"
+"• Channels, settings, apps and the files in the SPI flash are kept.\n"
+"• Afterwards the Manager brings the Basic Skin and the SSB patch up to date (only what is missing or older; the firmware does not carry them).\n"
+"• The Manager connects again by itself afterwards."
+msgstr ""
+"将 {0}（{1} KB）写入电台？\n"
+"\n"
+"{2}\n"
+"• 接下来一分钟请保持线缆连接且电池电量充足；不要关闭电台。\n"
+"• 绝不会触碰 bootloader。如果更新中断，始终可用刷机模式恢复电台。\n"
+"• 信道、设置、应用以及 SPI 闪存中的文件都会保留。\n"
+"• 之后 Manager 会将 Basic Skin 和 SSB 补丁更新到最新（仅缺失或版本较旧的；固件不包含它们）。\n"
+"• 之后 Manager 会自行重新连接。"
+
+#: Firmware
+msgid "Updating the firmware"
+msgstr "正在更新固件"
+
+#: Firmware
+msgid "The firmware was written; the emulated radio restarted."
+msgstr "固件已写入；模拟电台已重启。"
+
+#: Firmware
+msgid "The firmware was written. The radio restarts."
+msgstr "固件已写入。电台将重启。"
+
+#: Firmware
+msgid "The firmware is written. Connect to the radio again from the Radio page when it has restarted."
+msgstr "固件已写入。电台重启后，请从「电台」页面重新连接电台。"
+
+#: FlashMap
+msgid "blank"
+msgstr "空白"
+
+#. {0} = UsedFraction
+#: FlashMap
+msgid "{0:P0} used"
+msgstr "已用 {0:P0}"
+
+#: FlashMap
+msgid "read only"
+msgstr "只读"
+
+#: FlashMap
+msgid "Open a backup or make one to see how full each area is."
+msgstr "打开一个备份或创建一个备份，以查看各区域的占用情况。"
+
+#: FlashMap
+msgid "What lives where in the 4 MB chip"
+msgstr "4 MB 芯片中各区域存放什么"
+
+#. {0} = S.LastImageName
+#: FlashMap
+msgid "Sector usage from: {0}"
+msgstr "扇区占用情况来源：{0}"
+
+#: FlashMap
+msgid "(connect the radio or open a backup to look inside)"
+msgstr "（连接电台或打开备份以查看内部）"
+
+#. {0} = n, {1} = from
+#: FlashMap
+msgid "first {0} bytes from the {1}\n\n"
+msgstr "来自 {1} 的前 {0} 字节\n\n"
+
+#: FmStations
+msgid "Paste the AI's whole answer here."
+msgstr "将 AI 的完整回答粘贴到这里。"
+
+#: FmStations
+msgid "Type the country and city or region first (e.g. London, UK)."
+msgstr "请先输入国家和城市或地区（例如 London, UK）。"
+
+#. {0} = ns, {1} = np
+#: FmStations
+msgid "Found {0} stations and {1} programmes - Apply puts them into FM stations."
+msgstr "找到 {0} 个电台和 {1} 个节目 - 点击「应用」将它们放入 FM 电台。"
+
+#: FmStations
+msgid "the AI's answer"
+msgstr "AI 的回答"
+
+#: FmStations
+msgid "The FM broadcast list the radio apps show and tune"
+msgstr "电台应用显示和调谐的 FM 广播列表"
+
+#. {0} = Stations.Count, {1} = _programs.Count, {2} = _lang, {3} = 8 + 32 * Stations.Count + (_programs.Count > 0 ? 16 + 48 ..., {4} = FmList.FileName, {5} = FmPrograms.FileName
+#: FmStations
+msgid "{0} stations, {1} programmes, language {2}, {3:N0} bytes on the radio (\"{4}\", \"{5}\", kept on this PC)"
+msgstr "{0} 个电台，{1} 个节目，语言 {2}，电台上占用 {3:N0} 字节（「{4}」、「{5}」，保存在此电脑上）"
+
+#: FmStations
+msgid "New station"
+msgstr "新电台"
+
+#: FmStations
+msgid "Clear all FM stations?"
+msgstr "清除全部 FM 电台？"
+
+#: FmStations
+msgid "No stations or programmes found. Lines: mhz,name,info / mhz,days,start,end,title,host,genre (docs/FM_IMPORT_FORMAT.md)"
+msgstr "未找到电台或节目。行格式：mhz,name,info / mhz,days,start,end,title,host,genre（docs/FM_IMPORT_FORMAT.md）"
+
+#. {0} = l.Count, {1} = pl.Count, {2} = from
+#: FmStations
+msgid "{0} stations and {1} programmes from {2}. Replace the current list and guide with them? (Cancel adds them: same frequencies are updated.)"
+msgstr "来自 {2} 的 {0} 个电台和 {1} 个节目。用它们替换当前列表和节目单？（取消则将它们添加进去：相同频率会被更新。）"
+
+#. {0} = l.Count, {1} = pl.Count
+#: FmStations
+msgid "{0} stations and {1} programmes applied. Upload to the radio to use them."
+msgstr "已应用 {0} 个电台和 {1} 个节目。上传到电台即可使用。"
+
+#: FmStations
+msgid "Import an FM file (.csv / .db / .zip)"
+msgstr "导入 FM 文件（.csv / .db / .zip）"
+
+#: FmStations
+msgid "the file"
+msgstr "该文件"
+
+#: FmStations
+msgid "Not ready to share: "
+msgstr "尚未准备好分享： "
+
+#: FmStations
+msgid "Pick a preset country first."
+msgstr "请先选择预设国家。"
+
+#: FmStations
+msgid "No built-in stations for that country."
+msgstr "该国家没有内置电台。"
+
+#. {0} = got.Count, {1} = PresetCountry.Name
+#: FmStations
+msgid "{0} stations in the {1} preset. Replace the current list with them? (Cancel adds them to it.)"
+msgstr "{1} 预设中有 {0} 个电台。用它们替换当前列表？（取消则将它们添加进去。）"
+
+#. {0} = got.Count, {1} = PresetCountry.Name
+#: FmStations
+msgid "{0} FM stations loaded from the {1} preset."
+msgstr "已从 {1} 预设加载 {0} 个 FM 电台。"
+
+#: FmStations
+msgid "Pick a country first."
+msgstr "请先选择国家。"
+
+#. {0} = where
+#: FmStations
+msgid "Downloading FM stations ({0})"
+msgstr "正在下载 FM 电台（{0}）"
+
+#: FmStations
+msgid "No FM stations found on Wikidata for that selection (coverage varies by country)."
+msgstr "在 Wikidata 上未找到该选项的 FM 电台（覆盖范围因国家而异）。"
+
+#: FmStations
+msgid "Wikidata import"
+msgstr "Wikidata 导入"
+
+#. {0} = got.Count
+#: FmStations
+msgid "{0} stations from Wikidata. Replace the current list with them? (Cancel adds them to it.)"
+msgstr "来自 Wikidata 的 {0} 个电台。用它们替换当前列表？（取消则将它们添加进去。）"
+
+#. {0} = got.Count
+#: FmStations
+msgid "{0} FM stations imported from Wikidata."
+msgstr "已从 Wikidata 导入 {0} 个 FM 电台。"
+
+#: FmStations
+msgid "Export the FM stations and programme guide"
+msgstr "导出 FM 电台和节目单"
+
+#: FmStations
+msgid "Reading the FM list"
+msgstr "正在读取 FM 列表"
+
+#: FmStations
+msgid "no FM list on the radio"
+msgstr "电台上没有 FM 列表"
+
+#: FmStations SharedData
+msgid "the radio"
+msgstr "电台"
+
+#. {0} = Stations.Count
+#: FmStations
+msgid "{0} FM stations"
+msgstr "{0} 个 FM 电台"
+
+#. {0} = _programs.Count
+#: FmStations
+msgid " and {0} programmes"
+msgstr " 和 {0} 个节目"
+
+#. {0} = what
+#: FmStations
+msgid "Write {0} to disk0? The radio restarts."
+msgstr "将 {0} 写入 disk0？电台将重启。"
+
+#: FmStations
+msgid "Uploading the FM list"
+msgstr "正在上传 FM 列表"
+
+#: FmStations
+msgid " uploaded"
+msgstr " 已上传"
+
+#: FreqDb
+msgid "Band plan, digital modes, time signals, weather fax - shown on the radio"
+msgstr "波段规划、数字模式、时间信号、气象传真 - 在电台上显示"
+
+#. {0} = Entries.Count, {1} = cats, {2} = size, {3} = FreqDb.FileName
+#: FreqDb
+msgid "{0} entries, {1} categories, {2:N0} bytes on the radio (\"{3}\", kept on this PC)"
+msgstr "{0} 条，{1} 个类别，电台上占用 {2:N0} 字节（「{3}」，保存在此电脑上）"
+
+#: FreqDb
+msgid "Replace the list with the built-in one (band plan, digital modes, time signals, weather fax)?"
+msgstr "用内置列表（波段规划、数字模式、时间信号、气象传真）替换该列表？"
+
+#: FreqDb
+msgid "Import a frequency list (.csv / .fdb)"
+msgstr "导入频率列表（.csv / .fdb）"
+
+#: FreqDb
+msgid "No entries in that file. CSV lines: start_mhz,end_mhz,category,mode"
+msgstr "该文件中没有条目。CSV 行格式：start_mhz,end_mhz,category,mode"
+
+#. {0} = l.Count
+#: FreqDb
+msgid "{0} entries. Replace the current list with them? (Cancel adds them to it.)"
+msgstr "{0} 条。用它们替换当前列表？（取消则将它们添加进去。）"
+
+#. {0} = l.Count
+#: FreqDb
+msgid "{0} entries imported."
+msgstr "已导入 {0} 条。"
+
+#: FreqDb
+msgid "Export the frequency list"
+msgstr "导出频率列表"
+
+#: FreqDb
+msgid "Reading the frequency DB"
+msgstr "正在读取频率数据库"
+
+#: FreqDb
+msgid "no frequency DB on the radio"
+msgstr "电台上没有频率数据库"
+
+#. {0} = got.Count, {1} = f.Name
+#: FreqDb
+msgid "{0} entries read ({1})"
+msgstr "已读取 {0} 条（{1}）"
+
+#. {0} = Entries.Count, {1} = data.Length, {2} = FreqDb.FileName
+#: FreqDb
+msgid "Write {0} entries ({1:N0} bytes) to disk0 as {2}? The radio restarts."
+msgstr "将 {0} 条（{1:N0} 字节）以 {2} 写入 disk0？电台将重启。"
+
+#: FreqDb
+msgid "Uploading the frequency DB"
+msgstr "正在上传频率数据库"
+
+#. {0} = Entries.Count, {1} = FreqDb.FileName
+#: FreqDb
+msgid "{0} entries uploaded ({1})"
+msgstr "已上传 {0} 条（{1}）"
+
+#: HamClock
+msgid "Internet data for the HamClock app on the radio"
+msgstr "电台上 HamClock 应用的互联网数据"
+
+#: HamClock
+msgid "Stopped. Start the relay with the radio on the programming cable."
+msgstr "已停止。在电台连接编程线时启动转发。"
+
+#: HamClock
+msgid "not loaded yet (with the first DX request)"
+msgstr "尚未加载（随首次 DX 请求加载）"
+
+#: HamClock
+msgid "The protocol (text lines with a checksum, the same for the cable and Bluetooth) is in CECDockerApp/apps_all/ham/hamclock/PROTOCOL.md. An ESP32 on the radio's Bluetooth port can be the relay later: HamClock's SETUP > LINK > Relay link = Bluetooth."
+msgstr "协议（带校验和的文本行，线缆和蓝牙相同）位于 CECDockerApp/apps_all/ham/hamclock/PROTOCOL.md。以后，电台蓝牙端口上的 ESP32 可充当转发：HamClock 的 SETUP > LINK > Relay link = Bluetooth。"
+
+#. {0} = n.Sfi, {1} = n.Ssn, {2} = n.A ?? "-", {3} = n.Kp, {4} = n.Xray, {5} = n.Wind, {6} = n.Bz, {7} = n.Geomag, {8} = n.Noise
+#: HamClock
+msgid "SFI {0}   SSN {1}   A {2}   Kp {3:0.0}   X-ray {4}   wind {5} km/s   Bz {6:0.0} nT   {7}   noise {8}"
+msgstr "SFI {0}   SSN {1}   A {2}   Kp {3:0.0}   X 射线 {4}   风速 {5} km/s   Bz {6:0.0} nT   {7}   噪声 {8}"
+
+#: HamClock
+msgid "   (day / night)"
+msgstr "   （白天 / 夜晚）"
+
+#. {0} = n.Dx?.ToString() ?? "-", {1} = n.Pota?.ToString() ?? "-", {2} = n.Contests?.ToString() ?? "-", {3} = n.News?.ToString() ?? "-"
+#: HamClock
+msgid "DX spots {0}   POTA {1}   contests {2}   news {3}"
+msgstr "DX 报告 {0}   POTA {1}   竞赛 {2}   新闻 {3}"
+
+#. {0} = (_relay.Live ? L.T("live") : L.T("waiting")), {1} = _relay.RadioCall, {2} = _relay.RadioGrid, {3} = _relay.Requests, {4} = _relay.LinesIn, {5} = _relay.LinesOut
+#: HamClock
+msgid "{0}   radio {1} {2}   requests {3}   lines in {4} / out {5}"
+msgstr "{0}   电台 {1} {2}   请求 {3}   传入行 {4} / 传出行 {5}"
+
+#: HamClock
+msgid "live"
+msgstr "实时"
+
+#: HamClock
+msgid "waiting"
+msgstr "等待中"
+
+#: HamClock
+msgid "Good"
+msgstr "良好"
+
+#: HamClock
+msgid "Fair"
+msgstr "一般"
+
+#: HamClock
+msgid "Poor"
+msgstr "较差"
+
+#: HamClock
+msgid "Starting HamClock on the radio…"
+msgstr "正在电台上启动 HamClock…"
+
+#: HamClock
+msgid "The app HamClock is not installed on the radio (page Apps: hamclock.cpk)."
+msgstr "电台上未安装 HamClock 应用（「应用」页面：hamclock.cpk）。"
+
+#: HamClock
+msgid "The radio did not start HamClock."
+msgstr "电台未能启动 HamClock。"
+
+#: HamClock
+msgid "Opening the port: HamClock must be running with its link open (V/M on the radio)…"
+msgstr "正在打开端口：HamClock 必须正在运行且其链接已打开（电台上的 V/M）…"
+
+#: HamClock
+msgid "Connect to the radio first (page Radio), or choose its port there."
+msgstr "请先连接电台（「电台」页面），或在那里选择其端口。"
+
+#: HamClock
+msgid "Stopped: HamClock keeps running on the radio with the data it got; the cable is CAT again."
+msgstr "已停止：HamClock 继续在电台上以已获取的数据运行；线缆恢复为 CAT。"
+
+#: HamClock
+msgid "Stopped."
+msgstr "已停止。"
+
+#: HamClock Monitor PcAudio Remote
+msgid "Stopped: "
+msgstr "已停止： "
+
+#: HamClock
+msgid "Relaying: HamClock asks, the Manager fetches and answers."
+msgstr "正在转发：HamClock 发出请求，Manager 获取并回复。"
+
+#: HamClock
+msgid "Waiting for HamClock (HELLO)…"
+msgstr "正在等待 HamClock（HELLO）…"
+
+#: Main
+msgid "Reading the radio"
+msgstr "正在读取电台"
+
+#. {0} = r.FirmwareText, {1} = i + 1, {2} = reads.Count
+#: Main
+msgid "{0}  ·  step {1} of {2}"
+msgstr "{0}  ·  第 {1} 步，共 {2} 步"
+
+#: Maps
+msgid "Maps"
+msgstr "地图"
+
+#: Maps
+msgid "Make your own detailed maps for the apps: pick an area, the detail and the layers"
+msgstr "为应用制作你自己的详细地图：选择区域、细节程度和图层"
+
+#: Maps
+msgid "Coastline 1:50m (smaller)"
+msgstr "海岸线 1:50m（较小）"
+
+#: Maps
+msgid "Coastline 1:10m (finest)"
+msgstr "海岸线 1:10m（最精细）"
+
+#: Maps
+msgid "Drag with the left mouse button on the map to select an area (wheel: zoom, right drag: move)."
+msgstr "在地图上用鼠标左键拖动以选择区域（滚轮：缩放，右键拖动：移动）。"
+
+#: Maps
+msgid "Select an area."
+msgstr "选择一个区域。"
+
+#: Maps
+msgid "Connect and read disk0 to see the maps on the radio."
+msgstr "连接并读取 disk0 以查看电台上的地图。"
+
+#: Maps
+msgid "Natural Earth"
+msgstr "Natural Earth"
+
+#. {0} = UserMap.OsmLimit(c.Layer)
+#: Maps
+msgid "OpenStreetMap, areas up to {0:0.#} sq. degrees"
+msgstr "OpenStreetMap，区域最大 {0:0.#} 平方度"
+
+#: Maps
+msgid "OpenStreetMap"
+msgstr "OpenStreetMap"
+
+#: Maps
+msgid "Natural Earth (area too large for OpenStreetMap)"
+msgstr "Natural Earth（区域对 OpenStreetMap 来说过大）"
+
+#: Maps
+msgid "Area {0:0.0000}..{1:0.0000}° N, {2:0.0000}..{3:0.0000}° E   ({4:0.#} x {5:0.#} km)"
+msgstr "区域 {0:0.0000}..{1:0.0000}° N，{2:0.0000}..{3:0.0000}° E   （{4:0.#} x {5:0.#} km）"
+
+#: Maps
+msgid "Press Preview to get "
+msgstr "按「预览」获取 "
+
+#: Maps
+msgid " and see the size."
+msgstr " 并查看大小。"
+
+#: Maps
+msgid "Working out the size ..."
+msgstr "正在计算大小 ..."
+
+#: Maps
+msgid "Could not build: "
+msgstr "无法构建： "
+
+#: Maps
+msgid "Natural Earth "
+msgstr "Natural Earth "
+
+#: Maps
+msgid "no OpenStreetMap data"
+msgstr "无 OpenStreetMap 数据"
+
+#: Maps
+msgid "Reading the map data ..."
+msgstr "正在读取地图数据 ..."
+
+#. {0} = x.Items
+#: Maps
+msgid "{0:N0} names"
+msgstr "{0:N0} 个名称"
+
+#. {0} = x.Items, {1} = x.Points
+#: Maps
+msgid "{0:N0} lines, {1:N0} pts"
+msgstr "{0:N0} 条线，{1:N0} 个点"
+
+#. {0} = Kb(r.Stored), {1} = Kb(r.Image.Length)
+#: Maps
+msgid "{0} on disk0 (compressed), {1} as read by the apps"
+msgstr "disk0 上 {0}（已压缩），应用读取时 {1}"
+
+#: Maps
+msgid "Connect to the radio to check the space on disk0 (400 KB, 548 KB with Dock 9+; shared with recordings)."
+msgstr "连接电台以检查 disk0 上的空间（400 KB，Dock 9+ 时 548 KB；与录音共用）。"
+
+#. {0} = free / 1024, {1} = file
+#: Maps
+msgid "Too big: disk0 has {0} KB for it ({1}). Pick a smaller area, a lower precision or fewer layers."
+msgstr "太大：disk0 为它提供的空间为 {0} KB（{1}）。请选择更小的区域、更低的精度或更少的图层。"
+
+#. {0} = free / 1024, {1} = (free - need) / 1024, {2} = file
+#: Maps
+msgid "Fits: disk0 has {0} KB for it, {1} KB stay free.  File: {2}"
+msgstr "放得下：disk0 为它提供的空间为 {0} KB，仍空闲 {1} KB。  文件：{2}"
+
+#: Maps
+msgid " (replaces the one on the radio)"
+msgstr " （替换电台上的那个）"
+
+#: Maps
+msgid "Select an area on the map first."
+msgstr "请先在地图上选择一个区域。"
+
+#: Maps
+msgid "Tick at least one layer."
+msgstr "请至少勾选一个图层。"
+
+#: Maps
+msgid "Making the map"
+msgstr "正在制作地图"
+
+#: Maps
+msgid "Building the map ..."
+msgstr "正在构建地图 ..."
+
+#: Maps
+msgid "Make a preview first."
+msgstr "请先制作预览。"
+
+#: Maps
+msgid "Save the map"
+msgstr "保存地图"
+
+#: Maps
+msgid "Reading the maps on disk0"
+msgstr "正在读取 disk0 上的地图"
+
+#: Maps
+msgid "   (header not read)"
+msgstr "   （未读取文件头）"
+
+#. {0} = l!.FreeBytes / 1024, {1} = l.TotalBytes / 1024, {2} = rows.Count
+#: Maps
+msgid "disk0: {0} KB free of {1} KB   ·   {2} map(s) on the radio"
+msgstr "disk0：{1} KB 中空闲 {0} KB   ·   电台上有 {2} 张地图"
+
+#: Maps
+msgid "Write the map"
+msgstr "写入地图"
+
+#. {0} = file, {1} = Kb(nf.Payload.Length), {2} = (old.Count > 0 ? L.T("\nThe map with this name on the rad...
+#: Maps
+msgid "Write {0} ({1}) to disk0?{2}\nThe radio restarts afterwards."
+msgstr "将 {0}（{1}）写入 disk0？{2}\n之后电台将重启。"
+
+#: Maps
+msgid "\nThe map with this name on the radio is replaced."
+msgstr "\n电台上同名的地图将被替换。"
+
+#: Maps
+msgid "Writing the map to disk0"
+msgstr "正在将地图写入 disk0"
+
+#. {0} = file
+#: Maps
+msgid "Map written: {0}"
+msgstr "地图已写入：{0}"
+
+#: Maps
+msgid "Delete the map"
+msgstr "删除地图"
+
+#. {0} = m.File.Name
+#. {0} = f.Name
+#: Maps Tle
+msgid "Delete {0} from disk0?\nThe radio restarts afterwards."
+msgstr "从 disk0 删除 {0}？\n之后电台将重启。"
+
+#: Maps
+msgid "Deleting the map"
+msgstr "正在删除地图"
+
+#: Monitor
+msgid "PC Monitor"
+msgstr "PC Monitor"
+
+#: Monitor
+msgid "The radio as a small extra screen of the PC (a virtual monitor)"
+msgstr "将电台作为电脑的一块小扩展屏幕（虚拟显示器）"
+
+#: Monitor PcAudio
+msgid "Not connected."
+msgstr "未连接。"
+
+#: Monitor
+msgid ""
+"1  Install the Virtual Display Driver (github.com/VirtualDrivers/Virtual-Display-Driver, the most used virtual monitor of Windows).\n"
+"2  Make sure it offers 640 x 480 (Virtual Driver Control, or C:\\VirtualDisplayDriver\\vdd_settings.xml, then restart the driver).\n"
+"3  Windows Settings > Display: pick the new display, 640 x 480, orientation Portrait, \"Extend these displays\" - a monitor of its own.\n"
+"4  Install the app PC Monitor (pcmon.cpk) on the radio, connect the programming cable, then Connect here.\n"
+"Any other monitor works too: it always fills the radio's 240 x 320 screen with its proportions kept - what does not fit the radio's 3:4 portrait shape is cut at the edges (a 16:9 monitor shows its centre). Windows dragged onto the virtual monitor show on the radio."
+msgstr ""
+"1  安装 Virtual Display Driver（github.com/VirtualDrivers/Virtual-Display-Driver，Windows 上最常用的虚拟显示器）。\n"
+"2  确保它提供 640 x 480（Virtual Driver Control，或 C:\\VirtualDisplayDriver\\vdd_settings.xml，然后重启驱动程序）。\n"
+"3  Windows 设置 > 显示：选择新显示器，640 x 480，方向为纵向，「扩展这些显示器」- 它自己的显示器。\n"
+"4  在电台上安装 PC Monitor 应用（pcmon.cpk），连接编程线，然后在此处连接。\n"
+"任何其他显示器也可以：它始终填满电台的 240 x 320 屏幕并保持比例 - 不符合电台 3:4 纵向形状的部分会在边缘被裁切（16:9 显示器显示其中央）。拖到虚拟显示器上的窗口会显示在电台上。"
+
+#: Monitor
+msgid "No virtual monitor found: see the setup steps (any monitor can be used meanwhile)."
+msgstr "未找到虚拟显示器：请参阅设置步骤（同时可使用任何显示器）。"
+
+#: Monitor
+msgid "Stopping transfer…"
+msgstr "正在停止传输…"
+
+#: Monitor PcAudio Remote
+msgid "Connect to the radio (Dock firmware) on the programming cable first."
+msgstr "请先通过编程线连接电台（Dock 固件）。"
+
+#: Monitor
+msgid "Pick a monitor."
+msgstr "请选择显示器。"
+
+#: Monitor
+msgid "Starting PC Monitor on the radio…"
+msgstr "正在电台上启动 PC Monitor…"
+
+#: Monitor PcAudio
+msgid "Disconnected: the radio is a radio again (CAT on the cable)."
+msgstr "已断开：电台恢复为电台（线缆上为 CAT）。"
+
+#: Monitor
+msgid "The app PC Monitor is not installed on the radio (page Apps: pcmon.cpk)."
+msgstr "电台上未安装 PC Monitor 应用（「应用」页面：pcmon.cpk）。"
+
+#: Monitor
+msgid "The radio did not start PC Monitor."
+msgstr "电台未能启动 PC Monitor。"
+
+#: Monitor
+msgid "PC Monitor did not answer on the cable."
+msgstr "PC Monitor 未在线缆上响应。"
+
+#. {0} = ms.Version, {1} = MonitorStream.MinVersion
+#: Monitor
+msgid "The PC Monitor app on the radio is too old (protocol {0}, needs {1}): install pcmon.cpk 1.4 from the Apps page."
+msgstr "电台上的 PC Monitor 应用太旧（协议 {0}，需要 {1}）：请从「应用」页面安装 pcmon.cpk 1.4。"
+
+#: Monitor PcAudio Remote
+msgid "The link was lost while changing the speed."
+msgstr "更改速度时链接丢失。"
+
+#. {0} = mon, {1} = baud, {2} = (Fast && baud != 921600 ? L.T(" (921600 failed)") : "")
+#: Monitor
+msgid "Live: {0}  ->  RT-950 at {1} baud{2}"
+msgstr "实时：{0}  ->  RT-950，{1} 波特{2}"
+
+#: Monitor
+msgid " (921600 failed)"
+msgstr " （921600 失败）"
+
+#. {0} = ms.Naks, {1} = ms.Timeouts
+#: Monitor
+msgid "   resent {0} + {1} (lost bytes)"
+msgstr "   重发 {0} + {1}（丢失字节）"
+
+#. {0} = f / s, {1} = b / s / 1024, {2} = ms.Baud, {3} = ms.Frames, {4} = ms.BytesSent / 1024, {5} = lost
+#: Monitor
+msgid "{0:0.0} fps   {1:0.0} KB/s   {2} Bd   {3} frames   {4} KB in all{5}"
+msgstr "{0:0.0} fps   {1:0.0} KB/s   {2} Bd   {3} 帧   共 {4} KB{5}"
+
+#: Monitor
+msgid "Stopped: the radio left PC Monitor (EXIT). Baud restored."
+msgstr "已停止：电台退出了 PC Monitor（EXIT）。波特率已恢复。"
+
+#: Monitor
+msgid "PC Monitor stopped answering (link overflow or the app exited). Baud restored — try Connect again."
+msgstr "PC Monitor 停止响应（链接溢出或应用已退出）。波特率已恢复 — 请尝试再次连接。"
+
+#. {0} = Name, {1} = Rate / 1000.0, {2} = (Codec == PcAudioStream.CodecIma ? "IMA ADPCM" : L.T("PCM..., {3} = BytesPerSecond / 1024.0
+#: PcAudio
+msgid "{0}  —  {1:0.#} kHz {2}, {3:0.0} KB/s"
+msgstr "{0}  —  {1:0.#} kHz {2}, {3:0.0} KB/s"
+
+#: PcAudio
+msgid "PCM 8 bit"
+msgstr "PCM 8 位"
+
+#: PcAudio
+msgid "PC Audio"
+msgstr "PC Audio"
+
+#: PcAudio
+msgid "The radio as a sound card of the PC: PC sound to the radio, the radio's audio to the PC"
+msgstr "将电台作为电脑的声卡：电脑声音传到电台，电台音频传到电脑"
+
+#: PcAudio
+msgid ""
+"1  Install the app PC Audio (pcaudio.cpk) on the radio and connect the programming cable.\n"
+"2  Source: a playback device (\"what it plays\" - whatever Windows plays there goes to the radio) or an input (a microphone, line in).\n"
+"   Tip: a virtual cable (VB-Audio Cable) as the source lets one program send to the radio while you keep hearing the PC.\n"
+"3  Radio audio to: a playback device where the radio's receiver audio is played (a virtual cable's input for a digital mode program).\n"
+"4  Quality: Standard (16 kHz) runs on 115200 Bd; High and Hi-Fi need the fast link (230400 Bd and up).\n"
+"ON AIR from the PC works only after the radio allows it: App Settings > PC Audio > PC may key ON AIR (V/M on the radio always works).\n"
+"CAT while live (Dock 1.7, PC Audio 1.1): the COM port belongs to the Manager now, so programs reach the radio on TCP 127.0.0.1:4532 -\n"
+"   WSJT-X / JTDX / fldigi / logging programs: rig \"Hamlib NET rigctl\", network server 127.0.0.1:4532, PTT method CAT (PTT = ON AIR with the PC's audio).\n"
+"   Programs with FT-817 over TCP send raw FT-817 frames to the same port (told apart by the first byte)."
+msgstr ""
+"1  在电台上安装 PC Audio 应用（pcaudio.cpk）并连接编程线。\n"
+"2  来源：播放设备（「它播放的内容」- Windows 在该设备上播放的任何声音都会发送到电台）或输入设备（麦克风、线路输入）。\n"
+"   提示：将虚拟声卡（VB-Audio Cable）作为来源，可让一个程序向电台发送声音，同时你仍能听到电脑声音。\n"
+"3  电台音频输出到：播放电台接收音频的播放设备（供数字模式程序使用的虚拟声卡输入）。\n"
+"4  质量：标准（16 kHz）以 115200 Bd 运行；高和 Hi-Fi 需要快速连接（230400 Bd 及以上）。\n"
+"只有电台允许后，电脑才能触发 ON AIR：App Settings > PC Audio > PC may key ON AIR（电台上的 V/M 始终可用）。\n"
+"直播期间的 CAT（Dock 1.7、PC Audio 1.1）：COM 端口现归 Manager 使用，因此程序通过 TCP 127.0.0.1:4532 访问电台 -\n"
+"   WSJT-X / JTDX / fldigi / 日志程序：电台型号「Hamlib NET rigctl」，网络服务器 127.0.0.1:4532，PTT 方式 CAT（PTT = 用电脑音频触发 ON AIR）。\n"
+"   通过 TCP 使用 FT-817 的程序将原始 FT-817 帧发送到同一端口（以第一个字节区分）。"
+
+#: PcAudio
+msgid "No sound device found."
+msgstr "未找到声音设备。"
+
+#: PcAudio Remote
+msgid "Stopping…"
+msgstr "正在停止…"
+
+#: PcAudio
+msgid "The radio does not allow ON AIR from the PC: on the radio App Settings > PC Audio > PC may key ON AIR (or press V/M on the radio)."
+msgstr "电台不允许电脑触发 ON AIR：在电台上进入 App Settings > PC Audio > PC may key ON AIR（或按电台上的 V/M）。"
+
+#: PcAudio
+msgid "Pick a sound source."
+msgstr "请选择声音来源。"
+
+#: PcAudio
+msgid "Starting PC Audio on the radio…"
+msgstr "正在电台上启动 PC Audio…"
+
+#: PcAudio
+msgid "The app PC Audio is not installed on the radio (page Apps: pcaudio.cpk)."
+msgstr "电台上未安装 PC Audio 应用（Apps 页面：pcaudio.cpk）。"
+
+#: PcAudio
+msgid "The radio did not start PC Audio."
+msgstr "电台未能启动 PC Audio。"
+
+#: PcAudio
+msgid "PC Audio did not answer on the cable."
+msgstr "PC Audio 在连接线上无响应。"
+
+#: PcAudio
+msgid "PC Audio did not take the stream format."
+msgstr "PC Audio 未接受音频流格式。"
+
+#: PcAudio
+msgid "The sound source could not be opened: "
+msgstr "无法打开声音来源： "
+
+#: PcAudio
+msgid "Radio audio output: "
+msgstr "电台音频输出： "
+
+#: PcAudio
+msgid "The radio refused ON AIR from the PC (App Settings > PC Audio > PC may key ON AIR)."
+msgstr "电台拒绝了电脑触发的 ON AIR（App Settings > PC Audio > PC may key ON AIR）。"
+
+#: PcAudio
+msgid "The radio could not go ON AIR (TX band limits or busy)."
+msgstr "电台无法进入 ON AIR（TX 频段限制或正忙）。"
+
+#. {0} = cat.Port
+#: PcAudio
+msgid ";  CAT on 127.0.0.1:{0}"
+msgstr ";  CAT 位于 127.0.0.1:{0}"
+
+#. {0} = CatPort, {1} = ex.Message
+#: PcAudio
+msgid "CAT port {0}: {1}"
+msgstr "CAT 端口 {0}：{1}"
+
+#: PcAudio
+msgid ";  no CAT (PC Audio 1.1 and Dock 1.7 needed)"
+msgstr ";  无 CAT（需要 PC Audio 1.1 和 Dock 1.7）"
+
+#. {0} = src.Name, {1} = qq.Rate / 1000.0, {2} = baud
+#: PcAudio
+msgid "Live: {0}  ->  RT-950, {1:0.#} kHz at {2} Bd"
+msgstr "实时：{0}  ->  RT-950，{1:0.#} kHz，{2} Bd"
+
+#. {0} = q.Name
+#: PcAudio
+msgid " ({0} needs a faster link)"
+msgstr " （{0} 需要更快的连接）"
+
+#. {0} = outDev.Name
+#: PcAudio
+msgid ";  radio audio -> {0}"
+msgstr ";  电台音频 -> {0}"
+
+#. {0} = b / s / 1024, {1} = ps.Baud, {2} = ps.FramesSent, {3} = st.Fill * 1000 / Math.Max(1, ps.Rate), {4} = st.Underruns, {5} = st.Damaged, {6} = ps.UplinkFrames
+#: PcAudio
+msgid "{0:0.0} KB/s   {1} Bd   {2} frames   radio buffer {3} ms   underruns {4}   damaged {5}   radio audio {6} frames"
+msgstr "{0:0.0} KB/s   {1} Bd   {2} 帧   电台缓冲区 {3} ms   欠载 {4}   损坏 {5}   电台音频 {6} 帧"
+
+#. {0} = cat.Commands, {1} = cat.Clients
+#: PcAudio
+msgid "   CAT {0} commands, {1} client(s)"
+msgstr "   CAT {0} 条命令，{1} 个客户端"
+
+#: PcAudio
+msgid "Stopped: the radio left PC Audio (EXIT). Baud restored."
+msgstr "已停止：电台已退出 PC Audio（EXIT）。波特率已恢复。"
+
+#: Prefs
+msgid "Settings"
+msgstr "设置"
+
+#: Prefs
+msgid "AI assistant, emulator and apps folder"
+msgstr "AI 助手、模拟器和应用文件夹"
+
+#: Prefs
+msgid "Automatic (the language of this PC)"
+msgstr "自动（此电脑的语言）"
+
+#: Prefs
+msgid "The Manager's texts are in English. A translation is one text file (.po) in the language folder: no programming, see docs/TRANSLATING.md."
+msgstr "Manager 的文本为英文。翻译是语言文件夹中的一个文本文件（.po）：无需编程，见 docs/TRANSLATING.md。"
+
+#. {0} = c.Name, {1} = c.Texts.Count
+#: Prefs
+msgid "{0}: {1} texts translated; the others show in English."
+msgstr "{0}：已翻译 {1} 条文本；其余显示英文。"
+
+#. {0} = c.Translator
+#: Prefs
+msgid "Translation: {0}."
+msgstr "翻译：{0}。"
+
+#. {0} = c.Problems.Count, {1} = string.Join(" | ", c.Problems.Take(3))
+#: Prefs
+msgid "{0} texts are not used because their {{0}} places differ from the English text: {1}"
+msgstr "{0} 条文本未被使用，因为它们的 {{0}} 位置与英文文本不一致：{1}"
+
+#: Prefs
+msgid "Choose a provider, paste its API key, load the models, pick one."
+msgstr "选择服务商，粘贴其 API 密钥，加载模型，再选择一个。"
+
+#: Prefs
+msgid "Not configured — set provider, key and model below."
+msgstr "未配置 — 请在下方设置服务商、密钥和模型。"
+
+#: Prefs
+msgid "Paste the API key first."
+msgstr "请先粘贴 API 密钥。"
+
+#: Prefs
+msgid "No tool-capable chat model on this key."
+msgstr "此密钥下没有支持工具调用的聊天模型。"
+
+#. {0} = l.Count, {1} = Model
+#: Prefs
+msgid "{0} models. Using {1}."
+msgstr "{0} 个模型。正在使用 {1}。"
+
+#: Prefs
+msgid "no tool-capable chat model on this API key"
+msgstr "此 API 密钥下没有支持工具调用的聊天模型"
+
+#: Prefs
+msgid "Key removed from this PC."
+msgstr "密钥已从此电脑移除。"
+
+#: Prefs
+msgid "Emulator firmware: "
+msgstr "模拟器固件： "
+
+#: Prefs
+msgid "Emulator firmware (newest Dock): "
+msgstr "模拟器固件（最新 Dock）： "
+
+#: Prefs
+msgid "Emulator firmware: none found"
+msgstr "模拟器固件：未找到"
+
+#: Prefs
+msgid "missing"
+msgstr "缺失"
+
+#: Prefs
+msgid "Apps folder: none"
+msgstr "应用文件夹：无"
+
+#: Prefs
+msgid "Apps folder: "
+msgstr "应用文件夹： "
+
+#: Prefs
+msgid "Apps folder (next to Manager): "
+msgstr "应用文件夹（Manager 旁）： "
+
+#. {0} = kind
+#: Prefs
+msgid "{0}: not found (set path or build EmulatorCS)"
+msgstr "{0}：未找到（设置路径或构建 EmulatorCS）"
+
+#. {0} = kind, {1} = path
+#: Prefs
+msgid "{0}: missing — {1}"
+msgstr "{0}：缺失 — {1}"
+
+#: Prefs
+msgid "Firmware for the emulator (.BTF)"
+msgstr "模拟器固件（.BTF）"
+
+#: Prefs
+msgid "Emulator CLI (Rt950Cli.exe)"
+msgstr "模拟器 CLI（Rt950Cli.exe）"
+
+#: Prefs
+msgid "Emulator GUI (Rt950Emu.exe)"
+msgstr "模拟器 GUI（Rt950Emu.exe）"
+
+#: Prefs
+msgid "Apps catalogue folder (.cpk / .cap)"
+msgstr "应用目录文件夹（.cpk / .cap）"
+
+#: Qso
+msgid "The contacts logged in the radio (FT8 / FT4, CW, the QSO Log key)"
+msgstr "电台中记录的通联（FT8 / FT4、CW、QSO Log 键）"
+
+#: Qso
+msgid "Read the log from the radio."
+msgstr "从电台读取日志。"
+
+#: Qso
+msgid "Reading the QSO log"
+msgstr "正在读取 QSO 日志"
+
+#: Qso
+msgid "The log is empty."
+msgstr "日志为空。"
+
+#: Qso
+msgid "Export ADIF"
+msgstr "导出 ADIF"
+
+#: Qso
+msgid "The radio's log is empty."
+msgstr "电台日志为空。"
+
+#: Qso
+msgid "Save the QSO log (ADIF)"
+msgstr "保存 QSO 日志（ADIF）"
+
+#: Qso
+msgid "Clear the radio's log?"
+msgstr "清除电台日志？"
+
+#. {0} = _list.Count, {1} = n
+#: Qso
+msgid "{0} contacts are saved in {1}. Clear them in the radio so it has room for new ones?"
+msgstr "{0} 条通联记录已保存在 {1} 中。将其在电台中清除，以便为新记录腾出空间？"
+
+#: Qso
+msgid "Clear the radio's log"
+msgstr "清除电台日志"
+
+#: Qso
+msgid "Keep them"
+msgstr "保留"
+
+#: Qso
+msgid "Saved and cleared: the radio's log is empty."
+msgstr "已保存并清除：电台日志为空。"
+
+#: Qso
+msgid "The radio's log is cleared."
+msgstr "电台日志已清除。"
+
+#: Qso
+msgid "The radio did not clear its log (firmware before 2026-12-02?)."
+msgstr "电台未清除其日志（固件早于 2026-12-02？）。"
+
+#: Qso
+msgid "Export CSV"
+msgstr "导出 CSV"
+
+#: Recordings
+msgid "Disk0"
+msgstr "Disk0"
+
+#: Recordings
+msgid "Files in the radio: recordings, ROMs, app data"
+msgstr "电台中的文件：录音、ROM、应用数据"
+
+#: Recordings
+msgid "Read disk0 from the radio."
+msgstr "从电台读取 disk0。"
+
+#: Recordings
+msgid "Writing the folder list"
+msgstr "正在写入文件夹列表"
+
+#: Recordings
+msgid "Read disk0 first."
+msgstr "请先读取 disk0。"
+
+#: Recordings
+msgid "Folder names: 1-11 characters a-z 0-9 _ -"
+msgstr "文件夹名：1-11 个字符 a-z 0-9 _ -"
+
+#. {0} = d
+#: Recordings
+msgid "{0} exists."
+msgstr "{0} 已存在。"
+
+#. {0} = MaxFolders
+#: Recordings
+msgid "disk0 holds at most {0} folders."
+msgstr "disk0 最多容纳 {0} 个文件夹。"
+
+#. {0} = d
+#: Recordings
+msgid "{0} is not empty: delete its files first."
+msgstr "{0} 非空：请先删除其中的文件。"
+
+#. {0} = d
+#: Recordings
+msgid "Delete the empty folder {0}?"
+msgstr "删除空文件夹 {0}？"
+
+#. {0} = (l.TotalBytes - l.FreeBytes) / 1024, {1} = l.TotalBytes / 1024, {2} = l.FreeBytes / 1024
+#: Recordings
+msgid "{0} KB used of {1} KB  ·  {2} KB free"
+msgstr "已用 {0} KB / 共 {1} KB  ·  空闲 {2} KB"
+
+#. {0} = l.FreeBytes / 1024, {1} = Session.FormatSpan(sec24)
+#: Recordings
+msgid "No files. {0} KB free (about {1} of speech at 24 kbit/s)."
+msgstr "无文件。空闲 {0} KB（以 24 kbit/s 计算约可录 {1} 语音）。"
+
+#. {0} = l.Files.Count, {1} = l.FreeBytes / 1024, {2} = Session.FormatSpan(sec24)
+#: Recordings
+msgid "{0} files  ·  {1} KB free  ·  about {2} more speech at 24 kbit/s"
+msgstr "{0} 个文件  ·  空闲 {1} KB  ·  以 24 kbit/s 计算还可录约 {2} 语音"
+
+#. {0} = f.Name
+#. {0} = g.Name
+#: Recordings Settings SharedData
+msgid "Reading {0}"
+msgstr "正在读取 {0}"
+
+#: Recordings
+msgid "This file is not audio."
+msgstr "此文件不是音频。"
+
+#: Recordings
+msgid "Save as WAV"
+msgstr "另存为 WAV"
+
+#: Recordings
+msgid "Save the recording"
+msgstr "保存录音"
+
+#: Recordings
+msgid "Import WAV / MP3 / recordings"
+msgstr "导入 WAV / MP3 / 录音"
+
+#. {0} = need / 1024, {1} = _list.FreeBytes / 1024
+#: Recordings
+msgid "The files need {0} KB, disk0 has {1} KB free. Delete recordings first or choose a lower bit rate."
+msgstr "这些文件需要 {0} KB，disk0 空闲 {1} KB。请先删除录音，或选择更低的比特率。"
+
+#. {0} = what
+#: Recordings
+msgid "Write {0} to the radio?\nThe radio restarts afterwards."
+msgstr "将 {0} 写入电台？\n之后电台将重启。"
+
+#: Recordings SharedData
+msgid "Writing to disk0"
+msgstr "正在写入 disk0"
+
+#: Recordings
+msgid "Upload files to disk0"
+msgstr "上传文件到 disk0"
+
+#. {0} = pf.Name
+#: Recordings
+msgid "{0} is empty."
+msgstr "{0} 为空。"
+
+#. {0} = pf.Name, {1} = nm
+#: Recordings
+msgid "{0}: another file would get the same name ({1})."
+msgstr "{0}：另一个文件会得到相同名称（{1}）。"
+
+#. {0} = pf.Name
+#: Recordings
+msgid "{0} is not a CFNT font (make one with sdk/tools/mkfontpack.py)."
+msgstr "{0} 不是 CFNT 字体（用 sdk/tools/mkfontpack.py 制作）。"
+
+#. {0} = pf.Name
+#: Recordings
+msgid "{0} does not compress: stored as it is."
+msgstr "{0} 无法压缩：按原样存储。"
+
+#: Recordings
+msgid "PeanutGB cannot use these .gb files"
+msgstr "PeanutGB 无法使用这些 .gb 文件"
+
+#. {0} = need / 1024, {1} = free / 1024
+#: Recordings
+msgid "The files need {0} KB, disk0 has {1} KB free. Delete files first."
+msgstr "这些文件需要 {0} KB，disk0 空闲 {1} KB。请先删除文件。"
+
+#. {0} = a.Name, {1} = (a.Payload.Length + 1023) / 1024
+#: Recordings
+msgid "{0} ({1} KB, compressed)"
+msgstr "{0}（{1} KB，已压缩）"
+
+#. {0} = string.Join(", ", replace.Select(f => f.Name))
+#: Recordings
+msgid "\n{0} will be replaced."
+msgstr "\n{0} 将被替换。"
+
+#: Recordings
+msgid "Save the SSTV picture"
+msgstr "保存 SSTV 图片"
+
+#: Recordings
+msgid "Save the file"
+msgstr "保存文件"
+
+#. {0} = files.Count, {1} = string.Join(", ", files.Take(5).Select(x => x.Name)), {2} = (files.Count > 5 ? ", …" : "")
+#: Recordings
+msgid "{0} files ({1}{2})"
+msgstr "{0} 个文件（{1}{2}）"
+
+#. {0} = what
+#: Recordings
+msgid "Delete {0} from the radio?"
+msgstr "从电台删除 {0}？"
+
+#: Recordings
+msgid "The radio restarts afterwards."
+msgstr "之后电台将重启。"
+
+#: Remote
+msgid "Remote"
+msgstr "远程"
+
+#: Remote
+msgid "Web transceiver: the radio from a PC or smartphone browser on the network"
+msgstr "网络电台：通过网络用电脑或智能手机浏览器操作电台"
+
+#: Remote
+msgid "Not running."
+msgstr "未运行。"
+
+#: Remote
+msgid ""
+"1  Install the app CEC Remote (remote.cpk) on the radio, connect the programming cable and this Manager.\n"
+"2  Start: the Manager starts CEC Remote on the radio and its web server on this PC.\n"
+"3  Open one of the addresses below on a PC or a smartphone in the same network (Wi-Fi). A PC and a phone get their own layouts.\n"
+"4  The receiver audio plays in the browser (press Start there). PTT needs the browser's microphone: browsers allow it only on HTTPS or on this PC (localhost) -\n"
+"   on a phone open the https:// address and accept the certificate once (it is made by this Manager for your network).\n"
+"5  Windows may ask to allow the Manager through its firewall (private networks) the first time.\n"
+"TX from the web works when \"Allow TX from the web\" is on here and the radio allows it: App Settings > CEC Remote > Remote may transmit. The radio's TX band limits and time-out apply."
+msgstr ""
+"1  在电台上安装 CEC Remote 应用（remote.cpk），连接编程线和此 Manager。\n"
+"2  启动：Manager 在电台上启动 CEC Remote，并在本电脑上启动其网页服务器。\n"
+"3  在同一网络（Wi-Fi）内的电脑或智能手机上打开下方任一地址。电脑和手机各有自己的布局。\n"
+"4  接收音频在浏览器中播放（在那里按 Start）。PTT 需要浏览器麦克风：浏览器仅在 HTTPS 或本电脑（localhost）上允许 -\n"
+"   在手机上打开 https:// 地址并接受一次证书（证书由本 Manager 为你的网络生成）。\n"
+"5  Windows 首次可能会询问是否允许 Manager 通过防火墙（专用网络）。\n"
+"当此处的「Allow TX from the web」开启且电台允许时，网络发射才可用：App Settings > CEC Remote > Remote may transmit。电台的 TX 频段限制和超时仍然适用。"
+
+#: Remote
+msgid "Starting CEC Remote on the radio…"
+msgstr "正在电台上启动 CEC Remote…"
+
+#: Remote
+msgid "Stopped: the radio is a radio again (CAT on the cable)."
+msgstr "已停止：电台恢复为电台（连接线上的 CAT）。"
+
+#: Remote
+msgid "The app CEC Remote is not installed on the radio (page Apps: remote.cpk)."
+msgstr "电台上未安装 CEC Remote 应用（Apps 页面：remote.cpk）。"
+
+#: Remote
+msgid "The radio did not start CEC Remote."
+msgstr "电台未能启动 CEC Remote。"
+
+#: Remote
+msgid "CEC Remote did not answer on the cable."
+msgstr "CEC Remote 在连接线上无响应。"
+
+#: Remote
+msgid "CEC Remote did not take the TX audio format."
+msgstr "CEC Remote 未接受 TX 音频格式。"
+
+#. {0} = ex.Message
+#: Remote
+msgid "CAT port: {0}"
+msgstr "CAT 端口：{0}"
+
+#. {0} = baud, {1} = web.Port
+#: Remote
+msgid "Live: CEC Remote at {0} Bd, web server on port {1}"
+msgstr "实时：CEC Remote 以 {0} Bd 运行，网页服务器在端口 {1}"
+
+#. {0} = web.TlsPort
+#: Remote
+msgid " and HTTPS {0}"
+msgstr " 和 HTTPS {0}"
+
+#: Remote
+msgid " (no HTTPS certificate)"
+msgstr " （无 HTTPS 证书）"
+
+#. {0} = cat.Port
+#: Remote
+msgid ", CAT on 127.0.0.1:{0}"
+msgstr "，CAT 位于 127.0.0.1:{0}"
+
+#: Remote
+msgid "  -  TX from the web off"
+msgstr "  -  网络 TX 已关闭"
+
+#. {0} = baud, {1} = ps.Caps
+#: Remote
+msgid "live at {0} Bd, caps {1:X2}"
+msgstr "以 {0} Bd 实时运行，caps {1:X2}"
+
+#. {0} = web.Clients, {1} = b / s / 1024, {2} = br.StateFrames, {3} = br.ScopeRows, {4} = ps.UplinkFrames, {5} = br.Commands, {6} = ps.CatFrames
+#: Remote
+msgid "{0} browser(s)   radio -> PC {1:0.0} KB/s   state {2}   scope rows {3}   audio {4} frames   commands {5}   CAT {6}"
+msgstr "{0} 个浏览器   电台 -> 电脑 {1:0.0} KB/s   状态 {2}   频谱行 {3}   音频 {4} 帧   命令 {5}   CAT {6}"
+
+#: Remote
+msgid "Stopped: the radio left CEC Remote (EXIT)."
+msgstr "已停止：电台已退出 CEC Remote（EXIT）。"
+
+#: Repeaters
+msgid "Repeaters & places"
+msgstr "中继台与地点"
+
+#: Repeaters
+msgid "Repeater list and places for the Dock (repeater mode, alerts, maps)"
+msgstr "供 Dock 使用的中继台列表和地点（中继模式、提醒、地图）"
+
+#. {0} = Repeaters.Count, {1} = Places.Count
+#: Repeaters
+msgid "{0} repeaters, {1} places (kept on this PC)."
+msgstr "{0} 个中继台，{1} 个地点（保存在本电脑上）。"
+
+#: Repeaters
+msgid "Import repeaters (CSV)"
+msgstr "导入中继台（CSV）"
+
+#: Repeaters
+msgid "No repeater could be read from this file."
+msgstr "无法从此文件读取任何中继台。"
+
+#: Repeaters
+msgid "No repeaters in that file. Columns: "
+msgstr "该文件中没有中继台。列： "
+
+#. {0} = l.Count, {1} = bad.Count
+#: Repeaters
+msgid "{0} repeaters imported, {1} lines skipped"
+msgstr "已导入 {0} 个中继台，跳过 {1} 行"
+
+#. {0} = l.Count
+#: Repeaters
+msgid "{0} repeaters imported."
+msgstr "已导入 {0} 个中继台。"
+
+#: Repeaters
+msgid "Export repeaters"
+msgstr "导出中继台"
+
+#: Repeaters
+msgid "Import places (CSV)"
+msgstr "导入地点（CSV）"
+
+#: Repeaters
+msgid "No places in that file. Columns: "
+msgstr "该文件中没有地点。列： "
+
+#. {0} = l.Count
+#: Repeaters
+msgid "{0} places imported."
+msgstr "已导入 {0} 个地点。"
+
+#: Repeaters
+msgid "Export places"
+msgstr "导出地点"
+
+#: Repeaters
+msgid "Nothing to upload."
+msgstr "无可上传内容。"
+
+#. {0} = Repeaters.Count, {1} = Places.Count
+#: Repeaters
+msgid "Write {0} repeaters and {1} places to disk0? The radio restarts."
+msgstr "将 {0} 个中继台和 {1} 个地点写入 disk0？电台将重启。"
+
+#: Repeaters
+msgid "Uploading repeaters and places"
+msgstr "正在上传中继台和地点"
+
+#. {0} = Repeaters.Count, {1} = Places.Count
+#: Repeaters
+msgid "{0} repeaters, {1} places uploaded"
+msgstr "已上传 {0} 个中继台、{1} 个地点"
+
+#. {0} = t.MaxLen
+#: Settings
+msgid "up to {0} characters"
+msgstr "最多 {0} 个字符"
+
+#: Settings
+msgid "Read the radio's TX bands first."
+msgstr "请先读取电台的 TX 频段。"
+
+#: Settings
+msgid "Nothing painted: Apply gives the radio its factory TX limits back."
+msgstr "未涂绘任何区域：点击「应用」将恢复电台的出厂 TX 限制。"
+
+#: Settings
+msgid "No TX anywhere."
+msgstr "全面禁止 TX。"
+
+#. {0} = Ranges.Count, {1} = TxBands.MaxRanges
+#: Settings
+msgid "{0} of {1} ranges: "
+msgstr "{1} 个范围中的 {0} 个： "
+
+#: Settings
+msgid "Connect to the radio: every setting of its menu is here, grouped as on the radio."
+msgstr "连接电台：其菜单的每项设置都在这里，按电台上的分组排列。"
+
+#: Settings
+msgid "PC link & FT8"
+msgstr "电脑连接与 FT8"
+
+#: Settings
+msgid "Only here: the CAT link and the FT8 / FT4 station (the radio's menu does not have them)"
+msgstr "仅在此处：CAT 连接和 FT8 / FT4 台站（电台菜单中没有这些）"
+
+#: Settings
+msgid "Where the radio may transmit: paint the bands on the map"
+msgstr "电台可在何处发射：在地图上涂绘频段"
+
+#: Settings
+msgid "Radio setup"
+msgstr "电台设置"
+
+#: Settings
+msgid "Every radio setting, the TX bands, CAT and FT8"
+msgstr "每项电台设置、TX 频段、CAT 和 FT8"
+
+#: Settings
+msgid "Reading the radio's settings ..."
+msgstr "正在读取电台设置 ..."
+
+#: Settings
+msgid "The radio's menu"
+msgstr "电台菜单"
+
+#. {0} = names.Count
+#: Settings
+msgid "{0} groups of the radio's menu. A change is made on the radio at once (saved, as chosen on the radio)."
+msgstr "电台菜单共 {0} 组。更改会立即在电台上生效（按电台上的选择保存）。"
+
+#. {0} = n
+#: Settings
+msgid "{0} settings"
+msgstr "{0} 项设置"
+
+#. {0} = it.Name
+#: Settings
+msgid "The radio refused {0}."
+msgstr "电台拒绝了 {0}。"
+
+#. {0} = it.Name
+#: Settings
+msgid "The radio refused '{0}' (check the value; editors need Dock 1.5)."
+msgstr "电台拒绝了「{0}」（请检查数值；编辑器需要 Dock 1.5）。"
+
+#. {0} = it.Name
+#: Settings
+msgid "Open '{0}' on the radio? Its screen shows on the radio's display; finish it there."
+msgstr "在电台上打开「{0}」？其界面会显示在电台屏幕上；请在电台上完成。"
+
+#. {0} = it.Name
+#: Settings
+msgid "'{0}' is open on the radio."
+msgstr "「{0}」已在电台上打开。"
+
+#. {0} = it.Name
+#: Settings
+msgid "The radio could not open '{0}' now (an app running, transmitting, or a Dock before 1.5)."
+msgstr "电台现在无法打开「{0}」（有应用正在运行、正在发射，或 Dock 早于 1.5）。"
+
+#: Settings
+msgid "No answer from the radio."
+msgstr "电台无响应。"
+
+#: Settings
+msgid "Writing settings"
+msgstr "正在写入设置"
+
+#. {0} = i
+#: Settings
+msgid "write failed at byte {0}"
+msgstr "在第 {0} 字节写入失败"
+
+#: Settings
+msgid "save failed"
+msgstr "保存失败"
+
+#. {0} = n
+#: Settings
+msgid "{0} values written and saved"
+msgstr "已写入并保存 {0} 个值"
+
+#: Settings
+msgid "Cable speed changed"
+msgstr "连接线速度已更改"
+
+#. {0} = Xset.CatBauds[x.CableBaud]
+#: Settings
+msgid "The cable now runs at {0} baud. Disconnect and connect again with that speed."
+msgstr "连接线现在以 {0} 波特运行。请断开并以该速度重新连接。"
+
+#: Settings
+msgid "Type two frequencies in MHz, the lower first (e.g. 144 and 148)."
+msgstr "输入两个以 MHz 为单位的频率，较低的在前（例如 144 和 148）。"
+
+#: Settings
+msgid "The radio transmits between 15 and 1400 MHz."
+msgstr "电台在 15 至 1400 MHz 之间发射。"
+
+#. {0} = TxBands.MaxRanges, {1} = l.Count
+#: Settings
+msgid "The radio keeps at most {0} TX ranges ({1} painted): join or erase some."
+msgstr "电台最多保留 {0} 个 TX 范围（已涂绘 {1} 个）：请合并或擦除一些。"
+
+#: Settings
+msgid "Let the radio use its factory TX limits again?"
+msgstr "让电台再次使用其出厂 TX 限制？"
+
+#: Settings
+msgid "Block TX everywhere?"
+msgstr "在所有位置阻止 TX？"
+
+#. {0} = TxBands.Format(l)
+#: Settings
+msgid "Transmit in: {0}?"
+msgstr "在以下范围发射：{0}？"
+
+#: Settings
+msgid "Setting the TX bands"
+msgstr "正在设置 TX 频段"
+
+#: Settings
+msgid "TX bands set"
+msgstr "TX 频段已设置"
+
+#: Settings
+msgid "In the radio: "
+msgstr "电台中： "
+
+#: Settings
+msgid "the factory TX limits."
+msgstr "出厂 TX 限制。"
+
+#: SharedData
+msgid "FM lists, satellites, shortwave stations, maps shared on the App Store"
+msgstr "在 App Store 上共享的 FM 列表、卫星、短波电台、地图"
+
+#: SharedData
+msgid "Press Refresh to load the shared data."
+msgstr "按「刷新」加载共享数据。"
+
+#. {0} = r.Category, {1} = r.Region, {2} = r.D.Name, {3} = r.Size, {4} = r.D.Target, {5} = (r.D.Compress ? L.T(" (stored LZ4 compressed)"): ""), {6} = r.D.Uploader, {7} = (r.D.By.Length > 0 && r.D.By != r.D.Owner ? L.F($" (entry..., {8} = r.Updated, {9} = r.D.Sha256
+#: SharedData
+msgid ""
+"Category {0}  ·  region {1}  ·  file {2} ({3})\n"
+"Goes to disk0 {4}{5}\n"
+"Shared by @{6}{7}  ·  {8}\n"
+"SHA-256 {9}"
+msgstr ""
+"类别 {0}  ·  地区 {1}  ·  文件 {2}（{3}）\n"
+"写入 disk0 {4}{5}\n"
+"由 @{6}{7} 共享  ·  {8}\n"
+"SHA-256 {9}"
+
+#: SharedData
+msgid " (stored LZ4 compressed)"
+msgstr " （以 LZ4 压缩存储）"
+
+#. {0} = r.D.Owner
+#: SharedData
+msgid " (entry of @{0})"
+msgstr " （@{0} 的条目）"
+
+#. {0} = r.D.Version, {1} = r.D.Notes
+#: SharedData
+msgid "\nNew in {0}: {1}"
+msgstr "\n{0} 新增：{1}"
+
+#: SharedData
+msgid "Loading the shared data …"
+msgstr "正在加载共享数据 …"
+
+#: SharedData
+msgid "Nothing shared yet. Share a file below!"
+msgstr "尚无共享内容。在下方共享一个文件吧！"
+
+#. {0} = _all.Count, {1} = StoreClient.Url
+#: SharedData
+msgid "{0} shared files on the App Store  ·  {1}"
+msgstr "App Store 上有 {0} 个共享文件  ·  {1}"
+
+#. {0} = ex.Message
+#: SharedData
+msgid "The App Store could not be reached ({0}). Check the internet connection, then press Refresh."
+msgstr "无法访问 App Store（{0}）。请检查网络连接，然后按「刷新」。"
+
+#: SharedData
+msgid "Pick a file in the list."
+msgstr "在列表中选择一个文件。"
+
+#: SharedData
+msgid "Connect the radio (CEC Dock firmware) to write it into disk0."
+msgstr "连接电台（CEC Dock 固件）以将其写入 disk0。"
+
+#: SharedData
+msgid "Read disk0 to choose where it goes."
+msgstr "读取 disk0 以选择其存放位置。"
+
+#: SharedData
+msgid "Choose the disk0 file to overwrite."
+msgstr "选择要覆盖的 disk0 文件。"
+
+#: SharedData
+msgid "Nothing on the radio is replaced."
+msgstr "电台上的内容不会被替换。"
+
+#: SharedData
+msgid "Replaces "
+msgstr "替换 "
+
+#: SharedData
+msgid " - backed up to the PC first."
+msgstr " - 先备份到 PC。"
+
+#. {0} = string.Join(" + ", p.All.Select(f => f.Name)), {1} = (r.D.Compress ? " (LZ4)" : ""), {2} = r.Size, {3} = rep
+#: SharedData
+msgid "→ disk0 {0}{1}, {2}.  {3}"
+msgstr "→ disk0 {0}{1}，{2}。  {3}"
+
+#. {0} = _list.FreeBytes / 1024
+#: SharedData
+msgid "\ndisk0: {0} KB free."
+msgstr "\ndisk0：{0} KB 可用。"
+
+#: SharedData
+msgid "Save the shared file"
+msgstr "保存共享文件"
+
+#: SharedData
+msgid "Cannot write"
+msgstr "无法写入"
+
+#: SharedData
+msgid "No backup folder"
+msgstr "没有备份文件夹"
+
+#: SharedData
+msgid "This copy of the Manager has no folder for backups, so it does not overwrite files. Add the file as a new one instead."
+msgstr "此 Manager 没有用于备份的文件夹，因此不会覆盖文件。请改为将该文件作为新文件添加。"
+
+#. {0} = string.Join(", ", plan.Replace.Select(f => new DiskItem(f..., {1} = folder
+#: SharedData
+msgid ""
+"\n"
+"\n"
+"Replaced: {0}.\n"
+"A backup (.cecrec, the Disk0 page can import it) goes to {1} first."
+msgstr "\n\n已替换：{0}。\n备份（.cecrec，Disk0 页面可导入）会先保存到 {1}。"
+
+#. {0} = row.D.Title, {1} = row.D.Version, {2} = string.Join(" + ", plan.All.Select(f => f.Name)), {3} = (plan.All.Sum(f => f.Payload.Length) + 1023) / 1024, {4} = (plan.File.Flags != 0 ? ", LZ4" : ""), {5} = rep
+#: SharedData
+msgid "Write {0} {1} to disk0 as {2} ({3} KB{4})?{5}"
+msgstr "将 {0} {1} 写入 disk0，文件名为 {2}（{3} KB{4}）？{5}"
+
+#: SharedData
+msgid "\n\nThe radio restarts afterwards."
+msgstr "\n\n之后电台将重启。"
+
+#: SharedData
+msgid "Back up and overwrite"
+msgstr "备份并覆盖"
+
+#. {0} = string.Join(" + ", plan.All.Select(f => f.Name))
+#: SharedData
+msgid "{0} written and checked"
+msgstr "{0} 已写入并校验"
+
+#. {0} = string.Join(", ", saved)
+#: SharedData
+msgid "Backup: {0}"
+msgstr "备份：{0}"
+
+#. {0} = row.D.Title, {1} = res.Detail
+#: SharedData
+msgid "{0} is on the radio: {1}"
+msgstr "{0} 已在电台上：{1}"
+
+#. {0} = res.Detail, {1} = folder
+#: SharedData
+msgid "Check failed: {0}. The backup is in {1}."
+msgstr "校验失败：{0}。备份位于 {1}。"
+
+#: SharedData
+msgid "No file chosen."
+msgstr "未选择文件。"
+
+#. {0} = files.Count
+#: SharedData
+msgid "✕ {0} files: share them one by one."
+msgstr "✕ {0} 个文件：请逐个共享。"
+
+#. {0} = set.Stations.Count, {1} = set.Programs.Count
+#: SharedData
+msgid ", {0} stations with {1} programmes"
+msgstr "，{0} 个电台，共 {1} 个节目"
+
+#. {0} = set.Stations.Count
+#: SharedData
+msgid ", {0} stations, no programme guide"
+msgstr "，{0} 个电台，无节目指南"
+
+#. {0} = string.Join(" + ", files.Select(f => f.Name)), {1} = from, {2} = what, {3} = target
+#: SharedData
+msgid "{0} from {1}: {2} → disk0 {3}"
+msgstr "{0} 来自 {1}：{2} → disk0 {3}"
+
+#. {0} = set.Stations.Count, {1} = (set.Programs.Count > 0 ? L.F($" and their programme guid..., {2} = FmPrograms.Language(set.Lang).Name
+#: SharedData
+msgid "{0} FM stations{1}, names in {2}. Source: "
+msgstr "{0} 个 FM 电台{1}，名称为{2}。来源： "
+
+#. {0} = set.Programs.Count
+#: SharedData
+msgid " and their programme guide ({0} programmes)"
+msgstr " 及其节目指南（{0} 个节目）"
+
+#: SharedData
+msgid "Choose a disk0 file."
+msgstr "选择一个 disk0 文件。"
+
+#: SharedData
+msgid "Choose the file to share"
+msgstr "选择要共享的文件"
+
+#: SharedData
+msgid "this PC"
+msgstr "此电脑"
+
+#: SharedData
+msgid "Choose the file first (from the radio's disk0 or from this PC)."
+msgstr "请先选择文件（来自电台的 disk0 或此电脑）。"
+
+#: SharedData
+msgid "Give it a title (3-60 characters)."
+msgstr "请填写标题（3-60 个字符）。"
+
+#: SharedData
+msgid "Describe it: what is in it, where the data comes from, for which area (at least 20 characters)."
+msgstr "请描述它：包含什么内容、数据来自哪里、适用于哪个地区（至少 20 个字符）。"
+
+#: SharedData
+msgid "Save the zip to attach"
+msgstr "保存要附加的 zip"
+
+#. {0} = path
+#: SharedData
+msgid "The store's form is open in your browser, filled in. Sign in to GitHub there if asked, drag {0} into the File field, tick the rule and Submit. The store checks the file and answers in the issue in about a minute; then it shows in this list (Refresh). The Manager never sees your GitHub password or a token."
+msgstr "商店表单已在浏览器中打开并填好。如有提示，请在那里登录 GitHub，将 {0} 拖到 File 字段中，勾选规则并 Submit。商店会检查该文件，并在大约一分钟内在 issue 中回复；之后它会显示在此列表中（Refresh）。Manager 永远不会看到你的 GitHub 密码或令牌。"
+
+#: SwList
+msgid "All bands"
+msgstr "所有波段"
+
+#: SwList
+msgid "All languages"
+msgstr "所有语言"
+
+#: SwList
+msgid "Broadcast schedule for the Si4732 radio"
+msgstr "Si4732 电台的广播时间表"
+
+#: SwList
+msgid "No list yet: download the EiBi schedule or open a CSV."
+msgstr "尚无列表：请下载 EiBi 时间表或打开 CSV。"
+
+#. {0} = label, {1} = _all.Count, {2} = Languages.Count - 1, {3} = sites, {4} = known - sites, {5} = _all.Count - known
+#: SwList
+msgid "{0}: {1} broadcasts, {2} languages. Transmitter coordinates: {3}; placed by country: {4}; not on the map: {5}."
+msgstr "{0}：{1} 条广播，{2} 种语言。发射台坐标：{3}；按国家定位：{4}；不在地图上：{5}。"
+
+#: SwList
+msgid " This list has no coordinates: press \"Download latest (EiBi)\" to get them (your picks stay)."
+msgstr " 此列表没有坐标：按「下载最新版（EiBi）」即可获取（你的选择会保留）。"
+
+#: SwList
+msgid "Pick the stations to upload (tick them, or filter and press 'Select shown')."
+msgstr "选择要上传的电台（勾选它们，或筛选后按「选择已显示的」）。"
+
+#. {0} = sel.Count, {1} = MaxStations
+#: SwList
+msgid "{0} picked: the radio holds {1} - pick fewer."
+msgstr "已选择 {0} 个：电台只能容纳 {1} 个 - 请少选一些。"
+
+#. {0} = langs, {1} = MaxLanguages
+#: SwList
+msgid "{0} languages picked: the radio's list holds {1} - filter by language."
+msgstr "已选择 {0} 种语言：电台的列表只能容纳 {1} 种 - 请按语言筛选。"
+
+#. {0} = Rows.Count, {1} = sel.Count, {2} = exact, {3} = near, {4} = langs, {5} = raw / 1024.0
+#: SwList
+msgid "{0} shown · {1} picked (on the map: {2} with coordinates, {3} placed by country) · {4} languages · {5:0.#} KB (uploaded LZ4 compressed)"
+msgstr "已显示 {0} 条 · 已选择 {1} 条（在地图上：{2} 条有坐标，{3} 条按国家定位）· {4} 种语言 · {5:0.#} KB（以 LZ4 压缩上传）"
+
+#: SwList
+msgid "Downloading the EiBi schedule"
+msgstr "正在下载 EiBi 时间表"
+
+#: SwList
+msgid "no EiBi schedule could be downloaded (internet?)"
+msgstr "无法下载 EiBi 时间表（网络问题？）"
+
+#: SwList
+msgid "the transmitter sites"
+msgstr "发射台站点"
+
+#. {0} = System.IO.Path.GetFileName(from)
+#. {0} = src.Title
+#: SwList Tle
+msgid "{0} downloaded"
+msgstr "{0} 已下载"
+
+#: SwList
+msgid "The download has no stations."
+msgstr "下载内容中没有电台。"
+
+#. {0} = total
+#: SwList
+msgid "{0} broadcasts downloaded. Filter (language, band, name), pick, then Upload."
+msgstr "已下载 {0} 条广播。请筛选（语言、波段、名称），选择，然后上传。"
+
+#. {0} = total
+#: SwList
+msgid "{0} broadcasts downloaded, but not the transmitter coordinates: the stations are placed by country."
+msgstr "已下载 {0} 条广播，但没有发射台坐标：电台将按国家定位。"
+
+#: SwList
+msgid "Open station list (CSV)"
+msgstr "打开电台列表（CSV）"
+
+#: SwList
+msgid "No stations in that file (columns: "
+msgstr "该文件中没有电台（列： "
+
+#: SwList
+msgid "Pick stations first."
+msgstr "请先选择电台。"
+
+#: SwList
+msgid "Save the picked stations"
+msgstr "保存已选择的电台"
+
+#: SwList
+msgid "Save a template"
+msgstr "保存模板"
+
+#: SwList Tle
+msgid "Cannot upload"
+msgstr "无法上传"
+
+#: SwList
+msgid "Replace the station list"
+msgstr "替换电台列表"
+
+#. {0} = sel.Count, {1} = img.Length / 1024, {2} = (dock ? L.T(", compressed") : "")
+#: SwList
+msgid "Upload {0} broadcasts ({1} KB{2})? The radio's shortwave list is replaced. The radio restarts."
+msgstr "上传 {0} 条广播（{1} KB{2}）？电台的短波列表将被替换。电台将重启。"
+
+#: SwList
+msgid ", compressed"
+msgstr "，已压缩"
+
+#: SwList
+msgid "Uploading the station list"
+msgstr "正在上传电台列表"
+
+#. {0} = img.Length / 1024, {1} = nf.Payload.Length / 1024
+#: SwList
+msgid "{0} KB -> {1} KB compressed"
+msgstr "{0} KB -> {1} KB 已压缩"
+
+#. {0} = sel.Count
+#: SwList
+msgid "{0} stations uploaded"
+msgstr "已上传 {0} 个电台"
+
+#: SwList
+msgid "Remove the custom list"
+msgstr "删除自定义列表"
+
+#: SwList
+msgid "Erase the station list from the radio? The radio goes back to its built-in list."
+msgstr "从电台中删除电台列表？电台将恢复使用内置列表。"
+
+#: SwList
+msgid "Erasing the station list"
+msgstr "正在删除电台列表"
+
+#: SwList
+msgid "Custom station list erased"
+msgstr "自定义电台列表已删除"
+
+#. {0} = SwDb.DiskFile, {1} = f.LogicalSize / 1024, {2} = f.Size / 1024, {3} = (f.Compressed ? ", LZ4" : "")
+#: SwList
+msgid "In the radio: {0} on disk0, {1} KB ({2} KB stored{3})."
+msgstr "电台中：disk0 上的 {0}，{1} KB（存储占用 {2} KB{3}）。"
+
+#: SwList
+msgid "In the radio: no list on disk0 - the built-in list is used."
+msgstr "电台中：disk0 上没有列表 - 使用内置列表。"
+
+#. {0} = n, {1} = nl
+#: SwList
+msgid "In the radio: {0} stations, {1} languages."
+msgstr "电台中：{0} 个电台，{1} 种语言。"
+
+#: SwList
+msgid "In the radio: no custom list - the built-in list is used."
+msgstr "电台中：没有自定义列表 - 使用内置列表。"
+
+#. {0} = _uploadedCount, {1} = _uploadedAt
+#: SwList
+msgid "Last upload from this PC: {0} stations on {1}."
+msgstr "上次从此电脑上传：{1} 上传了 {0} 个电台。"
+
+#: SwList
+msgid "Last list"
+msgstr "上一个列表"
+
+#: Tle
+msgid "FM defaults"
+msgstr "FM 默认值"
+
+#: Tle
+msgid "TLE for Sat Track — fetch, pick, upload to disk0"
+msgstr "Sat Track 的 TLE — 获取、选择、上传到 disk0"
+
+#: Tle
+msgid "Type NORAD numbers or names, separated by commas: 25544, SO-50, 43017"
+msgstr "输入 NORAD 编号或名称，用逗号分隔：25544, SO-50, 43017"
+
+#. {0} = n
+#: Tle
+msgid "{0} satellites ticked"
+msgstr "已勾选 {0} 颗卫星"
+
+#: Tle
+msgid "Not in this catalogue: "
+msgstr "此目录中没有："
+
+#: Tle
+msgid "Another catalogue may have them (the list above), or the satellite is no longer in orbit."
+msgstr "其他目录中可能有（见上面的列表），或者该卫星已不在轨道上。"
+
+#: Tle
+msgid "Fetch a catalogue or open a .tle / .txt file."
+msgstr "获取目录或打开 .tle / .txt 文件。"
+
+#: Tle
+msgid "Read disk0 to see TLE files on the radio."
+msgstr "读取 disk0 以查看电台上的 TLE 文件。"
+
+#: Tle
+msgid "Downloading satellite frequencies (SatNOGS)"
+msgstr "正在下载卫星频率（SatNOGS）"
+
+#: Tle
+msgid "SatNOGS data: "
+msgstr "SatNOGS 数据： "
+
+#. {0} = sel.Count, {1} = bytes, {2} = Tle.MaxSatsDock
+#: Tle
+msgid "{0} selected  ·  {1} bytes (stored uncompressed)  ·  Dock catalogue: up to {2} satellites"
+msgstr "已选择 {0} 颗  ·  {1} 字节（未压缩存储）  ·  Dock 目录：最多 {2} 颗卫星"
+
+#. {0} = sel.Count, {1} = bytes, {2} = Tle.MaxSats, {3} = Tle.MaxFileBytes
+#: Tle
+msgid "{0} selected  ·  {1} bytes  ·  Sat Track limit {2} sats / {3} B"
+msgstr "已选择 {0} 颗  ·  {1} 字节  ·  Sat Track 限制 {2} 颗卫星 / {3} B"
+
+#. {0} = where, {1} = sets.Count
+#: Tle
+msgid "{0}: {1} satellites"
+msgstr "{0}：{1} 颗卫星"
+
+#. {0} = Rows.Count(r => r.Selected)
+#: Tle
+msgid "  ·  your {0} of last time are ticked"
+msgstr "  ·  上次的 {0} 颗已勾选"
+
+#. {0} = Rows.Count(r => r.Selected)
+#: Tle
+msgid "  ·  {0} popular pre-selected"
+msgstr "  ·  已预选 {0} 颗常用卫星"
+
+#: Tle
+msgid "Empty response from the catalogue."
+msgstr "目录返回为空。"
+
+#: Tle
+msgid "No TLE sets found in the download."
+msgstr "下载内容中未找到 TLE 数据组。"
+
+#: Tle
+msgid "Open TLE file"
+msgstr "打开 TLE 文件"
+
+#: Tle
+msgid "No TLE sets in that file."
+msgstr "该文件中没有 TLE 数据组。"
+
+#. {0} = need / 1024, {1} = free / 1024
+#: Tle
+msgid "Need {0} KB, disk0 has {1} KB free."
+msgstr "需要 {0} KB，disk0 有 {1} KB 可用。"
+
+#. {0} = nm
+#: Tle
+msgid "\n{0} on the radio will be replaced."
+msgstr "\n电台上的 {0} 将被替换。"
+
+#: Tle
+msgid "Upload TLE"
+msgstr "上传 TLE"
+
+#. {0} = sel.Count, {1} = nm, {2} = bytes, {3} = rep
+#: Tle
+msgid ""
+"Write {0} satellites to disk0 as {1} ({2} B)?{3}\n"
+"Sat Track reads *.tle / *.txt from disk0.\n"
+"The radio restarts afterwards."
+msgstr ""
+"将 {0} 颗卫星写入 disk0，文件名为 {1}（{2} B）？{3}\n"
+"Sat Track 会从 disk0 读取 *.tle / *.txt。\n"
+"之后电台将重启。"
+
+#: Tle
+msgid "Writing TLE to disk0"
+msgstr "正在将 TLE 写入 disk0"
+
+#. {0} = nm, {1} = sel.Count, {2} = (chan != null ? L.F($", {nchan} radio channels") : "")
+#: Tle
+msgid "{0} uploaded ({1} sats{2})"
+msgstr "{0} 已上传（{1} 颗卫星{2}）"
+
+#. {0} = nchan
+#: Tle
+msgid ", {0} radio channels"
+msgstr "，{0} 个电台信道"
+
+#. {0} = l.FreeBytes / 1024
+#: Tle
+msgid "No .tle / .txt on disk0. {0} KB free."
+msgstr "disk0 上没有 .tle / .txt。{0} KB 可用。"
+
+#. {0} = DiskRows.Count, {1} = l.FreeBytes / 1024
+#: Tle
+msgid "{0} TLE file(s) on disk0  ·  {1} KB free"
+msgstr "disk0 上有 {0} 个 TLE 文件  ·  {1} KB 可用"
+
+#: Tle
+msgid "Select satellites first."
+msgstr "请先选择卫星。"
+
+#: Tle
+msgid "Save TLE"
+msgstr "保存 TLE"
+
+#: UserInfo
+msgid "Callsign, locator and more - stored in the radio"
+msgstr "呼号、定位网格等 - 存储在电台中"
+
+#: UserInfo
+msgid "Read the information stored in the radio, or type it in."
+msgstr "读取存储在电台中的信息，或直接输入。"
+
+#. {0} = p.lat, {1} = (p.lat >= 0 ? "N" : "S"), {2} = Math.Abs(p.lon), {3} = (p.lon >= 0 ? "E" : "W")
+#: UserInfo
+msgid "centre {0:0.000}° {1}, {2:0.000}° {3}"
+msgstr "中心 {0:0.000}° {1}，{2:0.000}° {3}"
+
+#: UserInfo
+msgid "Your information (call sign, locator)"
+msgstr "你的信息（呼号、定位网格）"
+
+#: UserInfo
+msgid "Reading failed: "
+msgstr "读取失败： "
+
+#. {0} = u.Seq
+#: UserInfo
+msgid "Read from the radio (record {0})."
+msgstr "已从电台读取（记录 {0}）。"
+
+#: UserInfo
+msgid "No record yet - callsign and locator taken from the FT8 settings."
+msgstr "尚无记录 - 呼号和定位网格取自 FT8 设置。"
+
+#: UserInfo
+msgid "Nothing is stored in the radio yet."
+msgstr "电台中尚未存储任何内容。"
+
+#: UserInfo
+msgid "Saving my information"
+msgstr "正在保存我的信息"
+
+#: UserInfo
+msgid "Saved in the radio."
+msgstr "已保存在电台中。"
+
+#. {0} = c.Utc, {1} = c.SourceText, {2} = c.AgeSeconds
+#: UserInfo
+msgid "Clock {0:yyyy-MM-dd HH:mm:ss}Z (set by {1}, {2} s ago)"
+msgstr "时钟 {0:yyyy-MM-dd HH:mm:ss}Z（由 {1} 设置，{2} 秒前）"
+
+#: UserInfo
+msgid "Clock not set"
+msgstr "时钟未设置"
+
+#. {0} = p.Latitude, {1} = p.Longitude, {2} = p.SourceText, {3} = (p.Saved ? L.T(", stored") : "")
+#: UserInfo
+msgid "position {0:0.00000}, {1:0.00000} ({2}{3})"
+msgstr "位置 {0:0.00000}，{1:0.00000}（{2}{3}）"
+
+#: UserInfo
+msgid ", stored"
+msgstr "，已存储"
+
+#: UserInfo
+msgid "no position"
+msgstr "无位置"
+
+#: UserInfo
+msgid "Could not read the radio's clock: "
+msgstr "无法读取电台时钟： "
+
+#: UserInfo
+msgid "This needs a Dock firmware with the clock / position service (1.2 or newer)."
+msgstr "这需要带时钟 / 位置服务的 Dock 固件（1.2 或更新版本）。"
+
+#: UserInfo
+msgid "Enter a latitude / longitude or a locator first."
+msgstr "请先输入纬度 / 经度或定位网格。"
+
+#. {0} = la, {1} = lo
+#: UserInfo
+msgid "The radio's position is now {0:0.00000}, {1:0.00000}."
+msgstr "电台位置现为 {0:0.00000}，{1:0.00000}。"
+
+#: UserInfo
+msgid "Setting the position failed: "
+msgstr "设置位置失败： "
+
+#: UserInfo
+msgid "Enter the latitude and longitude in degrees, e.g. 37.55 and 126.98 (south and west are negative)."
+msgstr "请输入以度为单位的纬度和经度，例如 37.55 和 126.98（南纬和西经为负数）。"
+
+#: Voice
+msgid "The radio's two spoken languages: install a voice pack, back up, restore"
+msgstr "电台的两种语音语言：安装语音包、备份、恢复"
+
+#. {0} = B.Langs[0].Name, {1} = (B.Langs[0].Stock ? L.T(" (factory)") : ""), {2} = B.Langs[1].Name, {3} = (B.Langs[1].Stock ? L.T(" (factory)") : "")
+#: Voice
+msgid "Language 1: {0}{1}   ·   Language 2: {2}{3}"
+msgstr "语言 1：{0}{1}   ·   语言 2：{2}{3}"
+
+#: Voice
+msgid " (factory)"
+msgstr " （原厂）"
+
+#: Voice
+msgid "Connect to the radio and press Read."
+msgstr "连接电台并按「读取」。"
+
+#: Voice
+msgid "No voice pack chosen"
+msgstr "未选择语音包"
+
+#: Voice
+msgid "Language 1 (factory English)"
+msgstr "语言 1（原厂英语）"
+
+#: Voice
+msgid "Language 2 (factory Chinese)"
+msgstr "语言 2（原厂中文）"
+
+#: Voice
+msgid "Pick a speech engine and a language: its 60 prompts are filled in (edit them as you like), then a voice."
+msgstr "选择语音引擎和语言：其 60 条提示语将自动填入（可随意编辑），然后选择语音。"
+
+#: Voice
+msgid "  (Google speaks at one speed: Speed is not used)"
+msgstr "  （Google 只有一种语速：不使用语速设置）"
+
+#. {0} = lang.Name, {1} = lang.Culture
+#: Voice
+msgid "No {0} voice in Windows: Settings > Time & language > Speech > Add voices ({1}), then Refresh voices - or use Google TTS."
+msgstr "Windows 中没有 {0} 语音：Settings > Time & language > Speech > Add voices（{1}），然后刷新语音 - 或使用 Google TTS。"
+
+#. {0} = lang.Name
+#: Voice
+msgid "No {0} voice in this engine: all voices are listed (a voice reads the text in its own language)."
+msgstr "此引擎中没有 {0} 语音：已列出所有语音（语音会用其自身语言朗读文本）。"
+
+#: Voice
+msgid "The Windows voices exist only on Windows: pick Google TTS."
+msgstr "Windows 语音仅在 Windows 上可用：请选择 Google TTS。"
+
+#. {0} = Target + 1
+#: Voice
+msgid "the radio as read: room for language {0}"
+msgstr "读取到的电台：语言 {0} 的可用空间"
+
+#: Voice
+msgid "a factory radio (press Read above for this radio's exact room)"
+msgstr "原厂电台（按上方「读取」可查看此电台的确切可用空间）"
+
+#: Voice
+msgid "Pick a language first."
+msgstr "请先选择语言。"
+
+#: Voice
+msgid "Pick a voice first (Refresh voices)."
+msgstr "请先选择语音（刷新语音）。"
+
+#. {0} = lang.Name
+#: Voice
+msgid "Making the {0} voice pack"
+msgstr "正在制作 {0} 语音包"
+
+#. {0} = x.d, {1} = x.n / 2
+#: Voice
+msgid "speaking {0} / {1}"
+msgstr "正在朗读 {0} / {1}"
+
+#. {0} = x.d - x.n / 2, {1} = x.n / 2
+#: Voice
+msgid "converting {0} / {1}"
+msgstr "正在转换 {0} / {1}"
+
+#: Voice
+msgid "Too large - no voice pack was made. "
+msgstr "太大了 - 未制作语音包。 "
+
+#: Voice
+msgid "Voice pack too large"
+msgstr "语音包太大"
+
+#. {0} = why
+#: Voice
+msgid "\n\n(Room checked against {0}.)"
+msgstr "\n\n（可用空间是按 {0} 核对的。）"
+
+#: Voice
+msgid "Save the voice pack"
+msgstr "保存语音包"
+
+#: Voice
+msgid "Voice pack"
+msgstr "语音包"
+
+#. {0} = Pack.Name, {1} = Pack.Code, {2} = Pack.Native, {3} = VoicePack.Prompts, {4} = Pack.Bytes / 1024, {5} = room / 1024, {6} = Pack.Seconds
+#: Voice
+msgid "made: {0} ({1}, {2})  ·  {3} prompts  ·  {4} KB of {5} KB room  ·  {6:0.0} s - ready to install"
+msgstr "已制作：{0}（{1}，{2}）  ·  {3} 条提示语  ·  {4} KB / {5} KB 可用空间  ·  {6:0.0} 秒 - 可安装"
+
+#. {0} = voice.Name, {1} = Pack.Bytes / 1024, {2} = room / 1024, {3} = why
+#: Voice
+msgid "Made with {0}: {1} KB, fits ({2} KB room, {3})."
+msgstr "使用 {0} 制作：{1} KB，可容纳（{2} KB 可用空间，{3}）。"
+
+#. {0} = n
+#: Voice
+msgid "Voice pack saved: {0} - Install puts it into the radio."
+msgstr "语音包已保存：{0} - 「安装」可将其写入电台。"
+
+#: Voice
+msgid "Voice pack made (not saved) - Install puts it into the radio."
+msgstr "语音包已制作（未保存）- 「安装」可将其写入电台。"
+
+#. {0} = i + 1
+#: Voice
+msgid "Language {0}"
+msgstr "语言 {0}"
+
+#: Voice
+msgid "factory voice"
+msgstr "原厂语音"
+
+#. {0} = l.Code, {1} = l.Native
+#: Voice
+msgid "voice pack  ·  {0}  ·  {1}"
+msgstr "语音包  ·  {0}  ·  {1}"
+
+#. {0} = (st.HeaderPresent ? L.T("Voice pack header present") : L...., {1} = st.CapacityBytes / 1024, {2} = st.CapacityBytes * 2 / 7937
+#: Voice
+msgid "{0}  ·  room for both languages: {1} KB (≈ {2} s of speech)"
+msgstr "{0}  ·  两种语言的可用空间：{1} KB（≈ {2} 秒语音）"
+
+#: Voice
+msgid "Voice pack header present"
+msgstr "语音包标头存在"
+
+#: Voice
+msgid "Factory voices (no voice pack installed yet)"
+msgstr "原厂语音（尚未安装语音包）"
+
+#: Voice
+msgid "Connect to a radio with the CEC Dock firmware first."
+msgstr "请先连接装有 CEC Dock 固件的电台。"
+
+#: Voice
+msgid "Reading the voice languages"
+msgstr "正在读取语音语言"
+
+#. {0} = Pack.Name, {1} = Pack.Code, {2} = Pack.Native, {3} = VoicePack.Prompts, {4} = Pack.Bytes / 1024, {5} = Pack.Seconds
+#: Voice
+msgid "included: {0} ({1}, {2})  ·  {3} prompts  ·  {4} KB  ·  {5:0.0} s - ready to install"
+msgstr "已包含：{0}（{1}，{2}）  ·  {3} 条提示语  ·  {4} KB  ·  {5:0.0} 秒 - 可安装"
+
+#: Voice
+msgid "Choose a voice pack"
+msgstr "选择语音包"
+
+#. {0} = f.Name, {1} = Pack.Name, {2} = Pack.Code, {3} = Pack.Native, {4} = VoicePack.Prompts, {5} = Pack.Bytes / 1024, {6} = Pack.Seconds
+#: Voice
+msgid "{0}: {1} ({2}, {3})  ·  {4} prompts  ·  {5} KB  ·  {6:0.0} s"
+msgstr "{0}：{1}（{2}，{3}）  ·  {4} 条提示语  ·  {5} KB  ·  {6:0.0} 秒"
+
+#: Voice
+msgid "Backing up the voice area"
+msgstr "正在备份语音区"
+
+#. {0} = System.IO.Path.GetFileName(path)
+#: Voice
+msgid "Voice backup saved: {0}"
+msgstr "语音备份已保存：{0}"
+
+#: Voice
+msgid "Choose a voice pack first."
+msgstr "请先选择语音包。"
+
+#. {0} = pk.Name, {1} = pk.Bytes / 1024, {2} = 2 - t, {3} = st.Langs[1 - t].Name, {4} = st.LangBytes[1 - t] / 1024, {5} = st.RoomFor(t) / 1024, {6} = t + 1, {7} = st.CapacityBytes / 1024
+#: Voice
+msgid ""
+"'{0}' is {1} KB, but next to language {2} ({3}, {4} KB) the radio has room for {5} KB as language {6} (both languages share {7} KB).\n"
+"\n"
+"Make the pack again with shorter texts or a faster speed (Make a voice pack below checks the size), or replace the other language with a smaller pack first.\n"
+"\n"
+"Nothing was written."
+msgstr ""
+"「{0}」为 {1} KB，但在语言 {2}（{3}，{4} KB）旁，电台作为语言 {6} 只有 {5} KB 可用空间（两种语言共用 {7} KB）。\n"
+"\n"
+"请用更短的文本或更快的语速重新制作语音包（下方「制作语音包」会检查大小），或先用更小的语音包替换另一种语言。\n"
+"\n"
+"未写入任何内容。"
+
+#: Voice
+msgid "Install voice pack"
+msgstr "安装语音包"
+
+#. {0} = t + 1, {1} = pk.Name, {2} = pk.Name
+#: Voice
+msgid ""
+"Replace language {0} with '{1}'?\n"
+"\n"
+"The whole voice area is backed up first (always - a new backup every time), then the pack is written and the radio restarts.\n"
+"The radio's Language menu then shows '{2}'."
+msgstr ""
+"将语言 {0} 替换为「{1}」？\n"
+"\n"
+"会先备份整个语音区（始终如此 - 每次都会新建备份），然后写入语音包，电台随即重启。\n"
+"之后电台的 Language 菜单将显示「{2}」。"
+
+#: Voice
+msgid "Installing the voice pack"
+msgstr "正在安装语音包"
+
+#. {0} = pk.Name, {1} = t + 1, {2} = System.IO.Path.GetFileName(bak)
+#: Voice
+msgid "'{0}' installed as language {1} - backup: {2}"
+msgstr "「{0}」已安装为语言 {1} - 备份：{2}"
+
+#: Voice
+msgid "Pick a backup in the list first."
+msgstr "请先在列表中选择一个备份。"
+
+#: Voice
+msgid "Restore voice backup"
+msgstr "恢复语音备份"
+
+#. {0} = b.Title, {1} = b.Detail
+#: Voice
+msgid ""
+"Put the voice area of {0} back?\n"
+"{1}\n"
+"\n"
+"The current voices are backed up first. The radio restarts."
+msgstr "将 {0} 的语音区恢复回去？\n{1}\n\n会先备份当前语音。电台将重启。"
+
+#: Voice
+msgid "Restoring the voice backup"
+msgstr "正在恢复语音备份"
+
+#. {0} = System.IO.Path.GetFileName(bak)
+#: Voice
+msgid "Voice backup restored - the voices before it were saved as {0}"
+msgstr "语音备份已恢复 - 恢复前的语音已保存为 {0}"
+
+#: Voice
+msgid "Choose a voice backup"
+msgstr "选择语音备份"
+
+#: Voice
+msgid "Voice backup"
+msgstr "语音备份"
+
+#: FmStationsView
+msgid "Copied"
+msgstr "已复制"
+
+#: MainView
+msgid "Connected"
+msgstr "已连接"
+
+#: MainView
+msgid "This needs the CECRT950ProNew firmware"
+msgstr "这需要 CECRT950ProNew 固件"
+
+#: MainView
+msgid "Connect your radio first"
+msgstr "请先连接你的电台"
+
+#: MainView
+msgid "The radio answered, but not with the CEC extension - it runs the original firmware. Only the memory channels can be read and written."
+msgstr "电台有响应，但没有 CEC 扩展 - 它运行的是原厂固件。只能读写存储信道。"
+
+#: MainView
+msgid "Plug in the programming cable (or pair Bluetooth), choose the serial port on the Radio page and press Connect."
+msgstr "插入写频线（或配对蓝牙），在 Radio 页面选择串口并按「连接」。"
+
+#: UserMap
+msgid "Land / coast"
+msgstr "陆地 / 海岸"
+
+#: UserMap
+msgid "Lakes"
+msgstr "湖泊"
+
+#: UserMap
+msgid "Borders"
+msgstr "边界"
+
+#: UserMap
+msgid "Rivers"
+msgstr "河流"
+
+#: UserMap
+msgid "Railways"
+msgstr "铁路"
+
+#: UserMap
+msgid "Motorways"
+msgstr "高速公路"
+
+#: UserMap
+msgid "Main roads"
+msgstr "主要道路"
+
+#: UserMap
+msgid "Secondary roads"
+msgstr "次要道路"
+
+#: UserMap
+msgid "Streets"
+msgstr "街道"
+
+#: UserMap
+msgid "Place names"
+msgstr "地名"
+
+#: UserMap
+msgid "Coarse (~200 m)"
+msgstr "粗略（约 200 m）"
+
+#: UserMap
+msgid "Normal (~50 m)"
+msgstr "普通（约 50 m）"
+
+#: UserMap
+msgid "Fine (~15 m)"
+msgstr "精细（约 15 m）"
+
+#: UserMap
+msgid "Maximum (~5 m)"
+msgstr "最高（约 5 m）"

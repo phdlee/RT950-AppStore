@@ -4,6 +4,25 @@
  "created": "2026-12-06T14:34:54Z",
  "versions": [
   {
+   "version": "1.9",
+   "published": "2026-12-19T11:19:51Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 41052,
+   "crc": "3E6B3CBA",
+   "sha256": "889ea1f6d827237c1b1a8bb11dc8c2beee711a6d69d85dc3dd868a9df99ee31c",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "Added optional exit-on-squelch-open setting (off by default).",
+   "date": "2026-12-19"
+  },
+  {
    "version": "1.8",
    "published": "2026-12-15T17:49:21Z",
    "issue": 0,
@@ -130,5 +149,5 @@
    "date": "2026-12-06"
   }
  ],
- "updated": "2026-12-15T17:49:21Z"
+ "updated": "2026-12-19T11:19:51Z"
 }

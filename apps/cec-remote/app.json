@@ -1,0 +1,20 @@
+{
+ "slug": "cec-remote",
+ "owner": "phdlee",
+ "created": "2026-12-19T11:19:51Z",
+ "versions": [
+  {
+   "version": "2.4",
+   "published": "2026-12-19T11:19:51Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 13740,
+   "crc": "3AE5EA03",
+   "sha256": "cbee606c0edcbb2f71d4c996c2bfe2e4b239feaa866e9787dd65432ce0899ca0",
+   "shots": [],
+   "notes": "Brightened bottom key legend for readability.",
+   "date": "2026-12-15"
+  }
+ ],
+ "updated": "2026-12-19T11:19:51Z"
+}

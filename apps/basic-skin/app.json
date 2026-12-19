@@ -4,6 +4,25 @@
  "created": "2026-12-10T21:42:23Z",
  "versions": [
   {
+   "version": "1.29",
+   "published": "2026-12-19T11:19:51Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 73596,
+   "crc": "572BDDB4",
+   "sha256": "cd07cc0d70acde2e093acefc7279fd9c391fa21124219f50cca67dd894b2b187",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "Updated for CEC Dock 1.9 menu layout and repeater shift handling.",
+   "date": "2026-12-19"
+  },
+  {
    "version": "1.28",
    "published": "2026-12-15T02:11:40Z",
    "issue": 0,
@@ -47,5 +66,5 @@
    "date": "2026-12-11"
   }
  ],
- "updated": "2026-12-15T02:11:40Z"
+ "updated": "2026-12-19T11:19:51Z"
 }

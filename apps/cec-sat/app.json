@@ -4,6 +4,25 @@
  "created": "2026-12-05T17:13:15Z",
  "versions": [
   {
+   "version": "1.12",
+   "published": "2026-12-19T11:19:51Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 35900,
+   "crc": "EF0E99D3",
+   "sha256": "3264d6ee0b6296aa3e23445772c0d6c518865196d0f05505e21d8c7892e25107",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "Brightened bottom key legend for readability.",
+   "date": "2026-12-19"
+  },
+  {
    "version": "1.11",
    "published": "2026-12-15T16:30:18Z",
    "issue": 0,
@@ -80,5 +99,5 @@
    "date": "2026-12-04"
   }
  ],
- "updated": "2026-12-15T16:30:18Z"
+ "updated": "2026-12-19T11:19:51Z"
 }

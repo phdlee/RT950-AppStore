@@ -1,0 +1,27 @@
+{
+ "slug": "setupfr",
+ "owner": "phdlee",
+ "created": "2026-12-19T20:53:05Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-19T20:53:05Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 30740,
+   "crc": "F62BE145",
+   "sha256": "544aa8682293644a32de6e51adc898fff83a1f0a01932efcddc89f2af0fb72f8",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "Setup menu in FR (Basic Skin 1.29 strings).",
+   "date": "2026-12-20"
+  }
+ ],
+ "updated": "2026-12-19T20:53:05Z"
+}

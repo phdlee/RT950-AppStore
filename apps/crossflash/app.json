@@ -1,0 +1,27 @@
+{
+ "slug": "crossflash",
+ "owner": "sandrexx",
+ "created": "2026-12-20T09:35:50Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-20T09:35:50Z",
+   "issue": 99,
+   "by": "sandrexx",
+   "size": 17268,
+   "crc": "1B20CCCA",
+   "sha256": "26c484216939805cb0f2ba9a06b525fc9605a60b7cd476fdd96589682d0f3f30",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png"
+   ],
+   "notes": "First release",
+   "date": "2026-12-19"
+  }
+ ],
+ "updated": "2026-12-20T09:35:50Z",
+ "source": "https://github.com/sandrexx/CrossFlash"
+}

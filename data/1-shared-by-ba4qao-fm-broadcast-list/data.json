@@ -1,0 +1,30 @@
+{
+ "slug": "1-shared-by-ba4qao-fm-broadcast-list",
+ "owner": "ba4qao",
+ "created": "2026-12-20T12:58:52Z",
+ "versions": [
+  {
+   "version": "1",
+   "published": "2026-12-20T12:58:52Z",
+   "issue": 101,
+   "by": "ba4qao",
+   "file": "fmlist.db",
+   "name": "fmlist.db",
+   "size": 428,
+   "sha256": "3fbec58b7f3da83ffca71636f93050bfdc199b26064c94f63a325538679824d7",
+   "format": "fmlist",
+   "label": "FM broadcast list",
+   "target": "fmlist.db",
+   "type": 13,
+   "compress": false,
+   "records": 13,
+   "summary": "13 FM stations, 87.4-103.5 MHz",
+   "notes": ""
+  }
+ ],
+ "title": "1 · shared by BA4QAO · FM broadcast list",
+ "category": "fm",
+ "region": "China - Jiangsu, Yangzhou area",
+ "desc": "All frequencies are sourced from the \"On-air FM Broadcasting Frequency Directory\" published by the Jiangsu Provincial Radio and Television Bureau. The five frequencies of Yangzhou Station (News 98.5 / Economic Music 94.9 / Traffic 103.5 / Hanjiang 96.7 / Jiangdu 100.7) are also consistent with the public information provided by the station. Additionally, frequencies such as Yizheng 94.3, Gaoyou 92.4, Jiangsu News Central 95.3, and Voice of China 104.1 provide corroborative evidence",
+ "updated": "2026-12-20T12:58:52Z"
+}

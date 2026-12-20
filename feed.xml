@@ -2,8 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>RT-950 App Store</title>
 <link href="https://phdlee.github.io/RT950-AppStore/"/>
-<updated>2026-12-20T12:58:52Z</updated>
+<updated>2026-12-20T13:27:18Z</updated>
 <id>https://phdlee.github.io/RT950-AppStore/</id>
+<entry>
+<title>Yangzhou area FM stations (ZH) 1</title>
+<link href="https://phdlee.github.io/RT950-AppStore/#/data/yangzhou-area-fm-stations-zh"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/data/yangzhou-area-fm-stations-zh/1</id>
+<updated>2026-12-20T13:27:18Z</updated>
+<author><name>ba4qao</name></author>
+<summary>13 FM stations, 87.4-103.5 MHz</summary>
+</entry>
 <entry>
 <title>1 · shared by BA4QAO · FM broadcast list 1</title>
 <link href="https://phdlee.github.io/RT950-AppStore/#/data/1-shared-by-ba4qao-fm-broadcast-list"/>
@@ -237,13 +245,5 @@ Controls: LEFT/RIGHT walk, UP or MENU jumps (hold the key for a higher jump), DO
 <updated>2026-12-19T11:19:51Z</updated>
 <author><name>phdlee</name></author>
 <summary>Satellite station: map, my sky, passes, reservations, SAT QSO ( - Brightened bottom key legend for readability.</summary>
-</entry>
-<entry>
-<title>HamClock 1.9</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/hamclock"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/hamclock/1.9</id>
-<updated>2026-12-19T11:19:51Z</updated>
-<author><name>phdlee</name></author>
-<summary>The HamClock look: call, UTC, DE / DX, grey line map, space wea - Added optional exit-on-squelch-open setting (off by default).</summary>
 </entry>
 </feed>

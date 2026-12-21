@@ -2,15 +2,27 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>RT-950 App Store</title>
 <link href="https://phdlee.github.io/RT950-AppStore/"/>
-<updated>2026-12-21T06:16:45Z</updated>
+<updated>2026-12-21T14:47:08Z</updated>
 <id>https://phdlee.github.io/RT950-AppStore/</id>
+<entry>
+<title>Tail Tone 3.4</title>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/tail-tone"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/tail-tone/3.4</id>
+<updated>2026-12-21T14:47:08Z</updated>
+<author><name>ba4qao</name></author>
+<summary>Tail tone, keeps the last VFO / channel, A/B dual watch - 3.4 - A/B dual watch works again.
+
+The Dock's own watch engine only runs on the Dock's own main screen, so any app on the screen left A/B reception dead - that is why 3.3 could not do dual watch at all. This version runs the round itself: with Radio &gt; dual watch on, the app takes the receiver to the other slot for 0.26 s, hands it back, and stays wherever the squelch opens, with a 1.4 s hang after a signal closes. The tab of the slot on the air turns teal, the second row shows DW, the S meter follows the slot being heard, and a PTT pressed while the other slot is open answers there. The round pauses while the tail tone is on the air.
+
+Unchanged: one transmission with no break after the PTT release, 500 % tail volume, each slot keeps its own last VFO / channel, V/M returns to its own frequency, the call sign is read from the radio, Basic Skin layout.</summary>
+</entry>
 <entry>
 <title>Tail Tone 3.3</title>
 <link href="https://phdlee.github.io/RT950-AppStore/#/app/tail-tone"/>
 <id>https://phdlee.github.io/RT950-AppStore/#/app/tail-tone/3.3</id>
 <updated>2026-12-21T06:16:45Z</updated>
 <author><name>ba4qao</name></author>
-<summary>Tail tone, keeps the last VFO / channel, real call sign - - 记住 VFO 频率与信道（A/B 各自记忆，关机重启不丢）
+<summary>Tail tone, keeps the last VFO / channel, A/B dual watch - - 记住 VFO 频率与信道（A/B 各自记忆，关机重启不丢）
 - 信道模式（MR）切回 VFO 时回到自己上次的频率
 - 呼号改为读取电台里设置的 Callsign，不再写死
 - 其余同 3.2：松 PTT 不断开发射、尾音播完自动关射频；A/B 切槽；V/M 切模式；旋钮调频/调信道；&lt; &gt; 调参；S 表按噪声底相对显示；尾音音量 500%</summary>
@@ -240,13 +252,5 @@ Controls: LEFT/RIGHT walk, UP or MENU jumps (hold the key for a higher jump), DO
 <updated>2026-12-19T11:19:51Z</updated>
 <author><name>phdlee</name></author>
 <summary>FT8 / FT4 QSOs: 160 m - 70 cm; below 30 MHz received on the Si4 - Added CQ suffix words (POTA, SOTA, etc.), CQ/my-call filters, and worked-station markers.</summary>
-</entry>
-<entry>
-<title>CEC Radio 1.9</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/cec-radio"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/cec-radio/1.9</id>
-<updated>2026-12-19T11:19:51Z</updated>
-<author><name>phdlee</name></author>
-<summary>Broadcast &amp; HF receiver: meters, spectrum, waterfall, FT8 / WSP - Rebuilt for CEC Dock 1.9.</summary>
 </entry>
 </feed>

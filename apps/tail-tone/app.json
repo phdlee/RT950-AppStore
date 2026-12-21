@@ -4,6 +4,22 @@
  "created": "2026-12-21T06:16:45Z",
  "versions": [
   {
+   "version": "3.4",
+   "published": "2026-12-21T14:47:08Z",
+   "issue": 109,
+   "by": "ba4qao",
+   "size": 25332,
+   "crc": "C3D3A795",
+   "sha256": "fb51c5ca0f868f1849812fd3bf3f89c6ace312dbcf56241973f061df90124a04",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png"
+   ],
+   "notes": "3.4 - A/B dual watch works again.\n\nThe Dock's own watch engine only runs on the Dock's own main screen, so any app on the screen left A/B reception dead - that is why 3.3 could not do dual watch at all. This version runs the round itself: with Radio > dual watch on, the app takes the receiver to the other slot for 0.26 s, hands it back, and stays wherever the squelch opens, with a 1.4 s hang after a signal closes. The tab of the slot on the air turns teal, the second row shows DW, the S meter follows the slot being heard, and a PTT pressed while the other slot is open answers there. The round pauses while the tail tone is on the air.\n\nUnchanged: one transmission with no break after the PTT release, 500 % tail volume, each slot keeps its own last VFO / channel, V/M returns to its own frequency, the call sign is read from the radio, Basic Skin layout.",
+   "date": "2026-12-21"
+  },
+  {
    "version": "3.3",
    "published": "2026-12-21T06:16:45Z",
    "issue": 107,
@@ -22,5 +38,5 @@
    "date": "2026-12-21"
   }
  ],
- "updated": "2026-12-21T06:16:45Z"
+ "updated": "2026-12-21T14:47:08Z"
 }

@@ -4,6 +4,23 @@
  "created": "2026-12-19T05:16:20Z",
  "versions": [
   {
+   "version": "1.5",
+   "published": "2026-12-21T20:13:40Z",
+   "issue": 112,
+   "by": "sandrexx",
+   "size": 13340,
+   "crc": "FB964B9F",
+   "sha256": "b2fc9ad8e85e326894e5f9919e110df8c0273fd945f8c7f7d89cd24440255c52",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png"
+   ],
+   "notes": "PF2 now goes back one step, like EXIT: channels > zones > out.\nOpened from a memory channel, ZoneFlash starts at the channels of that zone, with the current channel selected.\nBind PF2 to ZoneFlash in Setup > Keys and one key does it all: from the frequency back to the channels, the zones and out.\nFixed: the current zone is now found also when the zones are off in the radio's menu.\nAfter the update, bind the key again: the radio drops the binding when a package is replaced (PF1: press # in ZoneFlash; PF2: Setup > Keys).",
+   "date": "2026-12-21"
+  },
+  {
    "version": "1.3",
    "published": "2026-12-19T05:16:20Z",
    "issue": 75,
@@ -21,6 +38,6 @@
    "date": "2026-12-18"
   }
  ],
- "updated": "2026-12-19T05:16:20Z",
+ "updated": "2026-12-21T20:13:40Z",
  "source": "https://github.com/sandrexx/ZoneFlash"
 }

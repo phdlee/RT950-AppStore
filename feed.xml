@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>RT-950 App Store</title>
 <link href="https://phdlee.github.io/RT950-AppStore/"/>
-<updated>2026-12-21T15:00:44Z</updated>
+<updated>2026-12-21T17:15:20Z</updated>
 <id>https://phdlee.github.io/RT950-AppStore/</id>
 <entry>
 <title>ScanFlash 1.0</title>
@@ -238,19 +238,19 @@ Controls: LEFT/RIGHT walk, UP or MENU jumps (hold the key for a higher jump), DO
 <summary>World airports on a map, the nearest to you, one key to hear AT - Added direct frequency entry.</summary>
 </entry>
 <entry>
+<title>App Manager 1.4</title>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/app-manager"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/app-manager/1.4</id>
+<updated>2026-12-19T11:19:51Z</updated>
+<author><name>phdlee</name></author>
+<summary>Apps in the radio: delete, empty data, defragment; share files - Brightened bottom key legend for readability.</summary>
+</entry>
+<entry>
 <title>APRS 1.4</title>
 <link href="https://phdlee.github.io/RT950-AppStore/#/app/aprs"/>
 <id>https://phdlee.github.io/RT950-AppStore/#/app/aprs/1.4</id>
 <updated>2026-12-19T11:19:51Z</updated>
 <author><name>phdlee</name></author>
 <summary>APRS: stations heard with distance / bearing, messages, beacons - Brightened bottom key legend for readability.</summary>
-</entry>
-<entry>
-<title>Basic Skin 1.29</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/basic-skin"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/basic-skin/1.29</id>
-<updated>2026-12-19T11:19:51Z</updated>
-<author><name>phdlee</name></author>
-<summary>The Dock default look: Main and Sunlight screens; icon menu, li - Updated for CEC Dock 1.9 menu layout and repeater shift handling.</summary>
 </entry>
 </feed>

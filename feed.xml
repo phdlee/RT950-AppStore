@@ -2,8 +2,19 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>RT-950 App Store</title>
 <link href="https://phdlee.github.io/RT950-AppStore/"/>
-<updated>2026-12-20T13:27:18Z</updated>
+<updated>2026-12-21T06:16:45Z</updated>
 <id>https://phdlee.github.io/RT950-AppStore/</id>
+<entry>
+<title>Tail Tone 3.3</title>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/tail-tone"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/tail-tone/3.3</id>
+<updated>2026-12-21T06:16:45Z</updated>
+<author><name>ba4qao</name></author>
+<summary>Tail tone, keeps the last VFO / channel, real call sign - - 记住 VFO 频率与信道（A/B 各自记忆，关机重启不丢）
+- 信道模式（MR）切回 VFO 时回到自己上次的频率
+- 呼号改为读取电台里设置的 Callsign，不再写死
+- 其余同 3.2：松 PTT 不断开发射、尾音播完自动关射频；A/B 切槽；V/M 切模式；旋钮调频/调信道；&lt; &gt; 调参；S 表按噪声底相对显示；尾音音量 500%</summary>
+</entry>
 <entry>
 <title>Yangzhou area FM stations (ZH) 1</title>
 <link href="https://phdlee.github.io/RT950-AppStore/#/data/yangzhou-area-fm-stations-zh"/>
@@ -237,13 +248,5 @@ Controls: LEFT/RIGHT walk, UP or MENU jumps (hold the key for a higher jump), DO
 <updated>2026-12-19T11:19:51Z</updated>
 <author><name>phdlee</name></author>
 <summary>Broadcast &amp; HF receiver: meters, spectrum, waterfall, FT8 / WSP - Rebuilt for CEC Dock 1.9.</summary>
-</entry>
-<entry>
-<title>CEC SAT 1.12</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/cec-sat"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/cec-sat/1.12</id>
-<updated>2026-12-19T11:19:51Z</updated>
-<author><name>phdlee</name></author>
-<summary>Satellite station: map, my sky, passes, reservations, SAT QSO ( - Brightened bottom key legend for readability.</summary>
 </entry>
 </feed>

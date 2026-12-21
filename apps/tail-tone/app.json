@@ -1,0 +1,26 @@
+{
+ "slug": "tail-tone",
+ "owner": "ba4qao",
+ "created": "2026-12-21T06:16:45Z",
+ "versions": [
+  {
+   "version": "3.3",
+   "published": "2026-12-21T06:16:45Z",
+   "issue": 107,
+   "by": "ba4qao",
+   "size": 24244,
+   "crc": "E02AE9BF",
+   "sha256": "41632ca26d141c6070b2732bc7172c09511092b63a913eb1d0ed66b485be5f70",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png"
+   ],
+   "notes": "- 记住 VFO 频率与信道（A/B 各自记忆，关机重启不丢）\n- 信道模式（MR）切回 VFO 时回到自己上次的频率\n- 呼号改为读取电台里设置的 Callsign，不再写死\n- 其余同 3.2：松 PTT 不断开发射、尾音播完自动关射频；A/B 切槽；V/M 切模式；旋钮调频/调信道；< > 调参；S 表按噪声底相对显示；尾音音量 500%",
+   "date": "2026-12-21"
+  }
+ ],
+ "updated": "2026-12-21T06:16:45Z"
+}

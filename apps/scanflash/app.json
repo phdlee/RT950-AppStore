@@ -1,0 +1,28 @@
+{
+ "slug": "scanflash",
+ "owner": "sandrexx",
+ "created": "2026-12-21T15:00:44Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-21T15:00:44Z",
+   "issue": 110,
+   "by": "sandrexx",
+   "size": 23324,
+   "crc": "60624D20",
+   "sha256": "f4f9867acedd2a4cea9f4f7adea06a2b00b72ff050fd7c4c65126c5d2103d362",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "First release",
+   "date": "2026-12-20"
+  }
+ ],
+ "updated": "2026-12-21T15:00:44Z",
+ "source": "https://github.com/sandrexx/ScanFlash"
+}

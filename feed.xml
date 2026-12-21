@@ -2,8 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>RT-950 App Store</title>
 <link href="https://phdlee.github.io/RT950-AppStore/"/>
-<updated>2026-12-21T14:47:08Z</updated>
+<updated>2026-12-21T15:00:44Z</updated>
 <id>https://phdlee.github.io/RT950-AppStore/</id>
+<entry>
+<title>ScanFlash 1.0</title>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/scanflash"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/scanflash/1.0</id>
+<updated>2026-12-21T15:00:44Z</updated>
+<author><name>sandrexx</name></author>
+<summary>Signal bars and a list of who is talking - First release</summary>
+</entry>
 <entry>
 <title>Tail Tone 3.4</title>
 <link href="https://phdlee.github.io/RT950-AppStore/#/app/tail-tone"/>
@@ -244,13 +252,5 @@ Controls: LEFT/RIGHT walk, UP or MENU jumps (hold the key for a higher jump), DO
 <updated>2026-12-19T11:19:51Z</updated>
 <author><name>phdlee</name></author>
 <summary>The Dock default look: Main and Sunlight screens; icon menu, li - Updated for CEC Dock 1.9 menu layout and repeater shift handling.</summary>
-</entry>
-<entry>
-<title>CEC Digital 2.5</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/cec-digital"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/cec-digital/2.5</id>
-<updated>2026-12-19T11:19:51Z</updated>
-<author><name>phdlee</name></author>
-<summary>FT8 / FT4 QSOs: 160 m - 70 cm; below 30 MHz received on the Si4 - Added CQ suffix words (POTA, SOTA, etc.), CQ/my-call filters, and worked-station markers.</summary>
 </entry>
 </feed>

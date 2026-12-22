@@ -1,0 +1,27 @@
+{
+ "slug": "swr-lab",
+ "owner": "phdlee",
+ "created": "2026-12-22T14:32:21Z",
+ "versions": [
+  {
+   "version": "1.1",
+   "published": "2026-12-22T14:32:21Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 12696,
+   "crc": "B1CF278B",
+   "sha256": "25e5d7c13c4e320ff477d41dc58be0b1ec8179c11a70a2faf7fef8908d05326b",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "SWR Lab beta: external meter data collection for future SWR meter. Emulator screenshots.",
+   "date": "2026-12-22"
+  }
+ ],
+ "updated": "2026-12-22T14:32:21Z"
+}

@@ -4,6 +4,24 @@
  "created": "2026-12-19T11:19:51Z",
  "versions": [
   {
+   "version": "2.5",
+   "published": "2026-12-22T13:38:59Z",
+   "issue": 0,
+   "by": "phdlee",
+   "size": 13740,
+   "crc": "341D5208",
+   "sha256": "e53b8ef8160034fcf6b469fe31ca98eb242c2f5c5525a0fc0f3e38372e0de4e0",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png"
+   ],
+   "notes": "Public on the store with emulator screenshots (metadata 2.5; no app logic change).",
+   "date": "2026-12-15"
+  },
+  {
    "version": "2.4",
    "published": "2026-12-19T11:19:51Z",
    "issue": 0,
@@ -16,5 +34,5 @@
    "date": "2026-12-15"
   }
  ],
- "updated": "2026-12-19T11:19:51Z"
+ "updated": "2026-12-22T13:38:59Z"
 }

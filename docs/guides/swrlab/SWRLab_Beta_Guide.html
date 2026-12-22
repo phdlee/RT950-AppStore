@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>SWR Lab Beta Guide</title>
+<style>
+@page { size: A4; margin: 16mm 15mm 16mm 15mm; }
+* { box-sizing: border-box; }
+body { font-family: "Segoe UI", "Noto Sans", Arial, sans-serif; font-size: 10.2pt; line-height: 1.5; color: #1d1d1f; margin: 0; }
+h1 { font-size: 22pt; margin: 0 0 2mm; letter-spacing: -0.5px; }
+h2 { font-size: 13.5pt; margin: 7mm 0 2.5mm; padding-bottom: 1.2mm; border-bottom: 2px solid #FFB23C; }
+h3 { font-size: 11pt; margin: 3mm 0 1.2mm; }
+p { margin: 1.5mm 0; }
+.cover { background: #2E1A04; color: #fff; border-radius: 4mm; padding: 9mm 10mm; margin-bottom: 6mm; }
+.cover .tag { color: #FFB23C; font-weight: 700; font-size: 10pt; letter-spacing: 1px; }
+.cover p { color: #f1e6d6; font-size: 10.8pt; }
+.cover .ver { color: #c9b79e; font-size: 9pt; margin-top: 4mm; }
+.box { border-radius: 2.5mm; padding: 3mm 4mm; margin: 3mm 0; }
+.warn { background: #fff3e0; border-left: 4px solid #e8590c; }
+.note { background: #f2f6fb; border-left: 4px solid #3a7bd5; }
+.ok { background: #eef8ef; border-left: 4px solid #2f9e44; }
+ol, ul { margin: 1.5mm 0 1.5mm 0; padding-left: 6mm; }
+li { margin: 0.8mm 0; }
+.key { display: inline-block; font-family: "JetBrains Mono", Consolas, monospace; font-size: 8.8pt; font-weight: 700;
+       background: #2b2b2b; color: #fff; border-radius: 1.2mm; padding: 0 1.6mm; line-height: 1.5; }
+code { font-family: Consolas, monospace; font-size: 9pt; background: #f1f1f1; padding: 0 1mm; border-radius: 1mm; }
+.steps { display: grid; grid-template-columns: 1fr 37mm; gap: 5mm; align-items: start; }
+.shot { text-align: center; font-size: 8.5pt; color: #555; }
+.shot img { width: 34mm; border: 1px solid #333; border-radius: 1.5mm; display: block; margin: 0 auto 1mm; image-rendering: pixelated; }
+table { border-collapse: collapse; width: 100%; font-size: 9.4pt; margin: 2mm 0; }
+th, td { border: 1px solid #c9c9c9; padding: 1.4mm 2mm; text-align: left; vertical-align: top; }
+th { background: #f6efe4; }
+.log td { height: 8mm; }
+.flow { display: flex; align-items: center; gap: 2mm; margin: 3mm 0; font-weight: 700; font-size: 10pt; }
+.flow div.b { border: 1.5px solid #2E1A04; border-radius: 2mm; padding: 2mm 3.5mm; background: #fff8ee; }
+.flow div.a { color: #b5651d; font-size: 14pt; }
+.brk { break-before: page; }
+.small { font-size: 8.8pt; color: #555; }
+.nob { break-inside: avoid; }
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <div class="tag">CEC RT-950 PRO · BETA</div>
+  <h1>SWR Lab: Beta Tester Guide</h1>
+  <p>We want to build an accurate SWR meter into the radio. This app records the reading of your own SWR meter together with
+  the radio's internal signals. One run takes about 90 seconds. All we need from you are the result files.</p>
+  <div class="ver">SWR Lab 1.1 · data format SWRLAB 1</div>
+</div>
+
+<h2>1. What the app does</h2>
+<ul>
+  <li>The app <b>does not show an SWR value</b>. It only collects data.</li>
+  <li>You type the SWR your external meter shows and press <span class="key">MENU</span>. The radio then
+      <b>makes short test transmissions</b> for about 90 seconds and saves its measurements, together with the frequency
+      and the SWR you typed.</li>
+  <li>No location, call sign or contact details are logged. Only a random radio number and the time are recorded.</li>
+  <li>Data from 200+ testers will be pooled to build the SWR display of a future firmware.</li>
+</ul>
+
+<div class="box warn">
+  <b>This app transmits.</b> You need an amateur licence for the frequency you use. The app will not start on a frequency
+  where the radio is not allowed to transmit. Keep your hands and body away from the antenna and cable during a run.
+</div>
+
+<h2>2. What you need and how to connect</h2>
+<ul>
+  <li>An external SWR meter <b>rated for the band you test</b> (VHF and/or UHF). An HF or CB meter reads wrong at 145 / 435 MHz.
+      An SWR read beforehand with an antenna analyzer is also fine.</li>
+  <li>An antenna, and if possible a <b>50 Ω dummy load</b> rated for at least 5 W</li>
+  <li>A charged battery: a run starts only at <b>6.8 V or more</b> and stops by itself below 6.5 V</li>
+  <li>A PC with CEC RT950 Pro Manager, to copy the files</li>
+</ul>
+<div class="flow">
+  <div class="b">RT-950 Pro</div><div class="a">→</div>
+  <div class="b">SWR meter</div><div class="a">→</div>
+  <div class="b">Antenna / dummy load</div>
+</div>
+<p class="small">Keep the cable between the radio and the meter short. Do not change the connection during a run.</p>
+<div class="box note">
+  <b>Write down the cables.</b> The radio's reading depends on the total cable length from the radio to the antenna or load,
+  not only on the SWR. Please note the cable type and length (radio → meter and meter → antenna) for each setup in the
+  run notes on page 3. Use the same cables for all runs with one antenna.
+</div>
+
+<h2 class="brk">3. How to use it (one run takes about 90 s)</h2>
+
+<div class="steps nob">
+<div>
+<h3>① Start the app and check the frequency</h3>
+<ol>
+  <li>Open <b>SWR Lab</b> from the menu.</li>
+  <li>The current VFO transmit frequency appears in FREQUENCY. <b>TX OK</b> at the top right means the radio may transmit there.</li>
+  <li>To change the frequency:
+    <ol type="a">
+      <li>Select FREQUENCY with <span class="key">UP</span>/<span class="key">DOWN</span>.</li>
+      <li>Type the digits.</li>
+      <li>Press <span class="key">#</span>. Example: <code>1 4 5 5 #</code> = 145.500 MHz</li>
+    </ol></li>
+</ol>
+</div>
+<div class="shot"><img src="img/idle.png">Start screen</div>
+</div>
+
+<div class="steps nob">
+<div>
+<h3>② Type your meter's SWR (required)</h3>
+<ol>
+  <li>In SWR ON YOUR METER, type the meter reading, then press <span class="key">#</span>.<br>
+      Examples: <code>1 5</code> → 1.50, <code>2 3 5</code> → 2.35</li>
+  <li>Use the value you read <b>on that frequency while transmitting at High power</b>. Key PTT briefly to read it
+      (if your meter has a CAL / SET knob, set it first).</li>
+</ol>
+<h3>③ Optional fields</h3>
+<ul>
+  <li><b>METER W</b>: if your meter shows power, type the watts it reads at High power. <code>4 * 5 #</code> = 4.5 W. Leave it empty if you don't know.</li>
+  <li><b>ON PORT</b>: <span class="key">LEFT</span>/<span class="key">RIGHT</span> selects ANTENNA, DUMMY 50R or OTHER.
+      Please set it correctly: the dummy load runs are the reference for everything else.</li>
+</ul>
+</div>
+<div class="shot"><img src="img/ready.png">Ready to run</div>
+</div>
+
+<div class="steps nob">
+<div>
+<h3>④ Start the measurement (RUN)</h3>
+<ol>
+  <li>Press <span class="key">MENU</span>. <b>MEASURING</b> appears with the percentage, the time left, a progress bar and
+      the number of records saved.</li>
+  <li>For about 90 s the radio makes short test transmissions with pauses in between. Do not touch anything until 100 %.</li>
+  <li><b>To stop at any time, press <span class="key">EXIT</span> or <span class="key">PTT</span></b>.
+      Transmission stops at once, and everything logged so far is kept.</li>
+</ol>
+</div>
+<div class="shot"><img src="img/running.png">During a run</div>
+</div>
+
+<div class="steps nob">
+<div>
+<h3>⑤ When a run ends, change the frequency and repeat</h3>
+<ol>
+  <li>When a run is done, the bottom line shows a message such as <code>done: 116 records in r001_145500.swl</code>.</li>
+  <li>The SWR field is now empty.</li>
+  <li>For the next run:
+    <ol type="a">
+      <li>Change the frequency.</li>
+      <li>Read the SWR on your meter at the new frequency.</li>
+      <li>Type the SWR, then press <span class="key">MENU</span>.</li>
+    </ol></li>
+  <li>After each run there is a <b>20 s cool-down</b> to protect the PA. The screen shows PA COOL-DOWN.</li>
+</ol>
+</div>
+<div class="shot"><img src="img/done.png">After a run</div>
+</div>
+
+<h2 class="brk">4. The most useful data</h2>
+<table>
+  <tr><th style="width:38%">Please measure</th><th>Why</th></tr>
+  <tr><td><b>A dummy load run (SWR 1.0) on each band you test</b></td><td>It is the reference point for your radio. It is the most important run.</td></tr>
+  <tr><td>The same antenna at the <b>low, middle and high end</b> of the band</td><td>It shows how the readings change as the SWR changes.</td></tr>
+  <tr><td><b>Both VHF and UHF</b></td><td>The radio behaves differently on each band.</td></tr>
+  <tr><td>A deliberately poor match (<b>SWR 2 to 3</b>)</td><td>Detecting a bad SWR is the reason for the meter.
+      If you type 3.0 or more, the app uses less power automatically.</td></tr>
+  <tr><td>About <b>5 to 10 runs</b> in total</td><td>Many testers with different equipment matter more than many runs by one person.</td></tr>
+</table>
+
+<h3>Run notes (please fill in)</h3>
+<p class="small">Send these notes with your files. A photo of this page in the zip is fine. SWR meter model: ______________________</p>
+<table class="log">
+  <tr><th style="width:6%">#</th><th style="width:15%">Frequency (MHz)</th><th style="width:9%">SWR</th><th style="width:24%">Antenna / dummy load (model)</th><th style="width:28%">Cables: type + length (radio→meter, meter→load)</th><th>Remarks</th></tr>
+  <tr><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>2</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>3</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>4</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>5</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>6</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>7</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>8</td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
+
+<h2>5. Sending the result files</h2>
+<p>The files are in the <b><code>swrlab</code></b> folder on the radio's disk0. Each name is the run number and the frequency in kHz,
+for example <code>r001_145500.swl</code>. Each run makes one file of about 13 KB.</p>
+<ol>
+  <li>Connect the radio with CEC RT950 Pro Manager.</li>
+  <li>On the left, open the <b>Disk0</b> page and choose <b>Read from the radio</b>.</li>
+  <li>Select the folder <b>swrlab</b>, select all files, then choose <b>Save file…</b></li>
+  <li>Zip the saved files with your call sign in the name and send the zip. Example: <code>N0CALL_swrlab.zip</code></li>
+</ol>
+<div class="box ok">
+  Sending the same file twice is fine, because duplicates are removed automatically. After sending, you may delete the files on the
+  Disk0 page. disk0 has room for about 40 runs.
+</div>
+
+<h2 class="brk">6. Screen messages and FAQ</h2>
+<table>
+  <tr><th style="width:40%">On screen</th><th>Meaning and what to do</th></tr>
+  <tr><td><code>type the SWR your meter shows first</code></td><td>Type the SWR before you start. The SWR field is cleared after every run.</td></tr>
+  <tr><td><code>not a TX frequency of this radio</code></td><td>The frequency is outside the allowed transmit range. Change the frequency.</td></tr>
+  <tr><td><code>battery under 6.8 V</code></td><td>Charge the battery and try again.</td></tr>
+  <tr><td><code>PA COOL-DOWN 20 s</code></td><td>Wait 20 seconds.</td></tr>
+  <tr><td><code>stopped (EXIT): 19 records …</code></td><td>The run was stopped with EXIT or PTT. What was logged so far is saved, and you can send it as it is.</td></tr>
+</table>
+
+<div class="steps nob">
+<div>
+<h3>Q. Can I send a run I stopped halfway?</h3>
+<p>Yes. The data up to the stop is still useful, but complete runs are best.</p>
+<h3>Q. Is this hard on the radio?</h3>
+<p>One run transmits for about 30 s in total. Each rest is longer than the carrier before it, so the radio is on air one third of the time or less.
+The app limits the power by the battery voltage and by the SWR you type. There is also a 20 s cool-down between runs.</p>
+<h3>Q. I have no SWR meter.</h3>
+<p>This test uses your meter reading as the reference, so you need a meter or an antenna analyzer.</p>
+<h3>Q. Something went wrong.</h3>
+<p>Take a photo of the screen. Note the frequency, the battery voltage and how the radio was connected. Send this with your result files.</p>
+</div>
+<div class="shot"><img src="img/stopped.png">Stopped with EXIT</div>
+</div>
+
+<div class="box note" style="margin-top:6mm">
+  <b>In short</b>
+  <ol>
+    <li>Start the app and check the frequency.</li>
+    <li>Type the SWR from your meter, then press <span class="key">#</span>.</li>
+    <li>Press <span class="key">MENU</span> and wait about 90 s.</li>
+    <li>Change the frequency and repeat.</li>
+    <li>In Manager's Disk0 page, save the <code>swrlab</code> folder.</li>
+    <li>Send it as <code>CALLSIGN_swrlab.zip</code>.</li>
+  </ol>
+  Thank you for taking part.
+</div>
+
+</body>
+</html>

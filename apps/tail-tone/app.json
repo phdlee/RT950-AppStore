@@ -4,6 +4,22 @@
  "created": "2026-12-21T06:16:45Z",
  "versions": [
   {
+   "version": "3.5",
+   "published": "2026-12-22T10:14:49Z",
+   "issue": 114,
+   "by": "ba4qao",
+   "size": 23844,
+   "crc": "A9D9FEAD",
+   "sha256": "ebe39b4b515890633add704a639237028dc2f3af226c63f4d5d8af337e68ffbc",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png"
+   ],
+   "notes": "3.5 - dual watch removed. 3.4 borrowed the receiver to listen on A and B in turn; on one receiver that kept the squelch open, so the speaker hissed all the time. 3.5 does not touch the receiver at all: the squelch belongs to the radio again, so it opens on a signal and shuts again in silence.\n\nThe screen now shows ONE frequency / channel. The A/B key switches which slot is shown and used, so there is no second row to compare or be confused by.\n\nEverything else as in 3.3: one transmission with no break after the PTT release (the tail goes out before the radio drops), 500 % tail volume, the three built-in tails, each slot keeps its own last VFO frequency and channel over a restart, V/M switches between VFO and channel mode and comes back to its own frequency, the call sign is the radio's own, the S meter is measured against the learned noise floor (no bars and --- dBm while the squelch is shut), only the changed rows of the settings list are repainted so the panel does not flash, Basic Skin layout.",
+   "date": "2026-12-22"
+  },
+  {
    "version": "3.4",
    "published": "2026-12-21T14:47:08Z",
    "issue": 109,
@@ -38,5 +54,5 @@
    "date": "2026-12-21"
   }
  ],
- "updated": "2026-12-21T14:47:08Z"
+ "updated": "2026-12-22T10:14:49Z"
 }

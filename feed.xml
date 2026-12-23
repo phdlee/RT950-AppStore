@@ -1,21 +1,37 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>RT-950 App Store</title>
-<link href=""/>
-<updated>2026-12-22T13:39:50Z</updated>
-<id>rt950-appstore</id>
+<link href="https://phdlee.github.io/RT950-AppStore/"/>
+<updated>2026-12-23T14:14:07Z</updated>
+<id>https://phdlee.github.io/RT950-AppStore/</id>
+<entry>
+<title>Chengdu area FM stastions（CHN） 1</title>
+<link href="https://phdlee.github.io/RT950-AppStore/#/data/chengdu-area-fm-stastions-chn"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/data/chengdu-area-fm-stastions-chn/1</id>
+<updated>2026-12-23T14:14:07Z</updated>
+<author><name>Stinganran</name></author>
+<summary>27 FM stations, 87.7-107.6 MHz</summary>
+</entry>
+<entry>
+<title>SWR Lab 1.1</title>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/swr-lab"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/swr-lab/1.1</id>
+<updated>2026-12-22T14:32:21Z</updated>
+<author><name>phdlee</name></author>
+<summary>Beta test: type the SWR your meter shows, press RUN - the radio - SWR Lab beta: external meter data collection for future SWR meter. Emulator screenshots.</summary>
+</entry>
 <entry>
 <title>CEC Remote 2.5</title>
-<link href="#/app/cec-remote"/>
-<id>#/app/cec-remote/2.5</id>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/cec-remote"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/cec-remote/2.5</id>
 <updated>2026-12-22T13:38:59Z</updated>
 <author><name>phdlee</name></author>
 <summary>Remote transceiver: the Manager's web server, a browser on a PC - Public on the store with emulator screenshots (metadata 2.5; no app logic change).</summary>
 </entry>
 <entry>
 <title>Tail Tone 3.5</title>
-<link href="#/app/tail-tone"/>
-<id>#/app/tail-tone/3.5</id>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/tail-tone"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/tail-tone/3.5</id>
 <updated>2026-12-22T10:14:49Z</updated>
 <author><name>ba4qao</name></author>
 <summary>Tail tone, one frequency on screen, A/B switches it - 3.5 - dual watch removed. 3.4 borrowed the receiver to listen on A and B in turn; on one receiver that kept the squelch open, so the speaker hissed all the time. 3.5 does not touch the receiver at all: the squelch belongs to the radio again, so it opens on a signal and shuts again in silence.
@@ -26,8 +42,8 @@ Everything else as in 3.3: one transmission with no break after the PTT release 
 </entry>
 <entry>
 <title>ZoneFlash 1.5</title>
-<link href="#/app/zoneflash"/>
-<id>#/app/zoneflash/1.5</id>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/zoneflash"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/zoneflash/1.5</id>
 <updated>2026-12-21T20:13:40Z</updated>
 <author><name>sandrexx</name></author>
 <summary>Pick a zone, see its channels, jump to one - PF2 now goes back one step, like EXIT: channels &gt; zones &gt; out.
@@ -38,24 +54,24 @@ After the update, bind the key again: the radio drops the binding when a package
 </entry>
 <entry>
 <title>App Manager 1.5</title>
-<link href="#/app/app-manager"/>
-<id>#/app/app-manager/1.5</id>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/app-manager"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/app-manager/1.5</id>
 <updated>2026-12-21T17:18:11Z</updated>
 <author><name>phdlee</name></author>
 <summary>Apps in the radio: delete, empty data, defragment; share files - Public on the store with emulator screenshots (metadata 1.5; no app logic change).</summary>
 </entry>
 <entry>
 <title>ScanFlash 1.0</title>
-<link href="#/app/scanflash"/>
-<id>#/app/scanflash/1.0</id>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/scanflash"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/scanflash/1.0</id>
 <updated>2026-12-21T15:00:44Z</updated>
 <author><name>sandrexx</name></author>
 <summary>Signal bars and a list of who is talking - First release</summary>
 </entry>
 <entry>
 <title>Tail Tone 3.4</title>
-<link href="#/app/tail-tone"/>
-<id>#/app/tail-tone/3.4</id>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/tail-tone"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/tail-tone/3.4</id>
 <updated>2026-12-21T14:47:08Z</updated>
 <author><name>ba4qao</name></author>
 <summary>Tail tone, one frequency on screen, A/B switches it - 3.4 - A/B dual watch works again.
@@ -66,8 +82,8 @@ Unchanged: one transmission with no break after the PTT release, 500 % tail volu
 </entry>
 <entry>
 <title>Tail Tone 3.3</title>
-<link href="#/app/tail-tone"/>
-<id>#/app/tail-tone/3.3</id>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/tail-tone"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/tail-tone/3.3</id>
 <updated>2026-12-21T06:16:45Z</updated>
 <author><name>ba4qao</name></author>
 <summary>Tail tone, one frequency on screen, A/B switches it - - 记住 VFO 频率与信道（A/B 各自记忆，关机重启不丢）
@@ -77,188 +93,170 @@ Unchanged: one transmission with no break after the PTT release, 500 % tail volu
 </entry>
 <entry>
 <title>Yangzhou area FM stations (ZH) 1</title>
-<link href="#/data/yangzhou-area-fm-stations-zh"/>
-<id>#/data/yangzhou-area-fm-stations-zh/1</id>
+<link href="https://phdlee.github.io/RT950-AppStore/#/data/yangzhou-area-fm-stations-zh"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/data/yangzhou-area-fm-stations-zh/1</id>
 <updated>2026-12-20T13:27:18Z</updated>
 <author><name>ba4qao</name></author>
 <summary>13 FM stations, 87.4-103.5 MHz</summary>
 </entry>
 <entry>
 <title>1 · shared by BA4QAO · FM broadcast list 1</title>
-<link href="#/data/1-shared-by-ba4qao-fm-broadcast-list"/>
-<id>#/data/1-shared-by-ba4qao-fm-broadcast-list/1</id>
+<link href="https://phdlee.github.io/RT950-AppStore/#/data/1-shared-by-ba4qao-fm-broadcast-list"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/data/1-shared-by-ba4qao-fm-broadcast-list/1</id>
 <updated>2026-12-20T12:58:52Z</updated>
 <author><name>ba4qao</name></author>
 <summary>13 FM stations, 87.4-103.5 MHz</summary>
 </entry>
 <entry>
 <title>CrossFlash 1.0</title>
-<link href="#/app/crossflash"/>
-<id>#/app/crossflash/1.0</id>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/crossflash"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/crossflash/1.0</id>
 <updated>2026-12-20T09:35:50Z</updated>
 <author><name>sandrexx</name></author>
 <summary>Cross band relay between slots A and B - First release</summary>
 </entry>
 <entry>
 <title>SetupZH 1.1</title>
-<link href="#/app/setupzh"/>
-<id>#/app/setupzh/1.1</id>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/setupzh"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/setupzh/1.1</id>
 <updated>2026-12-19T21:11:02Z</updated>
 <author><name>phdlee</name></author>
 <summary>The radio's settings menu in Chinese - Updated translations (Setup menu).</summary>
 </entry>
 <entry>
 <title>SetupJA 1.1</title>
-<link href="#/app/setupja"/>
-<id>#/app/setupja/1.1</id>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/setupja"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/setupja/1.1</id>
 <updated>2026-12-19T21:10:14Z</updated>
 <author><name>phdlee</name></author>
 <summary>The radio's settings menu in Japanese - Updated translations (Setup menu).</summary>
 </entry>
 <entry>
 <title>SetupKR 1.1</title>
-<link href="#/app/setupkr"/>
-<id>#/app/setupkr/1.1</id>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/setupkr"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/setupkr/1.1</id>
 <updated>2026-12-19T21:09:26Z</updated>
 <author><name>phdlee</name></author>
 <summary>The radio's settings menu in Korean - Updated translations (Setup menu).</summary>
 </entry>
 <entry>
 <title>SetupVI 1.0</title>
-<link href="#/app/setupvi"/>
-<id>#/app/setupvi/1.0</id>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/setupvi"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/setupvi/1.0</id>
 <updated>2026-12-19T21:02:01Z</updated>
 <author><name>phdlee</name></author>
 <summary>The radio's settings menu in Vietnamese - Setup menu in VI (Basic Skin 1.29 strings).</summary>
 </entry>
 <entry>
 <title>SetupID 1.0</title>
-<link href="#/app/setupid"/>
-<id>#/app/setupid/1.0</id>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/setupid"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/setupid/1.0</id>
 <updated>2026-12-19T21:01:13Z</updated>
 <author><name>phdlee</name></author>
 <summary>The radio's settings menu in Indonesian - Setup menu in ID (Basic Skin 1.29 strings).</summary>
 </entry>
 <entry>
 <title>SetupPT 1.0</title>
-<link href="#/app/setuppt"/>
-<id>#/app/setuppt/1.0</id>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/setuppt"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/setuppt/1.0</id>
 <updated>2026-12-19T21:00:09Z</updated>
 <author><name>phdlee</name></author>
 <summary>The radio's settings menu in Portuguese - Setup menu in PT (Basic Skin 1.29 strings).</summary>
 </entry>
 <entry>
 <title>SetupPL 1.0</title>
-<link href="#/app/setuppl"/>
-<id>#/app/setuppl/1.0</id>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/setuppl"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/setuppl/1.0</id>
 <updated>2026-12-19T20:59:21Z</updated>
 <author><name>phdlee</name></author>
 <summary>The radio's settings menu in Polish - Setup menu in PL (Basic Skin 1.29 strings).</summary>
 </entry>
 <entry>
 <title>SetupTR 1.0</title>
-<link href="#/app/setuptr"/>
-<id>#/app/setuptr/1.0</id>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/setuptr"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/setuptr/1.0</id>
 <updated>2026-12-19T20:58:48Z</updated>
 <author><name>phdlee</name></author>
 <summary>The radio's settings menu in Turkish - Setup menu in TR (Basic Skin 1.29 strings).</summary>
 </entry>
 <entry>
 <title>SetupUK 1.0</title>
-<link href="#/app/setupuk"/>
-<id>#/app/setupuk/1.0</id>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/setupuk"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/setupuk/1.0</id>
 <updated>2026-12-19T20:57:58Z</updated>
 <author><name>phdlee</name></author>
 <summary>The radio's settings menu in Ukrainian - Setup menu in UK (Basic Skin 1.29 strings).</summary>
 </entry>
 <entry>
 <title>SetupRU 1.0</title>
-<link href="#/app/setupru"/>
-<id>#/app/setupru/1.0</id>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/setupru"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/setupru/1.0</id>
 <updated>2026-12-19T20:57:10Z</updated>
 <author><name>phdlee</name></author>
 <summary>The radio's settings menu in Russian - Setup menu in RU (Basic Skin 1.29 strings).</summary>
 </entry>
 <entry>
 <title>SetupJA 1.0</title>
-<link href="#/app/setupja"/>
-<id>#/app/setupja/1.0</id>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/setupja"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/setupja/1.0</id>
 <updated>2026-12-19T20:56:36Z</updated>
 <author><name>phdlee</name></author>
 <summary>The radio's settings menu in Japanese - Setup menu in JA (Basic Skin 1.29 strings).</summary>
 </entry>
 <entry>
 <title>SetupZH 1.0</title>
-<link href="#/app/setupzh"/>
-<id>#/app/setupzh/1.0</id>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/setupzh"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/setupzh/1.0</id>
 <updated>2026-12-19T20:56:03Z</updated>
 <author><name>phdlee</name></author>
 <summary>The radio's settings menu in Chinese - Setup menu in ZH (Basic Skin 1.29 strings).</summary>
 </entry>
 <entry>
 <title>SetupKR 1.0</title>
-<link href="#/app/setupkr"/>
-<id>#/app/setupkr/1.0</id>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/setupkr"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/setupkr/1.0</id>
 <updated>2026-12-19T20:55:30Z</updated>
 <author><name>phdlee</name></author>
 <summary>The radio's settings menu in Korean - Setup menu in KR (Basic Skin 1.29 strings).</summary>
 </entry>
 <entry>
 <title>SetupNL 1.0</title>
-<link href="#/app/setupnl"/>
-<id>#/app/setupnl/1.0</id>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/setupnl"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/setupnl/1.0</id>
 <updated>2026-12-19T20:54:42Z</updated>
 <author><name>phdlee</name></author>
 <summary>The radio's settings menu in Dutch - Setup menu in NL (Basic Skin 1.29 strings).</summary>
 </entry>
 <entry>
 <title>SetupIT 1.0</title>
-<link href="#/app/setupit"/>
-<id>#/app/setupit/1.0</id>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/setupit"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/setupit/1.0</id>
 <updated>2026-12-19T20:53:54Z</updated>
 <author><name>phdlee</name></author>
 <summary>The radio's settings menu in Italian - Setup menu in IT (Basic Skin 1.29 strings).</summary>
 </entry>
 <entry>
 <title>SetupFR 1.0</title>
-<link href="#/app/setupfr"/>
-<id>#/app/setupfr/1.0</id>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/setupfr"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/setupfr/1.0</id>
 <updated>2026-12-19T20:53:05Z</updated>
 <author><name>phdlee</name></author>
 <summary>The radio's settings menu in French - Setup menu in FR (Basic Skin 1.29 strings).</summary>
 </entry>
 <entry>
 <title>SetupES 1.0</title>
-<link href="#/app/setupes"/>
-<id>#/app/setupes/1.0</id>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/setupes"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/setupes/1.0</id>
 <updated>2026-12-19T20:52:17Z</updated>
 <author><name>phdlee</name></author>
 <summary>The radio's settings menu in Spanish - Setup menu in ES (Basic Skin 1.29 strings).</summary>
 </entry>
 <entry>
 <title>SetupDE 1.0</title>
-<link href="#/app/setupde"/>
-<id>#/app/setupde/1.0</id>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/setupde"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/setupde/1.0</id>
 <updated>2026-12-19T20:51:29Z</updated>
 <author><name>phdlee</name></author>
 <summary>The radio's settings menu in German - Setup menu in DE (Basic Skin 1.29 strings).</summary>
-</entry>
-<entry>
-<title>SetupEN 1.0</title>
-<link href="#/app/setupen"/>
-<id>#/app/setupen/1.0</id>
-<updated>2026-12-19T20:50:55Z</updated>
-<author><name>phdlee</name></author>
-<summary>The radio's settings menu in English - Setup menu in EN (Basic Skin 1.29 strings).</summary>
-</entry>
-<entry>
-<title>Dock Hero 1.2</title>
-<link href="#/app/dock-hero"/>
-<id>#/app/dock-hero/1.2</id>
-<updated>2026-12-19T11:22:47Z</updated>
-<author><name>BG4JQQ</name></author>
-<summary>Dock Hero (app) - Dock Hero 1.2 — a Mario-style side-scrolling platform game for the Dock. Six levels: walk left and right, jump on top of the walkers to squash them, collect coins, hit the question blocks from below, and reach the flag at the end of each level.
-
-Controls: LEFT/RIGHT walk, UP or MENU jumps (hold the key for a higher jump), DOWN drops faster, V/M pauses, EXIT goes back to the title screen (press 1..6 on the title screen to start a level directly).</summary>
 </entry>
 </feed>

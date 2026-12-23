@@ -1,0 +1,45 @@
+{
+ "slug": "chengdu-area-fm-stastions-chn",
+ "owner": "Stinganran",
+ "created": "2026-12-23T14:14:07Z",
+ "versions": [
+  {
+   "version": "1",
+   "published": "2026-12-23T14:14:07Z",
+   "issue": 116,
+   "by": "Stinganran",
+   "file": "fmlist.db",
+   "name": "fmlist.db",
+   "size": 872,
+   "sha256": "1a450717103b66203d1e910c3c42eb4107c29cc3f9d8cb53cd0e231634322979",
+   "format": "fmlist",
+   "label": "FM broadcast list",
+   "target": "fmlist.db",
+   "type": 13,
+   "compress": false,
+   "records": 27,
+   "summary": "27 FM stations, 87.7-107.6 MHz",
+   "notes": "",
+   "extra": [
+    {
+     "file": "fmprog.db",
+     "name": "fmprog.db",
+     "size": 2080,
+     "sha256": "33801024b33198548cf399433b9f3d211f610487e342a7dd3dc196b0a568e8b3",
+     "format": "fmguide",
+     "label": "FM programme guide",
+     "target": "fmprog.db",
+     "type": 2,
+     "compress": false,
+     "records": 43,
+     "summary": "43 programmes of 2 stations, language zh"
+    }
+   ]
+  }
+ ],
+ "title": "Chengdu area FM stastions（CHN）",
+ "category": "fm",
+ "region": "China - Chengdu",
+ "desc": "27 个 FM 电台 及其节目指南（43 个节目），名称为中文 Chinese。来源：",
+ "updated": "2026-12-23T14:14:07Z"
+}

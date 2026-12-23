@@ -1,0 +1,28 @@
+{
+ "slug": "triflash-skin",
+ "owner": "sandrexx",
+ "created": "2026-12-23T21:04:21Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-23T21:04:21Z",
+   "issue": 119,
+   "by": "sandrexx",
+   "size": 31152,
+   "crc": "A8023CEB",
+   "sha256": "dc18974a336d8211d8f6f597f23c3325485cb6823c7d4838d17f9884a420c63d",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "First release",
+   "date": "2026-12-23"
+  }
+ ],
+ "updated": "2026-12-23T21:04:21Z",
+ "source": "https://github.com/sandrexx/TriFlashSkin"
+}

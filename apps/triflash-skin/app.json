@@ -4,6 +4,25 @@
  "created": "2026-12-23T21:04:21Z",
  "versions": [
   {
+   "version": "1.1",
+   "published": "2026-12-23T21:15:05Z",
+   "issue": 120,
+   "by": "sandrexx",
+   "size": 31152,
+   "crc": "72815587",
+   "sha256": "39b92cc5fca771cae9cae469997c266b6811fe832b7fa3e8f66c6b8cfe2f1161",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "New icon",
+   "date": "2026-12-23"
+  },
+  {
    "version": "1.0",
    "published": "2026-12-23T21:04:21Z",
    "issue": 119,
@@ -23,6 +42,6 @@
    "date": "2026-12-23"
   }
  ],
- "updated": "2026-12-23T21:04:21Z",
+ "updated": "2026-12-23T21:15:05Z",
  "source": "https://github.com/sandrexx/TriFlashSkin"
 }

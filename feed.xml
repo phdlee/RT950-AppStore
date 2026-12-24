@@ -2,8 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>RT-950 App Store</title>
 <link href="https://phdlee.github.io/RT950-AppStore/"/>
-<updated>2026-12-24T05:17:28Z</updated>
+<updated>2026-12-24T06:08:43Z</updated>
 <id>https://phdlee.github.io/RT950-AppStore/</id>
+<entry>
+<title>Tail Tone 4.1</title>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/tail-tone"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/tail-tone/4.1</id>
+<updated>2026-12-24T06:08:43Z</updated>
+<author><name>ba4qao</name></author>
+<summary>TriFlash look, two slots A/B, tail tone on PTT release - Version 4.1 fixes the two things you saw on 4.0. The screen no longer flickers: the meter was repainting both 240 px cards three times a second, now only the 12 bars and the S reading move inside a 135 x 15 px window, and while the PTT is down only the moving part of the strip is redrawn. A slot keeps its last real reading for four seconds, so the carrier you see on B does not vanish the moment the receiver goes back to A, and a slot the Dock really hears is shown even when it is not the selected one. The window no longer eats the R of RX or the S of SIMPLEX. Everything else is 4.0: TriFlash face with A and B only, one transmission that never breaks after the PTT release, 500 % tail volume, ten colour themes.</summary>
+</entry>
 <entry>
 <title>Tail Tone 4.0</title>
 <link href="https://phdlee.github.io/RT950-AppStore/#/app/tail-tone"/>
@@ -250,13 +258,5 @@ Unchanged: one transmission with no break after the PTT release, 500 % tail volu
 <updated>2026-12-19T20:54:42Z</updated>
 <author><name>phdlee</name></author>
 <summary>The radio's settings menu in Dutch - Setup menu in NL (Basic Skin 1.29 strings).</summary>
-</entry>
-<entry>
-<title>SetupIT 1.0</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/setupit"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/setupit/1.0</id>
-<updated>2026-12-19T20:53:54Z</updated>
-<author><name>phdlee</name></author>
-<summary>The radio's settings menu in Italian - Setup menu in IT (Basic Skin 1.29 strings).</summary>
 </entry>
 </feed>

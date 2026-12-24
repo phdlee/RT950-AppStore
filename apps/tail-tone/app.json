@@ -4,6 +4,22 @@
  "created": "2026-12-21T06:16:45Z",
  "versions": [
   {
+   "version": "4.1",
+   "published": "2026-12-24T06:08:43Z",
+   "issue": 126,
+   "by": "ba4qao",
+   "size": 30320,
+   "crc": "C680CB67",
+   "sha256": "b5aa6a997aa2ba7cc1dc4bff206a95dbbbe78381a37ff2751543ba6e96a5ae44",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png"
+   ],
+   "notes": "Version 4.1 fixes the two things you saw on 4.0. The screen no longer flickers: the meter was repainting both 240 px cards three times a second, now only the 12 bars and the S reading move inside a 135 x 15 px window, and while the PTT is down only the moving part of the strip is redrawn. A slot keeps its last real reading for four seconds, so the carrier you see on B does not vanish the moment the receiver goes back to A, and a slot the Dock really hears is shown even when it is not the selected one. The window no longer eats the R of RX or the S of SIMPLEX. Everything else is 4.0: TriFlash face with A and B only, one transmission that never breaks after the PTT release, 500 % tail volume, ten colour themes.",
+   "date": "2026-12-24"
+  },
+  {
    "version": "4.0",
    "published": "2026-12-24T05:17:28Z",
    "issue": 125,
@@ -70,6 +86,6 @@
    "date": "2026-12-21"
   }
  ],
- "updated": "2026-12-24T05:17:28Z",
+ "updated": "2026-12-24T06:08:43Z",
  "source": "https://github.com/phdlee/RT950-AppStore"
 }

@@ -4,6 +4,22 @@
  "created": "2026-12-21T06:16:45Z",
  "versions": [
   {
+   "version": "4.3",
+   "published": "2026-12-24T06:27:50Z",
+   "issue": 127,
+   "by": "ba4qao",
+   "size": 31212,
+   "crc": "1D40AD5C",
+   "sha256": "027a1c64588a0b01bcd26154181ee797851a0e366e1b2864b36cf68d0ffec304",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png"
+   ],
+   "notes": "A/B dual watch: the receiver now walks A and B (400 ms each) and holds on whichever channel opens the squelch first (1.2 s hang) - the stock dual watch. Long press AB or Settings > Dual A/B switches it off; a transmission always goes out on the row the screen has selected.\n\nFlicker fixed: every band (card, strip, tabs, pages, settings) is now drawn into the Dock canvas and pushed to the panel in one go, so no key press and no page change flashes any more.\n\nThe other slot no longer shows a made-up reading: only the slot the receiver is really listening to is metered (as in 4.0).",
+   "date": "2026-12-24"
+  },
+  {
    "version": "4.1",
    "published": "2026-12-24T06:08:43Z",
    "issue": 126,
@@ -86,6 +102,6 @@
    "date": "2026-12-21"
   }
  ],
- "updated": "2026-12-24T06:08:43Z",
+ "updated": "2026-12-24T06:27:50Z",
  "source": "https://github.com/phdlee/RT950-AppStore"
 }

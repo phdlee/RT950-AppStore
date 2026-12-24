@@ -2,17 +2,17 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>RT-950 App Store</title>
 <link href="https://phdlee.github.io/RT950-AppStore/"/>
-<updated>2026-12-24T07:46:22Z</updated>
+<updated>2026-12-24T07:49:06Z</updated>
 <id>https://phdlee.github.io/RT950-AppStore/</id>
 <entry>
 <title>Tail Tone 4.5</title>
 <link href="https://phdlee.github.io/RT950-AppStore/#/app/tail-tone"/>
 <id>https://phdlee.github.io/RT950-AppStore/#/app/tail-tone/4.5</id>
-<updated>2026-12-24T07:46:22Z</updated>
+<updated>2026-12-24T07:49:06Z</updated>
 <author><name>ba4qao</name></author>
 <summary>TriFlash look, two slots A/B with dual watch, tail tone on PTT - **4.5 更新日志（中文）**
 
-- **商店展示截图换成当前界面**：主界面 A/B 双卡、切到 B 信道、菜单 Tail power B、菜单 Tail power A、发射尾音态，共 5 张。
+- **商店展示截图换成当前界面（5 张）**：A 信道待机（Power High）、B 信道接收（绿框 RX）、A 信道发射尾音（红框 TX）、菜单 Tail power B = High、菜单 Tail power A = Low。
 - **App 功能与 4.4 完全相同**，没有改动任何逻辑：
   - 功率按信道独立，A/B 各存一份，菜单只改当前选中那一路，行名显示 Tail power A / Tail power B；
   - 改完立即写入对应信道的电台参数并保持，松 PTT 用这一路的功率发尾音；

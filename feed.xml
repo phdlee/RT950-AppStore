@@ -2,8 +2,24 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>RT-950 App Store</title>
 <link href="https://phdlee.github.io/RT950-AppStore/"/>
-<updated>2026-12-24T07:35:02Z</updated>
+<updated>2026-12-24T07:46:22Z</updated>
 <id>https://phdlee.github.io/RT950-AppStore/</id>
+<entry>
+<title>Tail Tone 4.5</title>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/tail-tone"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/tail-tone/4.5</id>
+<updated>2026-12-24T07:46:22Z</updated>
+<author><name>ba4qao</name></author>
+<summary>TriFlash look, two slots A/B with dual watch, tail tone on PTT - **4.5 更新日志（中文）**
+
+- **商店展示截图换成当前界面**：主界面 A/B 双卡、切到 B 信道、菜单 Tail power B、菜单 Tail power A、发射尾音态，共 5 张。
+- **App 功能与 4.4 完全相同**，没有改动任何逻辑：
+  - 功率按信道独立，A/B 各存一份，菜单只改当前选中那一路，行名显示 Tail power A / Tail power B；
+  - 改完立即写入对应信道的电台参数并保持，松 PTT 用这一路的功率发尾音；
+  - 主界面 POWER 格与菜单同源；静止时不再自己 A/B 跳槽；接收绿框只在真有场强时亮；
+  - 设置页有 Power A / Power B 两项，重启后保留；
+  - 尾音逻辑不变：松开 PTT 后一路发射不断直到尾音结束，500% 音量，A/B 键切信道，双守候可选。</summary>
+</entry>
 <entry>
 <title>Tail Tone 4.4</title>
 <link href="https://phdlee.github.io/RT950-AppStore/#/app/tail-tone"/>
@@ -261,13 +277,5 @@ Unchanged: one transmission with no break after the PTT release, 500 % tail volu
 <updated>2026-12-19T20:56:36Z</updated>
 <author><name>phdlee</name></author>
 <summary>The radio's settings menu in Japanese - Setup menu in JA (Basic Skin 1.29 strings).</summary>
-</entry>
-<entry>
-<title>SetupZH 1.0</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/setupzh"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/setupzh/1.0</id>
-<updated>2026-12-19T20:56:03Z</updated>
-<author><name>phdlee</name></author>
-<summary>The radio's settings menu in Chinese - Setup menu in ZH (Basic Skin 1.29 strings).</summary>
 </entry>
 </feed>

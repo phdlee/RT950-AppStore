@@ -4,6 +4,22 @@
  "created": "2026-12-21T06:16:45Z",
  "versions": [
   {
+   "version": "4.0",
+   "published": "2026-12-24T05:17:28Z",
+   "issue": 125,
+   "by": "ba4qao",
+   "size": 29508,
+   "crc": "8557C522",
+   "sha256": "b55a6ea8f96621927a51bb65ff07d5d2305c44c12469e5c84522904c1e1ea353",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png"
+   ],
+   "notes": "Version 4.0: the screen is now the TriFlash Skin look (IZ8UYT Sandro, GPL v3), cut down to the two slots A and B - no C. Two equal rows with the 38 px frequency, band, mode, width, squelch, step, signal bars, shift and tone; green = receiving, red = transmitting, the selected row takes the theme colour. Tabs RADIO / TAIL / INFO: # walks the pages, < > pick a tile, UP / DOWN change it, MENU = settings, EXIT = back. Ten colour themes. The tail tone is unchanged: one transmission, no break after the PTT release, 500 % volume, each slot keeps its own VFO / channel.",
+   "date": "2026-12-24"
+  },
+  {
    "version": "3.5",
    "published": "2026-12-22T10:14:49Z",
    "issue": 114,
@@ -54,5 +70,6 @@
    "date": "2026-12-21"
   }
  ],
- "updated": "2026-12-22T10:14:49Z"
+ "updated": "2026-12-24T05:17:28Z",
+ "source": "https://github.com/phdlee/RT950-AppStore"
 }

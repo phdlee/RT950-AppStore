@@ -2,8 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>RT-950 App Store</title>
 <link href="https://phdlee.github.io/RT950-AppStore/"/>
-<updated>2026-12-23T21:15:05Z</updated>
+<updated>2026-12-24T05:17:28Z</updated>
 <id>https://phdlee.github.io/RT950-AppStore/</id>
+<entry>
+<title>Tail Tone 4.0</title>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/tail-tone"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/tail-tone/4.0</id>
+<updated>2026-12-24T05:17:28Z</updated>
+<author><name>ba4qao</name></author>
+<summary>TriFlash look, two slots A/B, tail tone on PTT release - Version 4.0: the screen is now the TriFlash Skin look (IZ8UYT Sandro, GPL v3), cut down to the two slots A and B - no C. Two equal rows with the 38 px frequency, band, mode, width, squelch, step, signal bars, shift and tone; green = receiving, red = transmitting, the selected row takes the theme colour. Tabs RADIO / TAIL / INFO: # walks the pages, &lt; &gt; pick a tile, UP / DOWN change it, MENU = settings, EXIT = back. Ten colour themes. The tail tone is unchanged: one transmission, no break after the PTT release, 500 % volume, each slot keeps its own VFO / channel.</summary>
+</entry>
 <entry>
 <title>TriFlash Skin 1.1</title>
 <link href="https://phdlee.github.io/RT950-AppStore/#/app/triflash-skin"/>
@@ -50,7 +58,7 @@
 <id>https://phdlee.github.io/RT950-AppStore/#/app/tail-tone/3.5</id>
 <updated>2026-12-22T10:14:49Z</updated>
 <author><name>ba4qao</name></author>
-<summary>Tail tone, one frequency on screen, A/B switches it - 3.5 - dual watch removed. 3.4 borrowed the receiver to listen on A and B in turn; on one receiver that kept the squelch open, so the speaker hissed all the time. 3.5 does not touch the receiver at all: the squelch belongs to the radio again, so it opens on a signal and shuts again in silence.
+<summary>TriFlash look, two slots A/B, tail tone on PTT release - 3.5 - dual watch removed. 3.4 borrowed the receiver to listen on A and B in turn; on one receiver that kept the squelch open, so the speaker hissed all the time. 3.5 does not touch the receiver at all: the squelch belongs to the radio again, so it opens on a signal and shuts again in silence.
 
 The screen now shows ONE frequency / channel. The A/B key switches which slot is shown and used, so there is no second row to compare or be confused by.
 
@@ -90,7 +98,7 @@ After the update, bind the key again: the radio drops the binding when a package
 <id>https://phdlee.github.io/RT950-AppStore/#/app/tail-tone/3.4</id>
 <updated>2026-12-21T14:47:08Z</updated>
 <author><name>ba4qao</name></author>
-<summary>Tail tone, one frequency on screen, A/B switches it - 3.4 - A/B dual watch works again.
+<summary>TriFlash look, two slots A/B, tail tone on PTT release - 3.4 - A/B dual watch works again.
 
 The Dock's own watch engine only runs on the Dock's own main screen, so any app on the screen left A/B reception dead - that is why 3.3 could not do dual watch at all. This version runs the round itself: with Radio &gt; dual watch on, the app takes the receiver to the other slot for 0.26 s, hands it back, and stays wherever the squelch opens, with a 1.4 s hang after a signal closes. The tab of the slot on the air turns teal, the second row shows DW, the S meter follows the slot being heard, and a PTT pressed while the other slot is open answers there. The round pauses while the tail tone is on the air.
 
@@ -102,7 +110,7 @@ Unchanged: one transmission with no break after the PTT release, 500 % tail volu
 <id>https://phdlee.github.io/RT950-AppStore/#/app/tail-tone/3.3</id>
 <updated>2026-12-21T06:16:45Z</updated>
 <author><name>ba4qao</name></author>
-<summary>Tail tone, one frequency on screen, A/B switches it - - 记住 VFO 频率与信道（A/B 各自记忆，关机重启不丢）
+<summary>TriFlash look, two slots A/B, tail tone on PTT release - - 记住 VFO 频率与信道（A/B 各自记忆，关机重启不丢）
 - 信道模式（MR）切回 VFO 时回到自己上次的频率
 - 呼号改为读取电台里设置的 Callsign，不再写死
 - 其余同 3.2：松 PTT 不断开发射、尾音播完自动关射频；A/B 切槽；V/M 切模式；旋钮调频/调信道；&lt; &gt; 调参；S 表按噪声底相对显示；尾音音量 500%</summary>
@@ -250,13 +258,5 @@ Unchanged: one transmission with no break after the PTT release, 500 % tail volu
 <updated>2026-12-19T20:53:54Z</updated>
 <author><name>phdlee</name></author>
 <summary>The radio's settings menu in Italian - Setup menu in IT (Basic Skin 1.29 strings).</summary>
-</entry>
-<entry>
-<title>SetupFR 1.0</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/setupfr"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/setupfr/1.0</id>
-<updated>2026-12-19T20:53:05Z</updated>
-<author><name>phdlee</name></author>
-<summary>The radio's settings menu in French - Setup menu in FR (Basic Skin 1.29 strings).</summary>
 </entry>
 </feed>

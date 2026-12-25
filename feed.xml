@@ -2,13 +2,13 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>RT-950 App Store</title>
 <link href="https://phdlee.github.io/RT950-AppStore/"/>
-<updated>2026-12-25T16:22:44Z</updated>
+<updated>2026-12-25T16:33:33Z</updated>
 <id>https://phdlee.github.io/RT950-AppStore/</id>
 <entry>
 <title>Smart Scanner 0.34</title>
 <link href="https://phdlee.github.io/RT950-AppStore/#/app/smart-scanner"/>
 <id>https://phdlee.github.io/RT950-AppStore/#/app/smart-scanner/0.34</id>
-<updated>2026-12-25T16:22:44Z</updated>
+<updated>2026-12-25T16:33:33Z</updated>
 <author><name>M7HNF-Ian</name></author>
 <summary>Scan memory zones, with two watched channels - First release (0.34 beta).
 - Scan one zone, several or all, with the zone being scanned shown by name.

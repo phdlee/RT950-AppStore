@@ -5,8 +5,8 @@
  "versions": [
   {
    "version": "0.34",
-   "published": "2026-12-25T16:22:44Z",
-   "issue": 171,
+   "published": "2026-12-25T16:33:33Z",
+   "issue": 172,
    "by": "M7HNF-Ian",
    "size": 43844,
    "crc": "FB0F6756",
@@ -23,6 +23,6 @@
    "date": "2026-12-25"
   }
  ],
- "updated": "2026-12-25T16:22:44Z",
+ "updated": "2026-12-25T16:33:33Z",
  "source": "https://github.com/M7HNF-Ian/rt950-smart-scanner"
 }

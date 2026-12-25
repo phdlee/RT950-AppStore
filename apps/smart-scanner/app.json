@@ -1,0 +1,28 @@
+{
+ "slug": "smart-scanner",
+ "owner": "M7HNF-Ian",
+ "created": "2026-12-25T16:22:44Z",
+ "versions": [
+  {
+   "version": "0.34",
+   "published": "2026-12-25T16:22:44Z",
+   "issue": 171,
+   "by": "M7HNF-Ian",
+   "size": 43844,
+   "crc": "FB0F6756",
+   "sha256": "fc07f8eff0e82cbdda640c469aed4b054c16fb31b06bef0bf90665d726dec2a4",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "First release (0.34 beta).\n- Scan one zone, several or all, with the zone being scanned shown by name.\n- Two watched channels, each set to W (watch, never stops the scan) or P (priority, takes the receiver).\n- FM watched channels on the other band heard live on the second receiver.\n- Stations-heard list.\n- Lower side key blanks the screen while it keeps scanning.\n- Receive only.",
+   "date": "2026-12-25"
+  }
+ ],
+ "updated": "2026-12-25T16:22:44Z",
+ "source": "https://github.com/M7HNF-Ian/rt950-smart-scanner"
+}

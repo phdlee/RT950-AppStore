@@ -2,8 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>RT-950 App Store</title>
 <link href="https://phdlee.github.io/RT950-AppStore/"/>
-<updated>2026-12-24T07:49:06Z</updated>
+<updated>2026-12-25T16:22:44Z</updated>
 <id>https://phdlee.github.io/RT950-AppStore/</id>
+<entry>
+<title>Smart Scanner 0.34</title>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/smart-scanner"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/smart-scanner/0.34</id>
+<updated>2026-12-25T16:22:44Z</updated>
+<author><name>M7HNF-Ian</name></author>
+<summary>Scan memory zones, with two watched channels - First release (0.34 beta).
+- Scan one zone, several or all, with the zone being scanned shown by name.
+- Two watched channels, each set to W (watch, never stops the scan) or P (priority, takes the receiver).
+- FM watched channels on the other band heard live on the second receiver.
+- Stations-heard list.
+- Lower side key blanks the screen while it keeps scanning.
+- Receive only.</summary>
+</entry>
 <entry>
 <title>Tail Tone 4.5</title>
 <link href="https://phdlee.github.io/RT950-AppStore/#/app/tail-tone"/>
@@ -269,13 +283,5 @@ Unchanged: one transmission with no break after the PTT release, 500 % tail volu
 <updated>2026-12-19T20:57:10Z</updated>
 <author><name>phdlee</name></author>
 <summary>The radio's settings menu in Russian - Setup menu in RU (Basic Skin 1.29 strings).</summary>
-</entry>
-<entry>
-<title>SetupJA 1.0</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/setupja"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/setupja/1.0</id>
-<updated>2026-12-19T20:56:36Z</updated>
-<author><name>phdlee</name></author>
-<summary>The radio's settings menu in Japanese - Setup menu in JA (Basic Skin 1.29 strings).</summary>
 </entry>
 </feed>

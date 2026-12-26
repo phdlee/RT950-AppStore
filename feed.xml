@@ -2,8 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>RT-950 App Store</title>
 <link href="https://phdlee.github.io/RT950-AppStore/"/>
-<updated>2026-12-25T16:33:33Z</updated>
+<updated>2026-12-26T08:33:02Z</updated>
 <id>https://phdlee.github.io/RT950-AppStore/</id>
+<entry>
+<title>Zone Scanner 1.0</title>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/zone-scanner"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/zone-scanner/1.0</id>
+<updated>2026-12-26T08:33:02Z</updated>
+<author><name>sandrexx</name></author>
+<summary>Searches your memory zones, stops where somebody talks - First release</summary>
+</entry>
 <entry>
 <title>Smart Scanner 0.34</title>
 <link href="https://phdlee.github.io/RT950-AppStore/#/app/smart-scanner"/>
@@ -275,13 +283,5 @@ Unchanged: one transmission with no break after the PTT release, 500 % tail volu
 <updated>2026-12-19T20:57:58Z</updated>
 <author><name>phdlee</name></author>
 <summary>The radio's settings menu in Ukrainian - Setup menu in UK (Basic Skin 1.29 strings).</summary>
-</entry>
-<entry>
-<title>SetupRU 1.0</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/setupru"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/setupru/1.0</id>
-<updated>2026-12-19T20:57:10Z</updated>
-<author><name>phdlee</name></author>
-<summary>The radio's settings menu in Russian - Setup menu in RU (Basic Skin 1.29 strings).</summary>
 </entry>
 </feed>

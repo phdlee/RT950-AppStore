@@ -1,0 +1,28 @@
+{
+ "slug": "zone-scanner",
+ "owner": "sandrexx",
+ "created": "2026-12-26T08:33:02Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-26T08:33:02Z",
+   "issue": 173,
+   "by": "sandrexx",
+   "size": 19932,
+   "crc": "42862AB0",
+   "sha256": "152107befe67569126d04747fd8969c4ff0efc6021a66f5d7fc609d96421cac0",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "First release",
+   "date": "2026-12-26"
+  }
+ ],
+ "updated": "2026-12-26T08:33:02Z",
+ "source": "https://github.com/sandrexx/ZoneScanner"
+}

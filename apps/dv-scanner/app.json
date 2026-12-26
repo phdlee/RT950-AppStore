@@ -81,5 +81,6 @@
   }
  ],
  "updated": "2026-12-15T16:48:49Z",
- "source": "https://github.com/phdlee/RT950-AppStore/tree/main/source/dv-scanner"
+ "source": "https://github.com/phdlee/RT950-AppStore/tree/main/source/dv-scanner",
+ "hidden": true
 }

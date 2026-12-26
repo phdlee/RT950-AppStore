@@ -4,6 +4,25 @@
  "created": "2026-12-25T16:22:44Z",
  "versions": [
   {
+   "version": "0.35",
+   "published": "2026-12-26T17:11:15Z",
+   "issue": 175,
+   "by": "M7HNF-Ian",
+   "size": 54016,
+   "crc": "324C25F9",
+   "sha256": "a3bcc92b0e1116a3e4ee7db205811c1a672d645bb0cc79793e0d481c73c14bea",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "0.35 beta.\n- Weak FM signals are now caught: each channel gets a longer look every fourth pass, and channels that open late get more time from then on (found scanning PMR).\n- Languages: English, Italiano, Deutsch, Español (System Settings > Apps > Smart Scanner > Language). Translation fixes welcome.",
+   "date": "2026-12-26"
+  },
+  {
    "version": "0.34",
    "published": "2026-12-25T16:33:33Z",
    "issue": 172,
@@ -23,6 +42,6 @@
    "date": "2026-12-25"
   }
  ],
- "updated": "2026-12-25T16:33:33Z",
+ "updated": "2026-12-26T17:11:15Z",
  "source": "https://github.com/M7HNF-Ian/rt950-smart-scanner"
 }

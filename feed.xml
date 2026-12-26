@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>RT-950 App Store</title>
-<link href="https://phdlee.github.io/RT950-AppStore/"/>
-<updated>2026-12-26T08:33:02Z</updated>
-<id>https://phdlee.github.io/RT950-AppStore/</id>
+<link href=""/>
+<updated>2026-12-26T11:37:57Z</updated>
+<id>rt950-appstore</id>
 <entry>
 <title>Zone Scanner 1.0</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/zone-scanner"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/zone-scanner/1.0</id>
+<link href="#/app/zone-scanner"/>
+<id>#/app/zone-scanner/1.0</id>
 <updated>2026-12-26T08:33:02Z</updated>
 <author><name>sandrexx</name></author>
 <summary>Searches your memory zones, stops where somebody talks - First release</summary>
 </entry>
 <entry>
 <title>Smart Scanner 0.34</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/smart-scanner"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/smart-scanner/0.34</id>
+<link href="#/app/smart-scanner"/>
+<id>#/app/smart-scanner/0.34</id>
 <updated>2026-12-25T16:33:33Z</updated>
 <author><name>M7HNF-Ian</name></author>
 <summary>Scan memory zones, with two watched channels - First release (0.34 beta).
@@ -28,8 +28,8 @@
 </entry>
 <entry>
 <title>Tail Tone 4.5</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/tail-tone"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/tail-tone/4.5</id>
+<link href="#/app/tail-tone"/>
+<id>#/app/tail-tone/4.5</id>
 <updated>2026-12-24T07:49:06Z</updated>
 <author><name>ba4qao</name></author>
 <summary>TriFlash look, two slots A/B with dual watch, tail tone on PTT - **4.5 更新日志（中文）**
@@ -44,8 +44,8 @@
 </entry>
 <entry>
 <title>Tail Tone 4.4</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/tail-tone"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/tail-tone/4.4</id>
+<link href="#/app/tail-tone"/>
+<id>#/app/tail-tone/4.4</id>
 <updated>2026-12-24T07:35:02Z</updated>
 <author><name>ba4qao</name></author>
 <summary>TriFlash look, two slots A/B with dual watch, tail tone on PTT - **4.4 更新日志（中文）**
@@ -59,8 +59,8 @@
 </entry>
 <entry>
 <title>Tail Tone 4.3</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/tail-tone"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/tail-tone/4.3</id>
+<link href="#/app/tail-tone"/>
+<id>#/app/tail-tone/4.3</id>
 <updated>2026-12-24T06:27:50Z</updated>
 <author><name>ba4qao</name></author>
 <summary>TriFlash look, two slots A/B with dual watch, tail tone on PTT - A/B dual watch: the receiver now walks A and B (400 ms each) and holds on whichever channel opens the squelch first (1.2 s hang) - the stock dual watch. Long press AB or Settings &gt; Dual A/B switches it off; a transmission always goes out on the row the screen has selected.
@@ -71,64 +71,64 @@ The other slot no longer shows a made-up reading: only the slot the receiver is 
 </entry>
 <entry>
 <title>Tail Tone 4.1</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/tail-tone"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/tail-tone/4.1</id>
+<link href="#/app/tail-tone"/>
+<id>#/app/tail-tone/4.1</id>
 <updated>2026-12-24T06:08:43Z</updated>
 <author><name>ba4qao</name></author>
 <summary>TriFlash look, two slots A/B with dual watch, tail tone on PTT - Version 4.1 fixes the two things you saw on 4.0. The screen no longer flickers: the meter was repainting both 240 px cards three times a second, now only the 12 bars and the S reading move inside a 135 x 15 px window, and while the PTT is down only the moving part of the strip is redrawn. A slot keeps its last real reading for four seconds, so the carrier you see on B does not vanish the moment the receiver goes back to A, and a slot the Dock really hears is shown even when it is not the selected one. The window no longer eats the R of RX or the S of SIMPLEX. Everything else is 4.0: TriFlash face with A and B only, one transmission that never breaks after the PTT release, 500 % tail volume, ten colour themes.</summary>
 </entry>
 <entry>
 <title>Tail Tone 4.0</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/tail-tone"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/tail-tone/4.0</id>
+<link href="#/app/tail-tone"/>
+<id>#/app/tail-tone/4.0</id>
 <updated>2026-12-24T05:17:28Z</updated>
 <author><name>ba4qao</name></author>
 <summary>TriFlash look, two slots A/B with dual watch, tail tone on PTT - Version 4.0: the screen is now the TriFlash Skin look (IZ8UYT Sandro, GPL v3), cut down to the two slots A and B - no C. Two equal rows with the 38 px frequency, band, mode, width, squelch, step, signal bars, shift and tone; green = receiving, red = transmitting, the selected row takes the theme colour. Tabs RADIO / TAIL / INFO: # walks the pages, &lt; &gt; pick a tile, UP / DOWN change it, MENU = settings, EXIT = back. Ten colour themes. The tail tone is unchanged: one transmission, no break after the PTT release, 500 % volume, each slot keeps its own VFO / channel.</summary>
 </entry>
 <entry>
 <title>TriFlash Skin 1.1</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/triflash-skin"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/triflash-skin/1.1</id>
+<link href="#/app/triflash-skin"/>
+<id>#/app/triflash-skin/1.1</id>
 <updated>2026-12-23T21:15:05Z</updated>
 <author><name>sandrexx</name></author>
 <summary>VFO A, B and C in three equal rows, icon menu and setup - New icon</summary>
 </entry>
 <entry>
 <title>TriFlash Skin 1.0</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/triflash-skin"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/triflash-skin/1.0</id>
+<link href="#/app/triflash-skin"/>
+<id>#/app/triflash-skin/1.0</id>
 <updated>2026-12-23T21:04:21Z</updated>
 <author><name>sandrexx</name></author>
 <summary>VFO A, B and C in three equal rows, icon menu and setup - First release</summary>
 </entry>
 <entry>
 <title>Chengdu area FM stastions（CHN） 1</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/data/chengdu-area-fm-stastions-chn"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/data/chengdu-area-fm-stastions-chn/1</id>
+<link href="#/data/chengdu-area-fm-stastions-chn"/>
+<id>#/data/chengdu-area-fm-stastions-chn/1</id>
 <updated>2026-12-23T14:14:07Z</updated>
 <author><name>Stinganran</name></author>
 <summary>27 FM stations, 87.7-107.6 MHz</summary>
 </entry>
 <entry>
 <title>SWR Lab 1.1</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/swr-lab"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/swr-lab/1.1</id>
+<link href="#/app/swr-lab"/>
+<id>#/app/swr-lab/1.1</id>
 <updated>2026-12-22T14:32:21Z</updated>
 <author><name>phdlee</name></author>
 <summary>Beta test: type the SWR your meter shows, press RUN - the radio - SWR Lab beta: external meter data collection for future SWR meter. Emulator screenshots.</summary>
 </entry>
 <entry>
 <title>CEC Remote 2.5</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/cec-remote"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/cec-remote/2.5</id>
+<link href="#/app/cec-remote"/>
+<id>#/app/cec-remote/2.5</id>
 <updated>2026-12-22T13:38:59Z</updated>
 <author><name>phdlee</name></author>
 <summary>Remote transceiver: the Manager's web server, a browser on a PC - Public on the store with emulator screenshots (metadata 2.5; no app logic change).</summary>
 </entry>
 <entry>
 <title>Tail Tone 3.5</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/tail-tone"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/tail-tone/3.5</id>
+<link href="#/app/tail-tone"/>
+<id>#/app/tail-tone/3.5</id>
 <updated>2026-12-22T10:14:49Z</updated>
 <author><name>ba4qao</name></author>
 <summary>TriFlash look, two slots A/B with dual watch, tail tone on PTT - 3.5 - dual watch removed. 3.4 borrowed the receiver to listen on A and B in turn; on one receiver that kept the squelch open, so the speaker hissed all the time. 3.5 does not touch the receiver at all: the squelch belongs to the radio again, so it opens on a signal and shuts again in silence.
@@ -139,8 +139,8 @@ Everything else as in 3.3: one transmission with no break after the PTT release 
 </entry>
 <entry>
 <title>ZoneFlash 1.5</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/zoneflash"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/zoneflash/1.5</id>
+<link href="#/app/zoneflash"/>
+<id>#/app/zoneflash/1.5</id>
 <updated>2026-12-21T20:13:40Z</updated>
 <author><name>sandrexx</name></author>
 <summary>Pick a zone, see its channels, jump to one - PF2 now goes back one step, like EXIT: channels &gt; zones &gt; out.
@@ -151,24 +151,24 @@ After the update, bind the key again: the radio drops the binding when a package
 </entry>
 <entry>
 <title>App Manager 1.5</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/app-manager"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/app-manager/1.5</id>
+<link href="#/app/app-manager"/>
+<id>#/app/app-manager/1.5</id>
 <updated>2026-12-21T17:18:11Z</updated>
 <author><name>phdlee</name></author>
 <summary>Apps in the radio: delete, empty data, defragment; share files - Public on the store with emulator screenshots (metadata 1.5; no app logic change).</summary>
 </entry>
 <entry>
 <title>ScanFlash 1.0</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/scanflash"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/scanflash/1.0</id>
+<link href="#/app/scanflash"/>
+<id>#/app/scanflash/1.0</id>
 <updated>2026-12-21T15:00:44Z</updated>
 <author><name>sandrexx</name></author>
 <summary>Signal bars and a list of who is talking - First release</summary>
 </entry>
 <entry>
 <title>Tail Tone 3.4</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/tail-tone"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/tail-tone/3.4</id>
+<link href="#/app/tail-tone"/>
+<id>#/app/tail-tone/3.4</id>
 <updated>2026-12-21T14:47:08Z</updated>
 <author><name>ba4qao</name></author>
 <summary>TriFlash look, two slots A/B with dual watch, tail tone on PTT - 3.4 - A/B dual watch works again.
@@ -179,8 +179,8 @@ Unchanged: one transmission with no break after the PTT release, 500 % tail volu
 </entry>
 <entry>
 <title>Tail Tone 3.3</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/tail-tone"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/tail-tone/3.3</id>
+<link href="#/app/tail-tone"/>
+<id>#/app/tail-tone/3.3</id>
 <updated>2026-12-21T06:16:45Z</updated>
 <author><name>ba4qao</name></author>
 <summary>TriFlash look, two slots A/B with dual watch, tail tone on PTT - - 记住 VFO 频率与信道（A/B 各自记忆，关机重启不丢）
@@ -190,96 +190,96 @@ Unchanged: one transmission with no break after the PTT release, 500 % tail volu
 </entry>
 <entry>
 <title>Yangzhou area FM stations (ZH) 1</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/data/yangzhou-area-fm-stations-zh"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/data/yangzhou-area-fm-stations-zh/1</id>
+<link href="#/data/yangzhou-area-fm-stations-zh"/>
+<id>#/data/yangzhou-area-fm-stations-zh/1</id>
 <updated>2026-12-20T13:27:18Z</updated>
 <author><name>ba4qao</name></author>
 <summary>13 FM stations, 87.4-103.5 MHz</summary>
 </entry>
 <entry>
 <title>1 · shared by BA4QAO · FM broadcast list 1</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/data/1-shared-by-ba4qao-fm-broadcast-list"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/data/1-shared-by-ba4qao-fm-broadcast-list/1</id>
+<link href="#/data/1-shared-by-ba4qao-fm-broadcast-list"/>
+<id>#/data/1-shared-by-ba4qao-fm-broadcast-list/1</id>
 <updated>2026-12-20T12:58:52Z</updated>
 <author><name>ba4qao</name></author>
 <summary>13 FM stations, 87.4-103.5 MHz</summary>
 </entry>
 <entry>
 <title>CrossFlash 1.0</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/crossflash"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/crossflash/1.0</id>
+<link href="#/app/crossflash"/>
+<id>#/app/crossflash/1.0</id>
 <updated>2026-12-20T09:35:50Z</updated>
 <author><name>sandrexx</name></author>
 <summary>Cross band relay between slots A and B - First release</summary>
 </entry>
 <entry>
 <title>SetupZH 1.1</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/setupzh"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/setupzh/1.1</id>
+<link href="#/app/setupzh"/>
+<id>#/app/setupzh/1.1</id>
 <updated>2026-12-19T21:11:02Z</updated>
 <author><name>phdlee</name></author>
 <summary>The radio's settings menu in Chinese - Updated translations (Setup menu).</summary>
 </entry>
 <entry>
 <title>SetupJA 1.1</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/setupja"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/setupja/1.1</id>
+<link href="#/app/setupja"/>
+<id>#/app/setupja/1.1</id>
 <updated>2026-12-19T21:10:14Z</updated>
 <author><name>phdlee</name></author>
 <summary>The radio's settings menu in Japanese - Updated translations (Setup menu).</summary>
 </entry>
 <entry>
 <title>SetupKR 1.1</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/setupkr"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/setupkr/1.1</id>
+<link href="#/app/setupkr"/>
+<id>#/app/setupkr/1.1</id>
 <updated>2026-12-19T21:09:26Z</updated>
 <author><name>phdlee</name></author>
 <summary>The radio's settings menu in Korean - Updated translations (Setup menu).</summary>
 </entry>
 <entry>
 <title>SetupVI 1.0</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/setupvi"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/setupvi/1.0</id>
+<link href="#/app/setupvi"/>
+<id>#/app/setupvi/1.0</id>
 <updated>2026-12-19T21:02:01Z</updated>
 <author><name>phdlee</name></author>
 <summary>The radio's settings menu in Vietnamese - Setup menu in VI (Basic Skin 1.29 strings).</summary>
 </entry>
 <entry>
 <title>SetupID 1.0</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/setupid"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/setupid/1.0</id>
+<link href="#/app/setupid"/>
+<id>#/app/setupid/1.0</id>
 <updated>2026-12-19T21:01:13Z</updated>
 <author><name>phdlee</name></author>
 <summary>The radio's settings menu in Indonesian - Setup menu in ID (Basic Skin 1.29 strings).</summary>
 </entry>
 <entry>
 <title>SetupPT 1.0</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/setuppt"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/setuppt/1.0</id>
+<link href="#/app/setuppt"/>
+<id>#/app/setuppt/1.0</id>
 <updated>2026-12-19T21:00:09Z</updated>
 <author><name>phdlee</name></author>
 <summary>The radio's settings menu in Portuguese - Setup menu in PT (Basic Skin 1.29 strings).</summary>
 </entry>
 <entry>
 <title>SetupPL 1.0</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/setuppl"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/setuppl/1.0</id>
+<link href="#/app/setuppl"/>
+<id>#/app/setuppl/1.0</id>
 <updated>2026-12-19T20:59:21Z</updated>
 <author><name>phdlee</name></author>
 <summary>The radio's settings menu in Polish - Setup menu in PL (Basic Skin 1.29 strings).</summary>
 </entry>
 <entry>
 <title>SetupTR 1.0</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/setuptr"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/setuptr/1.0</id>
+<link href="#/app/setuptr"/>
+<id>#/app/setuptr/1.0</id>
 <updated>2026-12-19T20:58:48Z</updated>
 <author><name>phdlee</name></author>
 <summary>The radio's settings menu in Turkish - Setup menu in TR (Basic Skin 1.29 strings).</summary>
 </entry>
 <entry>
 <title>SetupUK 1.0</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/setupuk"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/setupuk/1.0</id>
+<link href="#/app/setupuk"/>
+<id>#/app/setupuk/1.0</id>
 <updated>2026-12-19T20:57:58Z</updated>
 <author><name>phdlee</name></author>
 <summary>The radio's settings menu in Ukrainian - Setup menu in UK (Basic Skin 1.29 strings).</summary>

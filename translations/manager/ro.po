@@ -707,7 +707,7 @@ msgstr "Acest firmware nu poate înlocui încă imaginea de pornire. Actualizeaz
 
 #: BootImageView
 msgid "The picture is 240 × 320 pixels. The radio's screen shows 65 536 colours - the preview on the left is exactly what it will show. If the radio is set to show the battery voltage at power on instead of the picture, change that in the radio's own menu."
-msgstr "Imaginea are 240 × 320 pixeli. Ecranul stației afișează 65 536 de culori - previzualizarea din stânga arată exact ce se va vedea. Dacă stația este setată să afișeze tensiunea bateriei la pornire în loc de imagine, schimbă această opțiune din meniul stației."
+msgstr "Imaginea are 240 × 320 pixeli. Ecranul stației afișează 65536 de culori - previzualizarea din stânga arată exact ce se va vedea. Dacă stația este setată să afișeze tensiunea bateriei la pornire în loc de imagine, schimbă această opțiune din meniul stației."
 
 #: ChannelsView Channels
 msgid "Read from radio"
@@ -1159,7 +1159,7 @@ msgstr "1. Unde asculți? Țara și orașul sau regiunea (în orice limbă) și 
 
 #: FmStationsView
 msgid "e.g. London, UK / Tokyo, Japan / Bavaria, Germany"
-msgstr "de ex. București, România / Cluj-Napoca / Londra, UK"
+msgstr "de ex. București, România / Madrid, Spania / Londra, UK"
 
 #: FmStationsView
 msgid "The language of the station names and programme titles. English = ASCII for the standard apps; others are UTF-8 for a language version of the radio app (it needs that language's font)."
@@ -1267,15 +1267,15 @@ msgstr "Mod (AM FM LSB USB CW Any)"
 
 #: HamClockView
 msgid "HamClock on the radio shows space weather, DX cluster and POTA spots, contests and news. The radio has no Internet: while the relay runs, the Manager fetches the data and answers HamClock's requests over the programming cable. Start it, then leave HamClock running on the radio."
-msgstr "HamClock pe stație afișează vremea spațială, spoturi DX cluster și POTA, concursuri și știri. Stația nu are internet: cât timp rulează releul, Managerul preia datele și răspunde cererilor HamClock prin cablul de programare. Pornește-l, apoi lasă HamClock să ruleze pe stație."
+msgstr "HamClock pe stație afișează propagarea, spoturi DX cluster și POTA, concursuri și știri. Stația nu are internet: cât timp rulează conexiunea, Managerul preia datele și răspunde cererilor HamClock prin cablul de programare. Pornește-l, apoi lasă HamClock să ruleze pe stație."
 
 #: HamClockView
 msgid "Start relay"
-msgstr "Pornește releul"
+msgstr "Pornește conexiunea"
 
 #: HamClockView
 msgid "Stop relay"
-msgstr "Oprește releul"
+msgstr "Oprește conexiunea"
 
 #: HamClockView
 msgid "Fetch the data now"
@@ -1283,7 +1283,7 @@ msgstr "Preia datele acum"
 
 #: HamClockView
 msgid "Space weather"
-msgstr "Vreme spațială"
+msgstr "Propagarea"
 
 #: HamClockView
 msgid "Bands"
@@ -1307,7 +1307,7 @@ msgstr "Cum funcționează"
 
 #: HamClockView
 msgid "1  Install HamClock (hamclock.cpk) on the radio (page Apps) and connect the programming cable here.\n2  Start relay: the Manager starts HamClock on the radio with its relay link open. The cable carries the relay while it runs (no CAT: the Radio page's live frequency pauses).\n3  Stop relay: HamClock keeps running and keeps the data; the cable is CAT again.\nWithout a connection: start HamClock on the radio, press V/M there (the cable becomes HamClock's), then Start relay here - it opens the port chosen on the Radio page."
-msgstr "1  Instalează HamClock (hamclock.cpk) în stație (pagina Aplicații) și conectează cablul de programare aici.\n2  Pornește releul: Managerul pornește HamClock pe stație cu legătura de releu deschisă. Cablul transportă datele releului cât timp rulează (fără CAT: frecvența live de pe pagina Stație se oprește temporar).\n3  Oprește releul: HamClock continuă să ruleze și păstrează datele; cablul redevine CAT.\nFără conexiune: pornește HamClock pe stație, apasă V/M acolo (cablul devine al lui HamClock), apoi apasă Pornește releul aici — se deschide portul ales pe pagina Stație."
+msgstr "1  Instalează HamClock (hamclock.cpk) în stație (pagina Aplicații) și conectează cablul de programare aici.\n2  Pornește conexiunea: Managerul pornește HamClock pe stație cu conexiunea deschisă. Cablul transportă datele conexiunii cât timp rulează (fără CAT: frecvența live de pe pagina Stație se oprește temporar).\n3  Oprește conexiunea: HamClock continuă să ruleze și păstrează datele; cablul redevine CAT.\nFără conexiune: pornește HamClock pe stație, apasă V/M acolo (cablul devine al lui HamClock), apoi apasă Pornește conexiunea aici — se deschide portul ales pe pagina Stație."
 
 #: HamClockView
 msgid "Sources"
@@ -3567,7 +3567,7 @@ msgstr "Se modifică o setare…"
 
 #: Assistant
 msgid "Tuning the radio…"
-msgstr "Se acordă stația…"
+msgstr "Se acordează stația…"
 
 #: Assistant
 msgid "Reading the radio log…"
@@ -4751,7 +4751,7 @@ msgstr "Date de pe internet pentru aplicația HamClock de pe stație"
 
 #: HamClock
 msgid "Stopped. Start the relay with the radio on the programming cable."
-msgstr "Oprit. Pornește releul cu stația conectată prin cablul de programare."
+msgstr "Oprit. Pornește conexiunea cu stația conectată prin cablul de programare."
 
 #: HamClock
 msgid "not loaded yet (with the first DX request)"
@@ -4759,7 +4759,7 @@ msgstr "încă neîncărcat (la prima cerere DX)"
 
 #: HamClock
 msgid "The protocol (text lines with a checksum, the same for the cable and Bluetooth) is in CECDockerApp/apps_all/ham/hamclock/PROTOCOL.md. An ESP32 on the radio's Bluetooth port can be the relay later: HamClock's SETUP > LINK > Relay link = Bluetooth."
-msgstr "Protocolul (linii text cu sumă de control, identic pentru cablu și Bluetooth) se află în CECDockerApp/apps_all/ham/hamclock/PROTOCOL.md. Un ESP32 pe portul Bluetooth al stației poate fi releul ulterior: în HamClock, SETUP > LINK > Relay link = Bluetooth."
+msgstr "Protocolul (linii text cu sumă de control, identic pentru cablu și Bluetooth) se află în CECDockerApp/apps_all/ham/hamclock/PROTOCOL.md. Un ESP32 pe portul Bluetooth al stației poate fi conexiunea ulterioară: în HamClock, SETUP > LINK > Relay link = Bluetooth."
 
 #: HamClock
 msgid "SFI {0}   SSN {1}   A {2}   Kp {3:0.0}   X-ray {4}   wind {5} km/s   Bz {6:0.0} nT   {7}   noise {8}"
@@ -4831,7 +4831,7 @@ msgstr "Oprit: "
 
 #: HamClock
 msgid "Relaying: HamClock asks, the Manager fetches and answers."
-msgstr "Releu activ: HamClock solicită, Managerul preia și răspunde."
+msgstr "Conexiune activă: HamClock solicită, Managerul preia și răspunde."
 
 #: HamClock
 msgid "Waiting for HamClock (HELLO)…"

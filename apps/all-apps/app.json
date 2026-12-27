@@ -1,0 +1,26 @@
+{
+ "slug": "all-apps",
+ "owner": "sandrexx",
+ "created": "2026-12-27T10:07:25Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-27T10:07:25Z",
+   "issue": 181,
+   "by": "sandrexx",
+   "size": 12284,
+   "crc": "B08C1E84",
+   "sha256": "cb9249943db048948e8ab753036149222dd1d26dcd956c0588a258ae9147161b",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png"
+   ],
+   "notes": "First release",
+   "date": "2026-12-26"
+  }
+ ],
+ "updated": "2026-12-27T10:07:25Z",
+ "source": "https://github.com/sandrexx/AllApps"
+}

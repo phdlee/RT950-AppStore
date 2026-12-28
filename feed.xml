@@ -2,8 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>RT-950 App Store</title>
 <link href="https://phdlee.github.io/RT950-AppStore/"/>
-<updated>2026-12-28T14:39:06Z</updated>
+<updated>2026-12-28T21:02:09Z</updated>
 <id>https://phdlee.github.io/RT950-AppStore/</id>
+<entry>
+<title>Parrot 1.0</title>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/parrot"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/parrot/1.0</id>
+<updated>2026-12-28T21:02:09Z</updated>
+<author><name>davmen2</name></author>
+<summary>Records what you receive and sends it back - _No response_</summary>
+</entry>
 <entry>
 <title>TriFlash Skin 1.5</title>
 <link href="https://phdlee.github.io/RT950-AppStore/#/app/triflash-skin"/>
@@ -277,13 +285,5 @@ Unchanged: one transmission with no break after the PTT release, 500 % tail volu
 <updated>2026-12-19T21:01:13Z</updated>
 <author><name>phdlee</name></author>
 <summary>The radio's settings menu in Indonesian - Setup menu in ID (Basic Skin 1.29 strings).</summary>
-</entry>
-<entry>
-<title>SetupPT 1.0</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/setuppt"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/setuppt/1.0</id>
-<updated>2026-12-19T21:00:09Z</updated>
-<author><name>phdlee</name></author>
-<summary>The radio's settings menu in Portuguese - Setup menu in PT (Basic Skin 1.29 strings).</summary>
 </entry>
 </feed>

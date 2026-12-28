@@ -4,6 +4,25 @@
  "created": "2026-12-23T21:04:21Z",
  "versions": [
   {
+   "version": "1.5",
+   "published": "2026-12-28T14:39:06Z",
+   "issue": 186,
+   "by": "sandrexx",
+   "size": 38720,
+   "crc": "49DD21F1",
+   "sha256": "be265617590ebe82be6a83fbc10e036353d3ac2e43bcf1142213cd19c1c0f461",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "Big screen: hold 0. SIMPLEX in yellow for typed frequencies, CHANNEL for memories without shift. Frequencies up to 8 digits. EXIT goes back to All Apps.",
+   "date": "2026-12-28"
+  },
+  {
    "version": "1.1",
    "published": "2026-12-23T21:15:05Z",
    "issue": 120,
@@ -42,6 +61,6 @@
    "date": "2026-12-23"
   }
  ],
- "updated": "2026-12-23T21:15:05Z",
+ "updated": "2026-12-28T14:39:06Z",
  "source": "https://github.com/sandrexx/TriFlashSkin"
 }

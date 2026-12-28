@@ -4,6 +4,24 @@
  "created": "2026-12-28T21:02:09Z",
  "versions": [
   {
+   "version": "1.1",
+   "published": "2026-12-28T21:23:18Z",
+   "issue": 191,
+   "by": "davmen2",
+   "size": 17612,
+   "crc": "0F57CD8A",
+   "sha256": "019f4e205fc6ba1b39214a610f4bc8e36e18be8989ea74fb13c655708627c402",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png"
+   ],
+   "notes": "New screen design: colour card per state, large timer, audio waveform and level meters. Screenshots are rendered from the app code in a simulator.",
+   "date": "2026-12-28"
+  },
+  {
    "version": "1.0",
    "published": "2026-12-28T21:11:21Z",
    "issue": 190,
@@ -21,6 +39,6 @@
    "date": "2026-12-28"
   }
  ],
- "updated": "2026-12-28T21:11:21Z",
+ "updated": "2026-12-28T21:23:18Z",
  "source": "https://github.com/davmen2/rt950-parrot"
 }

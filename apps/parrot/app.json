@@ -5,17 +5,22 @@
  "versions": [
   {
    "version": "1.0",
-   "published": "2026-12-28T21:02:09Z",
-   "issue": 189,
+   "published": "2026-12-28T21:11:21Z",
+   "issue": 190,
    "by": "davmen2",
    "size": 12520,
    "crc": "1C469136",
    "sha256": "ddcb55dc4701fc491d2237aae92443067d968411cce472c65caf406255e73a92",
-   "shots": [],
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png"
+   ],
    "notes": "_No response_",
    "date": "2026-12-28"
   }
  ],
- "updated": "2026-12-28T21:02:09Z",
+ "updated": "2026-12-28T21:11:21Z",
  "source": "https://github.com/davmen2/rt950-parrot"
 }

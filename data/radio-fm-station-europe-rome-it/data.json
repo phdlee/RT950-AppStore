@@ -1,0 +1,30 @@
+{
+ "slug": "radio-fm-station-europe-rome-it",
+ "owner": "Faberxmod",
+ "created": "2026-12-29T16:33:51Z",
+ "versions": [
+  {
+   "version": "1.0",
+   "published": "2026-12-29T16:33:51Z",
+   "issue": 195,
+   "by": "Faberxmod",
+   "file": "fmlist.db",
+   "name": "fmlist.db",
+   "size": 2760,
+   "sha256": "9532fd5c154ff2a6424bcdd3db28bcf1cf06d89f631e1f32d91abc141ec687a9",
+   "format": "fmlist",
+   "label": "FM broadcast list",
+   "target": "fmlist.db",
+   "type": 13,
+   "compress": false,
+   "records": 86,
+   "summary": "86 FM stations, 86.7-107.9 MHz",
+   "notes": ""
+  }
+ ],
+ "title": "Radio FM Station Europe - Rome (IT)",
+ "category": "fm",
+ "region": "Europe, Italy - Rome",
+ "desc": "86 FM stations, names in Italian. Source: IZ0KBA",
+ "updated": "2026-12-29T16:33:51Z"
+}

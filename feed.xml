@@ -2,8 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>RT-950 App Store</title>
 <link href="https://phdlee.github.io/RT950-AppStore/"/>
-<updated>2026-12-29T16:44:39Z</updated>
+<updated>2026-12-31T19:28:06Z</updated>
 <id>https://phdlee.github.io/RT950-AppStore/</id>
+<entry>
+<title>Smart Scanner 0.36</title>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/smart-scanner"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/smart-scanner/0.36</id>
+<updated>2026-12-31T19:28:06Z</updated>
+<author><name>M7HNF-Ian</name></author>
+<summary>Scan memory zones, with two watched channels - 0.36 beta.
+- EXIT now goes back to channel mode (it left the radio in VFO mode before).
+- EXIT while stopped on a signal or held leaves the radio on that channel, with its shift and tones, ready for PTT. EXIT while scanning puts it back as it was.
+- Smaller download (49.6 KB).
+- Airband tip: turn the radio's Dual Watch off (MENU &gt; Radio &gt; Dual Watch), or the main screen can miss AM airband after you leave the app.</summary>
+</entry>
 <entry>
 <title>Radio FM Station Europe - Rome (IT) 1</title>
 <link href="https://phdlee.github.io/RT950-AppStore/#/data/radio-fm-station-europe-rome-it"/>
@@ -277,13 +289,5 @@ Unchanged: one transmission with no break after the PTT release, 500 % tail volu
 <updated>2026-12-19T21:11:02Z</updated>
 <author><name>phdlee</name></author>
 <summary>The radio's settings menu in Chinese - Updated translations (Setup menu).</summary>
-</entry>
-<entry>
-<title>SetupJA 1.1</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/setupja"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/setupja/1.1</id>
-<updated>2026-12-19T21:10:14Z</updated>
-<author><name>phdlee</name></author>
-<summary>The radio's settings menu in Japanese - Updated translations (Setup menu).</summary>
 </entry>
 </feed>

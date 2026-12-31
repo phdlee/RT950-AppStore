@@ -4,6 +4,25 @@
  "created": "2026-12-25T16:22:44Z",
  "versions": [
   {
+   "version": "0.36",
+   "published": "2026-12-31T19:28:06Z",
+   "issue": 201,
+   "by": "M7HNF-Ian",
+   "size": 49628,
+   "crc": "2BDBF1F9",
+   "sha256": "3863b12f4ec5ae05fc6b0e3e4b1813dad4d7c2740e31d00420e596ddc29a71c4",
+   "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png",
+    "shot4.png",
+    "shot5.png",
+    "shot6.png"
+   ],
+   "notes": "0.36 beta.\n- EXIT now goes back to channel mode (it left the radio in VFO mode before).\n- EXIT while stopped on a signal or held leaves the radio on that channel, with its shift and tones, ready for PTT. EXIT while scanning puts it back as it was.\n- Smaller download (49.6 KB).\n- Airband tip: turn the radio's Dual Watch off (MENU > Radio > Dual Watch), or the main screen can miss AM airband after you leave the app.",
+   "date": "2026-12-30"
+  },
+  {
    "version": "0.35",
    "published": "2026-12-26T17:11:15Z",
    "issue": 175,
@@ -42,6 +61,6 @@
    "date": "2026-12-25"
   }
  ],
- "updated": "2026-12-26T17:11:15Z",
+ "updated": "2026-12-31T19:28:06Z",
  "source": "https://github.com/M7HNF-Ian/rt950-smart-scanner"
 }

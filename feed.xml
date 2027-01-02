@@ -2,8 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>RT-950 App Store</title>
 <link href="https://phdlee.github.io/RT950-AppStore/"/>
-<updated>2026-12-31T19:28:06Z</updated>
+<updated>2027-01-02T08:57:27Z</updated>
 <id>https://phdlee.github.io/RT950-AppStore/</id>
+<entry>
+<title>VFO Waterfall 3.3</title>
+<link href="https://phdlee.github.io/RT950-AppStore/#/app/vfo-waterfall"/>
+<id>https://phdlee.github.io/RT950-AppStore/#/app/vfo-waterfall/3.3</id>
+<updated>2027-01-02T08:57:27Z</updated>
+<author><name>satan666000</name></author>
+<summary>TriFlash-style big VFO with RF and audio waterfall - _No response_</summary>
+</entry>
 <entry>
 <title>Smart Scanner 0.36</title>
 <link href="https://phdlee.github.io/RT950-AppStore/#/app/smart-scanner"/>
@@ -281,13 +289,5 @@ Unchanged: one transmission with no break after the PTT release, 500 % tail volu
 <updated>2026-12-20T09:35:50Z</updated>
 <author><name>sandrexx</name></author>
 <summary>Cross band relay between slots A and B - First release</summary>
-</entry>
-<entry>
-<title>SetupZH 1.1</title>
-<link href="https://phdlee.github.io/RT950-AppStore/#/app/setupzh"/>
-<id>https://phdlee.github.io/RT950-AppStore/#/app/setupzh/1.1</id>
-<updated>2026-12-19T21:11:02Z</updated>
-<author><name>phdlee</name></author>
-<summary>The radio's settings menu in Chinese - Updated translations (Setup menu).</summary>
 </entry>
 </feed>
